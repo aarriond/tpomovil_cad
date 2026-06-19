@@ -8,7 +8,6 @@ Diseños CAD en Altium/Kicad para el PCB de soporte.
 **Para el código del MCUXPRESSO:** https://github.com/aarriond/tpomovil_server  
 **Para el desarrollo de hardware:** https://github.com/aarriond/tpomovil_cad  
 **Para el código de la UI:** https://github.com/aarriond/tpomovil_ui  
-**Repositorio general:** https://github.com/aarriond/tpomovil_general  
 
 ## Organización del proyecto:
 
