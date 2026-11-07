@@ -1,0 +1,1208 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "d8edc48e-36dd-4432-89de-42b63a706fed")
+	(paper "A4")
+	(title_block
+		(title "Circuito para TPOMovil")
+		(date "2026-09-14")
+		(rev "2")
+		(company "Grupo 1")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 92.71 121.92) (xy 107.95 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "017c1bcf-f9f3-42ba-ac09-00e0d7d53729")
+	)
+	(wire
+		(pts
+			(xy 148.59 105.41) (xy 185.42 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "079bdcd1-8c95-4d89-929f-42575ec32a59")
+	)
+	(wire
+		(pts
+			(xy 143.51 73.66) (xy 143.51 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bfd963c-dd38-47de-9a91-7aa82339f20a")
+	)
+	(wire
+		(pts
+			(xy 109.22 74.93) (xy 109.22 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c543102-9b0d-4ab8-a7c4-174e4aef7c6a")
+	)
+	(wire
+		(pts
+			(xy 92.71 119.38) (xy 107.95 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "301bb27b-253f-437b-9282-df27d0914328")
+	)
+	(wire
+		(pts
+			(xy 148.59 135.89) (xy 185.42 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3711a566-d0bd-4aed-99b5-a4282d928913")
+	)
+	(wire
+		(pts
+			(xy 148.59 132.08) (xy 185.42 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3946e275-5f82-4ea4-a92b-bc7f1ecf495c")
+	)
+	(wire
+		(pts
+			(xy 148.59 127) (xy 185.42 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43ac66d4-6bea-47cf-b5c6-e8c7f0715ecc")
+	)
+	(wire
+		(pts
+			(xy 148.59 118.11) (xy 185.42 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44994839-cbe3-4e68-adf6-42893c7d418b")
+	)
+	(wire
+		(pts
+			(xy 116.84 74.93) (xy 116.84 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5215eb36-98ba-4d13-a3ff-c79a2e4a4c89")
+	)
+	(wire
+		(pts
+			(xy 148.59 138.43) (xy 185.42 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67a8a848-5dc1-41b1-a06b-87c2c2ef6b6e")
+	)
+	(wire
+		(pts
+			(xy 148.59 129.54) (xy 185.42 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7333fece-ee48-44ad-bd98-e7b51e38eb65")
+	)
+	(wire
+		(pts
+			(xy 148.59 144.78) (xy 185.42 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84276197-2f63-4cca-a9f1-955907b419a2")
+	)
+	(wire
+		(pts
+			(xy 91.44 132.08) (xy 107.95 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d460b63-66eb-4c3d-84ba-5f0fa3bd4224")
+	)
+	(wire
+		(pts
+			(xy 148.59 140.97) (xy 185.42 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c19eedf5-3494-4b7e-855a-c63a05e15aa6")
+	)
+	(wire
+		(pts
+			(xy 92.71 116.84) (xy 107.95 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c330a015-29d9-4728-8d08-7a9df356f8df")
+	)
+	(wire
+		(pts
+			(xy 114.3 74.93) (xy 114.3 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c47d287e-e19e-4171-bdc1-d645aa7d8d10")
+	)
+	(wire
+		(pts
+			(xy 119.38 74.93) (xy 119.38 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e05cf2d1-9201-4c90-8b9c-bf00f5d2db0a")
+	)
+	(wire
+		(pts
+			(xy 107.95 142.24) (xy 91.44 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e17f393c-1f39-4ec2-a26c-d8684f312ef6")
+	)
+	(wire
+		(pts
+			(xy 91.44 137.16) (xy 107.95 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0f50e4a-1488-4ede-be90-ba4441687910")
+	)
+	(wire
+		(pts
+			(xy 148.59 114.3) (xy 185.42 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f22e8470-767e-4930-9a8d-89266ebb8f3f")
+	)
+	(wire
+		(pts
+			(xy 148.59 101.6) (xy 185.42 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2d74cda-3571-490d-8675-425150389e69")
+	)
+	(wire
+		(pts
+			(xy 111.76 74.93) (xy 111.76 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4971551-86c6-4a9b-a645-2a78f7cd74b8")
+	)
+	(wire
+		(pts
+			(xy 91.44 134.62) (xy 107.95 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6f40228-a1e0-4fbc-b823-3422dec411e2")
+	)
+	(wire
+		(pts
+			(xy 107.95 144.78) (xy 91.44 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa388106-c0c1-4fbf-af4e-fe8fe64df479")
+	)
+	(wire
+		(pts
+			(xy 146.05 73.66) (xy 146.05 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc1e87dc-fce7-46c7-829e-82d4d96f4acb")
+	)
+	(wire
+		(pts
+			(xy 91.44 139.7) (xy 107.95 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffd35b43-afbd-41a3-a2ec-1b05e53949d3")
+	)
+	(sheet
+		(at 101.6 41.275)
+		(size 27.305 33.655)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "008811f1-4566-4407-b9a9-886167ac023b")
+		(property "Sheetname" "CNC_Shield"
+			(at 100.8884 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CNC_Shield.kicad_sch"
+			(at 129.4896 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIR_MOTOR" input
+			(at 109.22 74.93 270)
+			(uuid "ea223315-8294-456c-b353-5bb7a210bc0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIR_TRANSMISION" input
+			(at 111.76 74.93 270)
+			(uuid "75cce29a-d73d-41ab-8857-29ea628f38d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENABLE_SHIELD" input
+			(at 114.3 74.93 270)
+			(uuid "4c0b0db6-cc08-48d0-88a4-60bdd7580668")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STEP_MOTOR" input
+			(at 116.84 74.93 270)
+			(uuid "051cab6e-2997-4183-9061-8921cc3d51e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STEP_TRANSMISION" input
+			(at 119.38 74.93 270)
+			(uuid "af447a37-ca68-466e-9e3a-bae6d3638adc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 129.54)
+		(size 12.7 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "07e3b823-da39-4237-ae9d-dd2b92540b34")
+		(property "Sheetname" "LCD"
+			(at 78.74 128.8284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LCD.kicad_sch"
+			(at 78.74 147.9046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LCD-RS" input
+			(at 91.44 144.78 0)
+			(uuid "b8311fb7-798f-4a4f-b1aa-7e219c3de173")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_D4" input
+			(at 91.44 142.24 0)
+			(uuid "4a3f522a-e9b6-457c-afc4-8579db72ff33")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_D5" input
+			(at 91.44 139.7 0)
+			(uuid "33c0b8b8-8a5b-4b9f-9bf8-50980c13b3bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_D6" input
+			(at 91.44 137.16 0)
+			(uuid "5d16f0f1-dd82-46f8-9cfe-ae3f2952f83b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_D7" input
+			(at 91.44 134.62 0)
+			(uuid "40b6c52d-5bb1-4f5d-813b-0bf75e528f4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_E" input
+			(at 91.44 132.08 0)
+			(uuid "0d89cac2-aaa1-415c-99f1-0c9caf6bd131")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 124.46)
+		(size 12.7 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3fb74848-4eac-481f-9226-e404a7809b99")
+		(property "Sheetname" "CircuitoLED"
+			(at 185.42 123.7484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CircuitoLED.kicad_sch"
+			(at 185.42 152.9846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "EN_C1" input
+			(at 185.42 127 180)
+			(uuid "fe0d4453-240b-4b6e-9d4d-054bf439cf4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN_C2" input
+			(at 185.42 129.54 180)
+			(uuid "775edd69-d851-49ec-a4b7-e0d0c313cd57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN_C3" input
+			(at 185.42 132.08 180)
+			(uuid "1f8fa591-b5cf-4127-b70d-811f3ac6e4a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN_C4" input
+			(at 185.42 135.89 180)
+			(uuid "4c1d46b6-bf0c-4c00-832a-9724a4a74298")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_B" input
+			(at 185.42 138.43 180)
+			(uuid "9e3c15b1-53df-48ba-98da-c009ced4175e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_G" input
+			(at 185.42 140.97 180)
+			(uuid "614f2379-a8b3-450d-8aab-b6887da974bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_R" input
+			(at 185.42 144.78 180)
+			(uuid "0f1e8124-74cf-4d95-91a7-f70148bf3530")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 60.96)
+		(size 8.89 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "54cfa89d-15ed-4667-affa-fea69ed0c7f2")
+		(property "Sheetname" "BlueTooth"
+			(at 139.7 60.2484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "BlueTooth.kicad_sch"
+			(at 139.7 74.2446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BT_RX" input
+			(at 143.51 73.66 270)
+			(uuid "575ab2ea-9072-4d76-9aa1-d223bdbfa7c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BT_TX" output
+			(at 146.05 73.66 270)
+			(uuid "b013fab1-7b8e-4d0d-a110-8eff421da246")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 74.93 114.3)
+		(size 17.78 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "69106fcb-06dd-4632-8059-6d389aee0a70")
+		(property "Sheetname" "Botonera"
+			(at 74.93 113.5884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Botonera.kicad_sch"
+			(at 74.93 125.0446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MARCHA_DOWN" input
+			(at 92.71 116.84 0)
+			(uuid "f4db4cf2-6a83-460a-849f-874e1702d8af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MARCHA_UP" input
+			(at 92.71 119.38 0)
+			(uuid "e552c13e-8a05-413f-9881-65ebe9d5fb8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PINT_FALLA" input
+			(at 92.71 121.92 0)
+			(uuid "bd897db7-7ad8-4832-b858-d2631fd6d407")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 99.06)
+		(size 38.1 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "94db8f52-d76b-44e0-be8a-e44c9d4bc61a")
+		(property "Sheetname" "ADC"
+			(at 185.42 98.3484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ADC.kicad_sch"
+			(at 185.42 108.5346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ADC_ACEL" output
+			(at 185.42 101.6 180)
+			(uuid "bafa05df-35fa-4ebb-8988-3eacf968240e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC_FRENO" output
+			(at 185.42 105.41 180)
+			(uuid "2b803dee-f6b8-4f6d-b31a-38a5ecda1ab4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 111.76)
+		(size 29.21 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b49bd598-ebda-4918-95dd-fae8f6812fdb")
+		(property "Sheetname" "Tanque"
+			(at 185.42 111.0484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Tanque.kicad_sch"
+			(at 185.42 119.9646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ECHO" output
+			(at 185.42 118.11 180)
+			(uuid "207e734e-75c6-4f5b-b079-7cd917812e2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TRIGGER" input
+			(at 185.42 114.3 180)
+			(uuid "b93b37b6-c008-4899-8cd2-4de7703442ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 107.95 86.36)
+		(size 40.64 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e15b60da-e015-441e-954c-2916847f266a")
+		(property "Sheetname" "LPC845"
+			(at 107.95 85.6484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LPC845.kicad_sch"
+			(at 107.95 147.9046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIR_MOTOR" output
+			(at 109.22 86.36 90)
+			(uuid "881c59d2-60a9-4321-a441-dd7ca9af7009")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIR_TRANSMISION" output
+			(at 111.76 86.36 90)
+			(uuid "66fd78c5-ca0a-4a51-8ead-c99b0935c83e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ENABLE_SHIELD" output
+			(at 114.3 86.36 90)
+			(uuid "e02230a0-f3e0-4a7f-8b15-e3e9bdd42842")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEP_MOTOR" output
+			(at 116.84 86.36 90)
+			(uuid "bf01b964-4b63-4e27-a45a-45f82d4112c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEP_TRANSMISION" output
+			(at 119.38 86.36 90)
+			(uuid "70a3dfcb-cb53-4335-9e92-4b7717f206a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BT_RX" output
+			(at 143.51 86.36 90)
+			(uuid "5b44abf9-f6e0-43b6-934a-f6916f14529e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BT_TX" input
+			(at 146.05 86.36 90)
+			(uuid "1269878f-750b-47ae-bf92-2409efcb9d89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MARCHA_DOWN" input
+			(at 107.95 116.84 180)
+			(uuid "954e22b6-082f-4f2e-8b6c-b9ed13ef6d1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MARCHA_UP" input
+			(at 107.95 119.38 180)
+			(uuid "215f0ed5-0c73-4df3-89dc-579f15f3ad3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PINT_FALLA" input
+			(at 107.95 121.92 180)
+			(uuid "3b6131d0-beb2-487e-a6f2-d7ed3c8e1225")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_E" output
+			(at 107.95 132.08 180)
+			(uuid "3d1b57d9-a0c1-44c3-8de4-5fc83bd1c2d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_D7" output
+			(at 107.95 134.62 180)
+			(uuid "4ab9c17f-3385-4504-ad29-1d74c07754de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_D6" output
+			(at 107.95 137.16 180)
+			(uuid "e20f1828-bd86-482b-8c36-3de34834ff5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_D5" output
+			(at 107.95 139.7 180)
+			(uuid "2a11154b-79fb-4a9e-8e2b-b10060a4b3ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_D4" output
+			(at 107.95 142.24 180)
+			(uuid "21ba296d-cf44-43c3-b71e-55817c1e1c0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD-RS" output
+			(at 107.95 144.78 180)
+			(uuid "056c0a5f-ed32-4402-b092-94e52614d0d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC_ACEL" input
+			(at 148.59 101.6 0)
+			(uuid "8c94e099-e32a-43c3-a032-11544a030b76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC_FRENO" input
+			(at 148.59 105.41 0)
+			(uuid "ee2cc0e3-273b-4387-914c-1bcd188a94de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ECHO" input
+			(at 148.59 118.11 0)
+			(uuid "516c1254-a2ac-4ff6-9e16-77c0648f1861")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TRIGGER" output
+			(at 148.59 114.3 0)
+			(uuid "1c026fcd-80ec-4ade-aada-d90fb5ae0b04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN_C1" output
+			(at 148.59 127 0)
+			(uuid "489584ea-84a3-4d86-9ac8-92f4c58c51e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN_C2" output
+			(at 148.59 129.54 0)
+			(uuid "6b8d50ac-6177-429b-a50f-7b09ff4e8fef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN_C3" output
+			(at 148.59 132.08 0)
+			(uuid "c3810180-c137-4e9d-8004-0a25d431b88e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN_C4" output
+			(at 148.59 135.89 0)
+			(uuid "8808fb43-1cbb-4210-b2c1-0ed6a02d8075")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_B" output
+			(at 148.59 138.43 0)
+			(uuid "d36ca54f-365f-41c7-9112-525c4d82e88a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_G" output
+			(at 148.59 140.97 0)
+			(uuid "1677e5c1-df27-43e5-9719-3d350b65af55")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_R" output
+			(at 148.59 144.78 0)
+			(uuid "20d127ea-5d34-40ac-bae4-9cf48335377a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 115.57 27.94)
+		(size 26.67 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f92a9af8-f1e3-4934-8558-47c349099b5d")
+		(property "Sheetname" "Fuente"
+			(at 115.57 27.2284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Fuente.kicad_sch"
+			(at 115.57 32.3346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,6087 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\alesc\\tpomovil_cad\\TPOMovil\\TPOMovil.kicad_sch")
+		(date "2026-09-14T11:59:56")
+		(tool "Eeschema 10.0.6")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Circuito para TPOMovil")
+				(company "Grupo 1")
+				(rev "2")
+				(date "2026-09-14")
+				(source "TPOMovil.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "D1")
+			(value "LED_RGBA")
+			(description "RGB LED, red/green/blue/anode")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RGB LED, red/green/blue/anode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED_RGBA")
+				(description "RGB LED, red/green/blue/anode")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED RGB diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "380354c0-946b-4504-8ad6-87f8263bc0aa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "LED_RGBA")
+			(description "RGB LED, red/green/blue/anode")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RGB LED, red/green/blue/anode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED_RGBA")
+				(description "RGB LED, red/green/blue/anode")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED RGB diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ae98bd7d-cb2a-4f25-965e-377b42a6602d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "LED_RGBA")
+			(description "RGB LED, red/green/blue/anode")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RGB LED, red/green/blue/anode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED_RGBA")
+				(description "RGB LED, red/green/blue/anode")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED RGB diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "37cda159-3e20-4d68-bc0a-fef04f4cd4cf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "LED_RGBA")
+			(description "RGB LED, red/green/blue/anode")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RGB LED, red/green/blue/anode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED_RGBA")
+				(description "RGB LED, red/green/blue/anode")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED RGB diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "56c34a98-67bd-4469-8137-6f14f2de05ad")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "M1")
+			(value "Stepper_Motor_bipolar")
+			(datasheet "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0")
+			(description "4-wire bipolar stepper motor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0")
+				(field
+					(name "Description") "4-wire bipolar stepper motor")
+			)
+			(libsource
+				(lib "Motor")
+				(part "Stepper_Motor_bipolar")
+				(description "4-wire bipolar stepper motor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "bipolar stepper motor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "PinHeader*P2.54mm*Vertical* TerminalBlock* Motor*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6549738b-3496-4038-a829-8d14f07e0a0f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "M2")
+			(value "Stepper_Motor_bipolar")
+			(datasheet "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0")
+			(description "4-wire bipolar stepper motor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0")
+				(field
+					(name "Description") "4-wire bipolar stepper motor")
+			)
+			(libsource
+				(lib "Motor")
+				(part "Stepper_Motor_bipolar")
+				(description "4-wire bipolar stepper motor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "bipolar stepper motor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "PinHeader*P2.54mm*Vertical* TerminalBlock* Motor*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "deaa6c0f-cf86-4fc8-bf32-80852fabfc07")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "M3")
+			(value "Stepper_Motor_bipolar")
+			(datasheet "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0")
+			(description "4-wire bipolar stepper motor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0")
+				(field
+					(name "Description") "4-wire bipolar stepper motor")
+			)
+			(libsource
+				(lib "Motor")
+				(part "Stepper_Motor_bipolar")
+				(description "4-wire bipolar stepper motor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "bipolar stepper motor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "PinHeader*P2.54mm*Vertical* TerminalBlock* Motor*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2bf890c8-5493-44bc-8de6-8d2a10204fa6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "MD1")
+			(value "LPC845-BRK")
+			(footprint "NXP_Semiconductors-LPC845-BRK-*")
+			(datasheet "https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/general-purpose-mcus/lpc800-cortex-m0-plus-/lpc845-breakout-board-for-lpc84x-family-mcus:LPC845-BRK")
+			(description "LPC845-BRK")
+			(fields
+				(field
+					(name "automotive") "No")
+				(field
+					(name "category") "UNK")
+				(field
+					(name "device class L1") "Integrated Circuits (ICs)")
+				(field
+					(name "device class L2") "Embedded Processors and Controllers")
+				(field
+					(name "device class L3") "unset")
+				(field
+					(name "digikey description") "MCUXPRESSO LPC84X EVAL BRD")
+				(field
+					(name "digikey part number") "568-15261-ND")
+				(field
+					(name "lead free") "Yes")
+				(field
+					(name "library id") "09fd6f3282c52000")
+				(field
+					(name "manufacturer") "NXP Semiconductors")
+				(field
+					(name "mouser part number") "771-LPC845-BRK")
+				(field
+					(name "number of I/Os") "38")
+				(field
+					(name "package") "EVAL_BOARD_LPC845")
+				(field
+					(name "rohs") "Yes")
+				(field
+					(name "Footprint") "NXP_Semiconductors-LPC845-BRK-*")
+				(field
+					(name "Datasheet") "https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/general-purpose-mcus/lpc800-cortex-m0-plus-/lpc845-breakout-board-for-lpc84x-family-mcus:LPC845-BRK")
+				(field
+					(name "Description") "LPC845-BRK")
+			)
+			(libsource
+				(lib "LPC845")
+				(part "LPC845-BRK")
+				(description "LPC845-BRK")
+			)
+			(property
+				(name "automotive")
+				(value "No")
+			)
+			(property
+				(name "category")
+				(value "UNK")
+			)
+			(property
+				(name "device class L1")
+				(value "Integrated Circuits (ICs)")
+			)
+			(property
+				(name "device class L2")
+				(value "Embedded Processors and Controllers")
+			)
+			(property
+				(name "device class L3")
+				(value "unset")
+			)
+			(property
+				(name "digikey description")
+				(value "MCUXPRESSO LPC84X EVAL BRD")
+			)
+			(property
+				(name "digikey part number")
+				(value "568-15261-ND")
+			)
+			(property
+				(name "lead free")
+				(value "Yes")
+			)
+			(property
+				(name "library id")
+				(value "09fd6f3282c52000")
+			)
+			(property
+				(name "manufacturer")
+				(value "NXP Semiconductors")
+			)
+			(property
+				(name "mouser part number")
+				(value "771-LPC845-BRK")
+			)
+			(property
+				(name "number of I/Os")
+				(value "38")
+			)
+			(property
+				(name "package")
+				(value "EVAL_BOARD_LPC845")
+			)
+			(property
+				(name "rohs")
+				(value "Yes")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "573a08bd-e4de-4182-8637-b804ea361c17")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "20")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "2N5551")
+			(footprint "2N5551:TO92127P520H787-3")
+			(fields
+				(field
+					(name "MF") "ON Semiconductor")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "7.87mm")
+				(field
+					(name "Package") "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "IPC 7351B")
+				(field
+					(name "PARTREV") "5")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+				(field
+					(name "MP") "2N5551")
+				(field
+					(name "Description_1") "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+				(field
+					(name "Availability") "In Stock")
+				(field
+					(name "MANUFACTURER") "ON SEMICONDUCTOR")
+				(field
+					(name "Footprint") "2N5551:TO92127P520H787-3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "2N5551")
+				(part "2N5551")
+				(description "")
+			)
+			(property
+				(name "MF")
+				(value "ON Semiconductor")
+			)
+			(property
+				(name "MAXIMUM_PACKAGE_HEIGHT")
+				(value "7.87mm")
+			)
+			(property
+				(name "Package")
+				(value "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+			)
+			(property
+				(name "STANDARD")
+				(value "IPC 7351B")
+			)
+			(property
+				(name "PARTREV")
+				(value "5")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "2N5551")
+			)
+			(property
+				(name "Description_1")
+				(value "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+			)
+			(property
+				(name "Availability")
+				(value "In Stock")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "ON SEMICONDUCTOR")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0dbd86e8-d5b7-4d10-93bb-f676f2707c48")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q2")
+			(value "2N5551")
+			(footprint "2N5551:TO92127P520H787-3")
+			(fields
+				(field
+					(name "MF") "ON Semiconductor")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "7.87mm")
+				(field
+					(name "Package") "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "IPC 7351B")
+				(field
+					(name "PARTREV") "5")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+				(field
+					(name "MP") "2N5551")
+				(field
+					(name "Description_1") "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+				(field
+					(name "Availability") "In Stock")
+				(field
+					(name "MANUFACTURER") "ON SEMICONDUCTOR")
+				(field
+					(name "Footprint") "2N5551:TO92127P520H787-3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "2N5551")
+				(part "2N5551")
+				(description "")
+			)
+			(property
+				(name "MF")
+				(value "ON Semiconductor")
+			)
+			(property
+				(name "MAXIMUM_PACKAGE_HEIGHT")
+				(value "7.87mm")
+			)
+			(property
+				(name "Package")
+				(value "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+			)
+			(property
+				(name "STANDARD")
+				(value "IPC 7351B")
+			)
+			(property
+				(name "PARTREV")
+				(value "5")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "2N5551")
+			)
+			(property
+				(name "Description_1")
+				(value "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+			)
+			(property
+				(name "Availability")
+				(value "In Stock")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "ON SEMICONDUCTOR")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9bf0fcfb-3eec-4ccc-8cd8-8173f335c507")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q3")
+			(value "2N5551")
+			(footprint "2N5551:TO92127P520H787-3")
+			(fields
+				(field
+					(name "MF") "ON Semiconductor")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "7.87mm")
+				(field
+					(name "Package") "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "IPC 7351B")
+				(field
+					(name "PARTREV") "5")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+				(field
+					(name "MP") "2N5551")
+				(field
+					(name "Description_1") "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+				(field
+					(name "Availability") "In Stock")
+				(field
+					(name "MANUFACTURER") "ON SEMICONDUCTOR")
+				(field
+					(name "Footprint") "2N5551:TO92127P520H787-3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "2N5551")
+				(part "2N5551")
+				(description "")
+			)
+			(property
+				(name "MF")
+				(value "ON Semiconductor")
+			)
+			(property
+				(name "MAXIMUM_PACKAGE_HEIGHT")
+				(value "7.87mm")
+			)
+			(property
+				(name "Package")
+				(value "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+			)
+			(property
+				(name "STANDARD")
+				(value "IPC 7351B")
+			)
+			(property
+				(name "PARTREV")
+				(value "5")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "2N5551")
+			)
+			(property
+				(name "Description_1")
+				(value "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+			)
+			(property
+				(name "Availability")
+				(value "In Stock")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "ON SEMICONDUCTOR")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b9ec5ae1-8cec-4300-941a-6f7822acebaa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q4")
+			(value "2N5551")
+			(footprint "2N5551:TO92127P520H787-3")
+			(fields
+				(field
+					(name "MF") "ON Semiconductor")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "7.87mm")
+				(field
+					(name "Package") "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "IPC 7351B")
+				(field
+					(name "PARTREV") "5")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+				(field
+					(name "MP") "2N5551")
+				(field
+					(name "Description_1") "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+				(field
+					(name "Availability") "In Stock")
+				(field
+					(name "MANUFACTURER") "ON SEMICONDUCTOR")
+				(field
+					(name "Footprint") "2N5551:TO92127P520H787-3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "2N5551")
+				(part "2N5551")
+				(description "")
+			)
+			(property
+				(name "MF")
+				(value "ON Semiconductor")
+			)
+			(property
+				(name "MAXIMUM_PACKAGE_HEIGHT")
+				(value "7.87mm")
+			)
+			(property
+				(name "Package")
+				(value "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+			)
+			(property
+				(name "STANDARD")
+				(value "IPC 7351B")
+			)
+			(property
+				(name "PARTREV")
+				(value "5")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "2N5551")
+			)
+			(property
+				(name "Description_1")
+				(value "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+			)
+			(property
+				(name "Availability")
+				(value "In Stock")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "ON SEMICONDUCTOR")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e7d8120c-9730-4049-8f0f-2b8c10db537c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q5")
+			(value "2N5551")
+			(footprint "2N5551:TO92127P520H787-3")
+			(fields
+				(field
+					(name "MF") "ON Semiconductor")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "7.87mm")
+				(field
+					(name "Package") "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "IPC 7351B")
+				(field
+					(name "PARTREV") "5")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+				(field
+					(name "MP") "2N5551")
+				(field
+					(name "Description_1") "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+				(field
+					(name "Availability") "In Stock")
+				(field
+					(name "MANUFACTURER") "ON SEMICONDUCTOR")
+				(field
+					(name "Footprint") "2N5551:TO92127P520H787-3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "2N5551")
+				(part "2N5551")
+				(description "")
+			)
+			(property
+				(name "MF")
+				(value "ON Semiconductor")
+			)
+			(property
+				(name "MAXIMUM_PACKAGE_HEIGHT")
+				(value "7.87mm")
+			)
+			(property
+				(name "Package")
+				(value "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+			)
+			(property
+				(name "STANDARD")
+				(value "IPC 7351B")
+			)
+			(property
+				(name "PARTREV")
+				(value "5")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "2N5551")
+			)
+			(property
+				(name "Description_1")
+				(value "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+			)
+			(property
+				(name "Availability")
+				(value "In Stock")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "ON SEMICONDUCTOR")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a9a02a4e-8e5c-41e5-a71a-672a59b739e1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q6")
+			(value "2N5551")
+			(footprint "2N5551:TO92127P520H787-3")
+			(fields
+				(field
+					(name "MF") "ON Semiconductor")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "7.87mm")
+				(field
+					(name "Package") "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "IPC 7351B")
+				(field
+					(name "PARTREV") "5")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+				(field
+					(name "MP") "2N5551")
+				(field
+					(name "Description_1") "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+				(field
+					(name "Availability") "In Stock")
+				(field
+					(name "MANUFACTURER") "ON SEMICONDUCTOR")
+				(field
+					(name "Footprint") "2N5551:TO92127P520H787-3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "2N5551")
+				(part "2N5551")
+				(description "")
+			)
+			(property
+				(name "MF")
+				(value "ON Semiconductor")
+			)
+			(property
+				(name "MAXIMUM_PACKAGE_HEIGHT")
+				(value "7.87mm")
+			)
+			(property
+				(name "Package")
+				(value "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+			)
+			(property
+				(name "STANDARD")
+				(value "IPC 7351B")
+			)
+			(property
+				(name "PARTREV")
+				(value "5")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "2N5551")
+			)
+			(property
+				(name "Description_1")
+				(value "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+			)
+			(property
+				(name "Availability")
+				(value "In Stock")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "ON SEMICONDUCTOR")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8608f7b1-ca74-4456-b883-4d8d3e3bcd71")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q7")
+			(value "2N5551")
+			(footprint "2N5551:TO92127P520H787-3")
+			(fields
+				(field
+					(name "MF") "ON Semiconductor")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "7.87mm")
+				(field
+					(name "Package") "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "IPC 7351B")
+				(field
+					(name "PARTREV") "5")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+				(field
+					(name "MP") "2N5551")
+				(field
+					(name "Description_1") "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+				(field
+					(name "Availability") "In Stock")
+				(field
+					(name "MANUFACTURER") "ON SEMICONDUCTOR")
+				(field
+					(name "Footprint") "2N5551:TO92127P520H787-3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "2N5551")
+				(part "2N5551")
+				(description "")
+			)
+			(property
+				(name "MF")
+				(value "ON Semiconductor")
+			)
+			(property
+				(name "MAXIMUM_PACKAGE_HEIGHT")
+				(value "7.87mm")
+			)
+			(property
+				(name "Package")
+				(value "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+			)
+			(property
+				(name "STANDARD")
+				(value "IPC 7351B")
+			)
+			(property
+				(name "PARTREV")
+				(value "5")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "2N5551")
+			)
+			(property
+				(name "Description_1")
+				(value "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+			)
+			(property
+				(name "Availability")
+				(value "In Stock")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "ON SEMICONDUCTOR")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8843f6a0-73c9-4f52-a6bd-5ba8ba8bce6a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q8")
+			(value "BC557")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(datasheet "https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf")
+			(description "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf")
+				(field
+					(name "Description") "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "BC557")
+				(description "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "PNP Transistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO?92*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2d15bae3-d611-430a-a9bc-ff2cfafc46bf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q9")
+			(value "BC557")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(datasheet "https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf")
+			(description "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf")
+				(field
+					(name "Description") "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "BC557")
+				(description "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "PNP Transistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO?92*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9888744f-aabf-4398-908f-a541ce1fc56a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q10")
+			(value "BC557")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(datasheet "https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf")
+			(description "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf")
+				(field
+					(name "Description") "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "BC557")
+				(description "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "PNP Transistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO?92*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "aa2d8811-1f5b-4699-b736-22c2a2fdd9b6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q11")
+			(value "BC557")
+			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(datasheet "https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf")
+			(description "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf")
+				(field
+					(name "Description") "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "BC557")
+				(description "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "PNP Transistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO?92*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "08dfb263-f807-4280-bcbf-f69dcb68b93f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "10k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7c1d4c2f-d25a-4990-ab91-3653663ba390")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "2.2k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2792204d-8d91-4dc9-aaf6-71d8338e4c01")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "2.2k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c3111b92-3c1b-452e-83e5-14ae2a323f6e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "2.2k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "718d138d-0b06-4352-a67d-2c3806e31ede")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "220")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7646984c-e107-45e5-a4af-cbf4fdaddf1c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "120")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b115a12c-0e15-453c-bc28-0516722ab026")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "120")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f186d871-75f9-4de1-873f-cd123d60aaa3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "220")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ce115a1d-d5c7-478e-a63f-7c804202e57c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "120")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a9062f22-295b-4ef1-aff6-56608632e64f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "120")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5df7b988-55f2-4f39-a8fc-1fb04f55c762")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "220")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fdefd4b7-6dfc-42c9-bc58-a83bc0b37b36")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "120")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ba6f36a8-97e3-466d-a701-d357c0912ef6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "120")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "67de27bc-b644-4f58-a178-0cbf8e08d7c9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "220")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8be30a7e-9147-44ea-9cc9-4220e7394044")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "120")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "001bc3e0-6fbb-4e0e-b62d-ce3f262e2d26")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "120")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cd9fd159-7ed2-4412-9789-bee02722b7c5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R17")
+			(value "10k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a1167384-64ec-44b9-837f-267745c61419")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R18")
+			(value "10k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5f3fcf21-2c6c-4e0d-ad4a-69fec92dfa99")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "10k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a7409a82-db40-464e-85ca-d6541b26d012")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "2.2k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6c335cff-4dbb-4627-a503-57ed996c6d0a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R21")
+			(value "2.2k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e3318739-d94a-4307-8fbe-ecb9f64d3808")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R22")
+			(value "2.2k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d9368ffd-8a3d-48da-9294-049d76b57f98")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R23")
+			(value "2.2k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fd1f4ad4-6156-478b-bccd-58a66914c362")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R24")
+			(value "1k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f7452c0f-70af-4ddc-8a02-44bbdd16f3cf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R25")
+			(value "1k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fe1d0537-3593-4387-b2eb-db607bb58258")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R26")
+			(value "1k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "313d7d32-f3d3-40ac-9e2f-085ac7848afc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R27")
+			(value "1k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "48002a42-2108-404e-9457-ff9a548e3f04")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "HC-SR04")
+			(footprint "HC-SR04:XCVR_HC-SR04")
+			(fields
+				(field
+					(name "MF") "OSEPP")
+				(field
+					(name "Description_1") "Ultrasonic Sensor Module,Rectangular,20-4000 mm,5 V,15 mA,Arduino Compatible | OSEPP HC-SR04")
+				(field
+					(name "Package") "None")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/HC-SR04/OSEPP/view-part/?ref=eda")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/HC-SR04/OSEPP/view-part/?ref=snap")
+				(field
+					(name "MP") "HC-SR04")
+				(field
+					(name "Availability") "In Stock")
+				(field
+					(name "MANUFACTURER") "Osepp")
+				(field
+					(name "Footprint") "HC-SR04:XCVR_HC-SR04")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "HC-SR04")
+				(part "HC-SR04")
+				(description "")
+			)
+			(property
+				(name "MF")
+				(value "OSEPP")
+			)
+			(property
+				(name "Description_1")
+				(value "Ultrasonic Sensor Module,Rectangular,20-4000 mm,5 V,15 mA,Arduino Compatible | OSEPP HC-SR04")
+			)
+			(property
+				(name "Package")
+				(value "None")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/HC-SR04/OSEPP/view-part/?ref=eda")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/HC-SR04/OSEPP/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "HC-SR04")
+			)
+			(property
+				(name "Availability")
+				(value "In Stock")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "Osepp")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b50ac304-e0ac-46df-b2fc-204589d491e4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+			(footprint "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER:IC_DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+			(description "Stepper motor controler; IC: DRV8825; 1.5A; Uin mot: 8.2÷45V")
+			(fields
+				(field
+					(name "MF") "Pololu")
+				(field
+					(name "PACKAGE") "None")
+				(field
+					(name "PRICE") "None")
+				(field
+					(name "Package") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/DRV8825%20STEPPER%20MOTOR%20DRIVER%20CARRIER/Pololu/view-part/?ref=eda")
+				(field
+					(name "Price") "None")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/DRV8825%20STEPPER%20MOTOR%20DRIVER%20CARRIER/Pololu/view-part/?ref=snap")
+				(field
+					(name "MP") "DRV8825 STEPPER MOTOR DRIVER CARRIER")
+				(field
+					(name "Availability") "Not in stock")
+				(field
+					(name "AVAILABILITY") "Unavailable")
+				(field
+					(name "Description_1") "Stepper, Bipolar 8.2 ~ 45VDC Supply 1.5A 8.2 ~ 45V Load")
+				(field
+					(name "Footprint") "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER:IC_DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Stepper motor controler; IC: DRV8825; 1.5A; Uin mot: 8.2÷45V")
+			)
+			(libsource
+				(lib "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+				(part "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+				(description "Stepper motor controler; IC: DRV8825; 1.5A; Uin mot: 8.2÷45V")
+			)
+			(property
+				(name "MF")
+				(value "Pololu")
+			)
+			(property
+				(name "PACKAGE")
+				(value "None")
+			)
+			(property
+				(name "PRICE")
+				(value "None")
+			)
+			(property
+				(name "Package")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/DRV8825%20STEPPER%20MOTOR%20DRIVER%20CARRIER/Pololu/view-part/?ref=eda")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/DRV8825%20STEPPER%20MOTOR%20DRIVER%20CARRIER/Pololu/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "DRV8825 STEPPER MOTOR DRIVER CARRIER")
+			)
+			(property
+				(name "Availability")
+				(value "Not in stock")
+			)
+			(property
+				(name "AVAILABILITY")
+				(value "Unavailable")
+			)
+			(property
+				(name "Description_1")
+				(value "Stepper, Bipolar 8.2 ~ 45VDC Supply 1.5A 8.2 ~ 45V Load")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "15228858-79e9-4fe1-9456-187a49240fea")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+			(footprint "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER:IC_DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+			(description "Stepper motor controler; IC: DRV8825; 1.5A; Uin mot: 8.2÷45V")
+			(fields
+				(field
+					(name "MF") "Pololu")
+				(field
+					(name "PACKAGE") "None")
+				(field
+					(name "PRICE") "None")
+				(field
+					(name "Package") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/DRV8825%20STEPPER%20MOTOR%20DRIVER%20CARRIER/Pololu/view-part/?ref=eda")
+				(field
+					(name "Price") "None")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/DRV8825%20STEPPER%20MOTOR%20DRIVER%20CARRIER/Pololu/view-part/?ref=snap")
+				(field
+					(name "MP") "DRV8825 STEPPER MOTOR DRIVER CARRIER")
+				(field
+					(name "Availability") "Not in stock")
+				(field
+					(name "AVAILABILITY") "Unavailable")
+				(field
+					(name "Description_1") "Stepper, Bipolar 8.2 ~ 45VDC Supply 1.5A 8.2 ~ 45V Load")
+				(field
+					(name "Footprint") "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER:IC_DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Stepper motor controler; IC: DRV8825; 1.5A; Uin mot: 8.2÷45V")
+			)
+			(libsource
+				(lib "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+				(part "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+				(description "Stepper motor controler; IC: DRV8825; 1.5A; Uin mot: 8.2÷45V")
+			)
+			(property
+				(name "MF")
+				(value "Pololu")
+			)
+			(property
+				(name "PACKAGE")
+				(value "None")
+			)
+			(property
+				(name "PRICE")
+				(value "None")
+			)
+			(property
+				(name "Package")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/DRV8825%20STEPPER%20MOTOR%20DRIVER%20CARRIER/Pololu/view-part/?ref=eda")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/DRV8825%20STEPPER%20MOTOR%20DRIVER%20CARRIER/Pololu/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "DRV8825 STEPPER MOTOR DRIVER CARRIER")
+			)
+			(property
+				(name "Availability")
+				(value "Not in stock")
+			)
+			(property
+				(name "AVAILABILITY")
+				(value "Unavailable")
+			)
+			(property
+				(name "Description_1")
+				(value "Stepper, Bipolar 8.2 ~ 45VDC Supply 1.5A 8.2 ~ 45V Load")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1117df44-a91e-4ea5-b354-cbc217bb4a52")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "ZC142200")
+			(footprint "ZC142200:MODULE_ZC142200")
+			(fields
+				(field
+					(name "MF") "YKS")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "37.5mm")
+				(field
+					(name "Package") "None")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/ZC142200/YKS/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "Manufacturer Recommendations")
+				(field
+					(name "PARTREV") "N/A")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/ZC142200/YKS/view-part/?ref=snap")
+				(field
+					(name "MP") "ZC142200")
+				(field
+					(name "Description_1") "1pc HC-05 6 Pin Wireless Bluetooth RF Transceiver Module Serial For Arduino")
+				(field
+					(name "Availability") "Not in stock")
+				(field
+					(name "MANUFACTURER") "YKS")
+				(field
+					(name "Footprint") "ZC142200:MODULE_ZC142200")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ZC142200")
+				(part "ZC142200")
+				(description "")
+			)
+			(property
+				(name "MF")
+				(value "YKS")
+			)
+			(property
+				(name "MAXIMUM_PACKAGE_HEIGHT")
+				(value "37.5mm")
+			)
+			(property
+				(name "Package")
+				(value "None")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/ZC142200/YKS/view-part/?ref=eda")
+			)
+			(property
+				(name "STANDARD")
+				(value "Manufacturer Recommendations")
+			)
+			(property
+				(name "PARTREV")
+				(value "N/A")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/ZC142200/YKS/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "ZC142200")
+			)
+			(property
+				(name "Description_1")
+				(value "1pc HC-05 6 Pin Wireless Bluetooth RF Transceiver Module Serial For Arduino")
+			)
+			(property
+				(name "Availability")
+				(value "Not in stock")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "YKS")
+			)
+			(property
+				(name "Sheetname")
+				(value "TPOMovil")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TPOMovil.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "25ddd416-0262-4d86-ad9c-66d6f6cd9724")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "2N5551")
+			(part "2N5551")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "2N5551")
+				(field
+					(name "Footprint") "2N5551:TO92127P520H787-3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+				(field
+					(name "MF") "ON Semiconductor")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "7.87mm")
+				(field
+					(name "Package") "E-PKG AXIAL-LEADED-2 ON Semiconductor")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "IPC 7351B")
+				(field
+					(name "PARTREV") "5")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap")
+				(field
+					(name "MP") "2N5551")
+				(field
+					(name "Description_1") "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)")
+				(field
+					(name "Availability") "In Stock")
+				(field
+					(name "MANUFACTURER") "ON SEMICONDUCTOR")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+			(part "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+			(description "Stepper motor controler; IC: DRV8825; 1.5A; Uin mot: 8.2÷45V")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+				(field
+					(name "Footprint") "DRV8825_STEPPER_MOTOR_DRIVER_CARRIER:IC_DRV8825_STEPPER_MOTOR_DRIVER_CARRIER")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Stepper motor controler; IC: DRV8825; 1.5A; Uin mot: 8.2÷45V")
+				(field
+					(name "MF") "Pololu")
+				(field
+					(name "PACKAGE") "None")
+				(field
+					(name "PRICE") "None")
+				(field
+					(name "Package") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/DRV8825%20STEPPER%20MOTOR%20DRIVER%20CARRIER/Pololu/view-part/?ref=eda")
+				(field
+					(name "Price") "None")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/DRV8825%20STEPPER%20MOTOR%20DRIVER%20CARRIER/Pololu/view-part/?ref=snap")
+				(field
+					(name "MP") "DRV8825 STEPPER MOTOR DRIVER CARRIER")
+				(field
+					(name "Availability") "Not in stock")
+				(field
+					(name "AVAILABILITY") "Unavailable")
+				(field
+					(name "Description_1") "Stepper, Bipolar 8.2 ~ 45VDC Supply 1.5A 8.2 ~ 45V Load")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~{EN}")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "M0")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "M1")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "M2")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "~{RST}")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "~{SLP}")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "STEP")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "DIR")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "10")
+					(name "~{FLT}")
+					(type "output")
+				)
+				(pin
+					(num "11")
+					(name "A2")
+					(type "output")
+				)
+				(pin
+					(num "12")
+					(name "A1")
+					(type "output")
+				)
+				(pin
+					(num "13")
+					(name "B1")
+					(type "output")
+				)
+				(pin
+					(num "14")
+					(name "B2")
+					(type "output")
+				)
+				(pin
+					(num "15")
+					(name "GND_MOT")
+					(type "power_in")
+				)
+				(pin
+					(num "16")
+					(name "VMOT")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED_RGBA")
+			(description "RGB LED, red/green/blue/anode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED_RGBA")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RGB LED, red/green/blue/anode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "RK")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GK")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "BK")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "HC-SR04")
+			(part "HC-SR04")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "HC-SR04")
+				(field
+					(name "Footprint") "HC-SR04:XCVR_HC-SR04")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+				(field
+					(name "MF") "OSEPP")
+				(field
+					(name "Description_1") "Ultrasonic Sensor Module,Rectangular,20-4000 mm,5 V,15 mA,Arduino Compatible | OSEPP HC-SR04")
+				(field
+					(name "Package") "None")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/HC-SR04/OSEPP/view-part/?ref=eda")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/HC-SR04/OSEPP/view-part/?ref=snap")
+				(field
+					(name "MP") "HC-SR04")
+				(field
+					(name "Availability") "In Stock")
+				(field
+					(name "MANUFACTURER") "Osepp")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "TRIG")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "ECHO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "LPC845")
+			(part "LPC845-BRK")
+			(description "LPC845-BRK")
+			(docs "https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/general-purpose-mcus/lpc800-cortex-m0-plus-/lpc845-breakout-board-for-lpc84x-family-mcus:LPC845-BRK")
+			(fields
+				(field
+					(name "Reference") "MD")
+				(field
+					(name "Value") "LPC845-BRK")
+				(field
+					(name "Footprint") "NXP_Semiconductors-LPC845-BRK-*")
+				(field
+					(name "Datasheet") "https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/general-purpose-mcus/lpc800-cortex-m0-plus-/lpc845-breakout-board-for-lpc84x-family-mcus:LPC845-BRK")
+				(field
+					(name "Description") "LPC845-BRK")
+				(field
+					(name "automotive") "No")
+				(field
+					(name "category") "UNK")
+				(field
+					(name "device class L1") "Integrated Circuits (ICs)")
+				(field
+					(name "device class L2") "Embedded Processors and Controllers")
+				(field
+					(name "device class L3") "unset")
+				(field
+					(name "digikey description") "MCUXPRESSO LPC84X EVAL BRD")
+				(field
+					(name "digikey part number") "568-15261-ND")
+				(field
+					(name "lead free") "Yes")
+				(field
+					(name "library id") "09fd6f3282c52000")
+				(field
+					(name "manufacturer") "NXP Semiconductors")
+				(field
+					(name "mouser part number") "771-LPC845-BRK")
+				(field
+					(name "number of I/Os") "38")
+				(field
+					(name "package") "EVAL_BOARD_LPC845")
+				(field
+					(name "rohs") "Yes")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "PIO0_16")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "PIO0_17")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "PIO0_18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "PIO0_19")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "PIO0_20")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "PIO0_21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "PIO0_22")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "PIO0_23")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "PIO0_05/~{RESET}")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "PIO0_24/TXD")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "PIO0_25/RXD")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "PIO0_26")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "PIO0_27")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "PIO0_28")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "PIO0_29")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "PIO0_30")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "PIO0_31")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "PIO0_09")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "PIO0_08")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "21")
+					(name "PIO0_08")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "PIO0_09")
+					(type "bidirectional")
+				)
+				(pin
+					(num "23")
+					(name "PIO0_10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "PIO0_11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "PIO0_12/ISP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "PIO0_13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "PIO0_14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "PIO0_15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "29")
+					(name "PIO1_2/RED_LED")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "PIO1_1/BLUE_LED")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "PIO1_0/GREEN_LED")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "PIO0_07/ADC/POT")
+					(type "bidirectional")
+				)
+				(pin
+					(num "33")
+					(name "PIO0_06")
+					(type "bidirectional")
+				)
+				(pin
+					(num "34")
+					(name "PIO0_05/~{RESET}")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "PIO0_04/USER")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "PIO0_03/SWCLK")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "PIO0_02/SWDIO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "PIO0_01")
+					(type "bidirectional")
+				)
+				(pin
+					(num "39")
+					(name "PIO0_00")
+					(type "bidirectional")
+				)
+				(pin
+					(num "40")
+					(name "VDD")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Motor")
+			(part "Stepper_Motor_bipolar")
+			(description "4-wire bipolar stepper motor")
+			(docs "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0")
+			(footprints
+				(fp "PinHeader*P2.54mm*Vertical*")
+				(fp "TerminalBlock*")
+				(fp "Motor*")
+			)
+			(fields
+				(field
+					(name "Reference") "M")
+				(field
+					(name "Value") "Stepper_Motor_bipolar")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0")
+				(field
+					(name "Description") "4-wire bipolar stepper motor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "-")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Transistor_BJT")
+			(part "BC557")
+			(description "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			(docs "https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf")
+			(footprints
+				(fp "TO?92*")
+			)
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "BC557")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf")
+				(field
+					(name "Description") "0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "C")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "E")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ZC142200")
+			(part "ZC142200")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ZC142200")
+				(field
+					(name "Footprint") "ZC142200:MODULE_ZC142200")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+				(field
+					(name "MF") "YKS")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "37.5mm")
+				(field
+					(name "Package") "None")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/ZC142200/YKS/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "Manufacturer Recommendations")
+				(field
+					(name "PARTREV") "N/A")
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/ZC142200/YKS/view-part/?ref=snap")
+				(field
+					(name "MP") "ZC142200")
+				(field
+					(name "Description_1") "1pc HC-05 6 Pin Wireless Bluetooth RF Transceiver Module Serial For Arduino")
+				(field
+					(name "Availability") "Not in stock")
+				(field
+					(name "MANUFACTURER") "YKS")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "STATE")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "RX")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "TX")
+					(type "output")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "EN")
+					(type "input")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Motor")
+			(uri "${KICAD10_SYMBOL_DIR}/Motor.kicad_sym")
+		)
+		(library
+			(logical "Transistor_BJT")
+			(uri "${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "Q10")
+				(pin "3")
+				(pinfunction "E_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q11")
+				(pin "3")
+				(pinfunction "E_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q8")
+				(pin "3")
+				(pinfunction "E_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q9")
+				(pin "3")
+				(pinfunction "E_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "VCC_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "+12V")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "VMOT_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "16")
+				(pinfunction "VMOT_16")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "20")
+				(pinfunction "GND_20")
+				(pintype "power_in")
+			)
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "GND_MOT_15")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "M0_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "M1_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "M2_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "GND_9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "15")
+				(pinfunction "GND_MOT_15")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "M1_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U3")
+				(pin "9")
+				(pinfunction "GND_9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "4")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "4")
+				(pinfunction "A_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q8")
+				(pin "1")
+				(pinfunction "C_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "Net-(D1-BK)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "3")
+				(pinfunction "BK_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "Net-(D1-GK)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "GK_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "Net-(D1-RK)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "RK_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "Net-(D2-A)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "4")
+				(pinfunction "A_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q9")
+				(pin "1")
+				(pinfunction "C_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "Net-(D2-BK)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "3")
+				(pinfunction "BK_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "Net-(D2-GK)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "GK_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "Net-(D2-RK)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "RK_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "Net-(D3-A)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "4")
+				(pinfunction "A_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q10")
+				(pin "1")
+				(pinfunction "C_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "Net-(D3-BK)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "3")
+				(pinfunction "BK_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "Net-(D3-GK)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "GK_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(D3-RK)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "RK_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(D4-A)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "4")
+				(pinfunction "A_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q11")
+				(pin "1")
+				(pinfunction "C_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(D4-BK)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "3")
+				(pinfunction "BK_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "Net-(D4-GK)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "2")
+				(pinfunction "GK_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "Net-(D4-RK)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "1")
+				(pinfunction "RK_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(M1--)")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "2")
+				(pinfunction "-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "A1_12")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(M2--)")
+			(class "Default")
+			(node
+				(ref "M2")
+				(pin "2")
+				(pinfunction "-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "M3")
+				(pin "2")
+				(pinfunction "-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "12")
+				(pinfunction "A1_12")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(MD1-PIO0_00)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "39")
+				(pinfunction "PIO0_00_39")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U4")
+				(pin "2")
+				(pinfunction "RX_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(MD1-PIO0_01)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "38")
+				(pinfunction "PIO0_01_38")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U4")
+				(pin "3")
+				(pinfunction "TX_3")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(MD1-PIO0_02{slash}SWDIO)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "37")
+				(pinfunction "PIO0_02/SWDIO_37")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "DIR_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "25")
+			(name "Net-(MD1-PIO0_03{slash}SWCLK)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "36")
+				(pinfunction "PIO0_03/SWCLK_36")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "STEP_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "26")
+			(name "Net-(MD1-PIO0_04{slash}USER)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "35")
+				(pinfunction "PIO0_04/USER_35")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "~{EN}_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "27")
+			(name "Net-(MD1-PIO0_13)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "26")
+				(pinfunction "PIO0_13_26")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "8")
+				(pinfunction "DIR_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "28")
+			(name "Net-(MD1-PIO0_14)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "27")
+				(pinfunction "PIO0_14_27")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "7")
+				(pinfunction "STEP_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "29")
+			(name "Net-(MD1-PIO0_16)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "1")
+				(pinfunction "PIO0_16_1")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "~{EN}_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "30")
+			(name "Net-(MD1-PIO0_17)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "2")
+				(pinfunction "PIO0_17_2")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R23")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "Net-(MD1-PIO0_18)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "3")
+				(pinfunction "PIO0_18_3")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R22")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "Net-(MD1-PIO0_19)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "4")
+				(pinfunction "PIO0_19_4")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R21")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "Net-(MD1-PIO0_20)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "5")
+				(pinfunction "PIO0_20_5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R20")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "Net-(MD1-PIO0_21)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "6")
+				(pinfunction "PIO0_21_6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "TRIG_2")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "35")
+			(name "Net-(MD1-PIO0_22)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "7")
+				(pinfunction "PIO0_22_7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "ECHO_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "36")
+			(name "Net-(MD1-PIO1_0{slash}GREEN_LED)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "31")
+				(pinfunction "PIO1_0/GREEN_LED_31")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "Net-(MD1-PIO1_1{slash}BLUE_LED)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "30")
+				(pinfunction "PIO1_1/BLUE_LED_30")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "Net-(MD1-PIO1_2{slash}RED_LED)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "29")
+				(pinfunction "PIO1_2/RED_LED_29")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "39")
+			(name "Net-(MD1-VDD)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "40")
+				(pinfunction "VDD_40")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "~{RST}_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "~{SLP}_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "~{RST}_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U3")
+				(pin "6")
+				(pinfunction "~{SLP}_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "40")
+			(name "Net-(Q1-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "Net-(Q1-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "42")
+			(name "Net-(Q2-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "43")
+			(name "Net-(Q2-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "Net-(Q3-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
+			(name "Net-(Q3-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q3")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "46")
+			(name "Net-(Q4-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "47")
+			(name "Net-(Q4-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q4")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "48")
+			(name "Net-(Q5-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "49")
+			(name "Net-(Q5-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q5")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R24")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "Net-(Q6-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "Net-(Q6-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q6")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R26")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "Net-(Q7-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R23")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "53")
+			(name "Net-(Q7-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q7")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R27")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "54")
+			(name "Net-(Q8-B)")
+			(class "Default")
+			(node
+				(ref "Q8")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R24")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "55")
+			(name "Net-(Q9-B)")
+			(class "Default")
+			(node
+				(ref "Q9")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "56")
+			(name "Net-(Q10-B)")
+			(class "Default")
+			(node
+				(ref "Q10")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R26")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "57")
+			(name "Net-(Q11-B)")
+			(class "Default")
+			(node
+				(ref "Q11")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R27")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "58")
+			(name "Net-(U2-A2)")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "A2_11")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "59")
+			(name "Net-(U2-B1)")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "B1_13")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "60")
+			(name "Net-(U2-B2)")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "B2_14")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "61")
+			(name "Net-(U3-A2)")
+			(class "Default")
+			(node
+				(ref "M2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "M3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "11")
+				(pinfunction "A2_11")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "62")
+			(name "Net-(U3-B1)")
+			(class "Default")
+			(node
+				(ref "M2")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "M3")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "13")
+				(pinfunction "B1_13")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "63")
+			(name "Net-(U3-B2)")
+			(class "Default")
+			(node
+				(ref "M2")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "M3")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "14")
+				(pinfunction "B2_14")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "64")
+			(name "Net-(U3-M0)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "M0_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "M2_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "65")
+			(name "unconnected-(MD1-PIO0_05{slash}~{RESET}-Pad9)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "9")
+				(pinfunction "PIO0_05/~{RESET}_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "66")
+			(name "unconnected-(MD1-PIO0_05{slash}~{RESET}-Pad34)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "34")
+				(pinfunction "PIO0_05/~{RESET}_34")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(MD1-PIO0_06-Pad33)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "33")
+				(pinfunction "PIO0_06_33")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(MD1-PIO0_07{slash}ADC{slash}POT-Pad32)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "32")
+				(pinfunction "PIO0_07/ADC/POT_32")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(MD1-PIO0_08-Pad19)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "19")
+				(pinfunction "PIO0_08_19")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(MD1-PIO0_08-Pad21)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "21")
+				(pinfunction "PIO0_08_21")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(MD1-PIO0_09-Pad18)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "18")
+				(pinfunction "PIO0_09_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(MD1-PIO0_09-Pad22)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "22")
+				(pinfunction "PIO0_09_22")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(MD1-PIO0_10-Pad23)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "23")
+				(pinfunction "PIO0_10_23")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(MD1-PIO0_11-Pad24)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "24")
+				(pinfunction "PIO0_11_24")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(MD1-PIO0_12{slash}ISP-Pad25)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "25")
+				(pinfunction "PIO0_12/ISP_25")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(MD1-PIO0_15-Pad28)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "28")
+				(pinfunction "PIO0_15_28")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "77")
+			(name "unconnected-(MD1-PIO0_23-Pad8)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "8")
+				(pinfunction "PIO0_23_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "78")
+			(name "unconnected-(MD1-PIO0_24{slash}TXD-Pad10)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "10")
+				(pinfunction "PIO0_24/TXD_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "79")
+			(name "unconnected-(MD1-PIO0_25{slash}RXD-Pad11)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "11")
+				(pinfunction "PIO0_25/RXD_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "80")
+			(name "unconnected-(MD1-PIO0_26-Pad12)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "12")
+				(pinfunction "PIO0_26_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "81")
+			(name "unconnected-(MD1-PIO0_27-Pad13)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "13")
+				(pinfunction "PIO0_27_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "82")
+			(name "unconnected-(MD1-PIO0_28-Pad14)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "14")
+				(pinfunction "PIO0_28_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "83")
+			(name "unconnected-(MD1-PIO0_29-Pad15)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "15")
+				(pinfunction "PIO0_29_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "84")
+			(name "unconnected-(MD1-PIO0_30-Pad16)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "16")
+				(pinfunction "PIO0_30_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "85")
+			(name "unconnected-(MD1-PIO0_31-Pad17)")
+			(class "Default")
+			(node
+				(ref "MD1")
+				(pin "17")
+				(pinfunction "PIO0_31_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "86")
+			(name "unconnected-(U2-~{FLT}-Pad10)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "~{FLT}_10")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "87")
+			(name "unconnected-(U3-~{FLT}-Pad10)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "10")
+				(pinfunction "~{FLT}_10")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "88")
+			(name "unconnected-(U4-EN-Pad6)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "6")
+				(pinfunction "EN_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "89")
+			(name "unconnected-(U4-STATE-Pad1)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "1")
+				(pinfunction "STATE_1")
+				(pintype "input")
+			)
+		)
+	)
+)

@@ -1,0 +1,7 @@
+(version 1)
+# Local fab: 0.4 mm clearance everywhere, except between the pads of the fine-pitch parts
+# whose footprints cannot meet it (SOT-23-5 regulator U5 and the staggered RGB LEDs D1-D4).
+(rule "fine_pitch_pads"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && (A.memberOfFootprint('U5') || A.memberOfFootprint('D?'))")
+	(constraint clearance (min 0.3mm)))
+
