@@ -5,6 +5,53 @@
 **Target fabrication:** homemade, CNC isolation milling (unplated holes), university CNC (Aspire + Candle)
 **Analyzers run:** `analyze_schematic.py`, `analyze_pcb.py --full --proximity`, `analyze_gerbers.py`, `cross_analysis.py`, `analyze_emc.py`, `analyze_thermal.py` (35 °C ambient), KiCad ERC and DRC (kicad-cli 9.0), plus two review helpers in `analysis/helpers/` (`pcbgeo.py`, `unplated_check.py`). Results: `analysis/2026-11-09_2046/`.
 
+## Update — schematic revision after the review (2026-11-09)
+
+The schematic was revised after this review (branch `feature/pcb-simple-faz`). ERC: 0 violations. **The PCB has not been redone yet**; the PCB findings below refer to the old 145 × 91 mm layout.
+
+### Corrections to this review
+
+- **W1 recommendation was wrong.** Using PIO0_31 (header pin 17) for the MCU RX is not possible: on the LPC845-BRK, PIO0_30 (pin 16, LCD_D6) and PIO0_31 are shorted by a 0 Ω resistor, R19 (NXP UM11181 Rev 1.1, section 8.5). The MCU RX now uses **PIO0_11 (pin 24)** instead.
+- **W4 is confirmed by NXP** (UM11181 section 6: the VDD header pin is an output; the board "may only be powered via USB"). Resolved the way the university kit does it: **JP1** between the 3.3 V regulator and VDD. **Remove JP1 before plugging the BRK's USB.**
+
+- **W5 accepted as-is:** the LCD stays powered at 5 V with 3.3 V logic, the same as the university kit's circuit (where it works). R/W is tied to GND, so the LCD can never drive 5 V back into the MCU.
+
+### Changes applied
+
+| Change | Detail |
+|---|---|
+| 3.3 V regulator | LP2985 (SOT-23-5) → **MCP1700-3302E, TO-92** (1 GND, 2 VIN, 3 VOUT; **max 6 V input**). Feeds VDD through JP1 (net `3V3_REG` → `+3V3`). |
+| 12 V removed from the board | J4 is now 2-pin (1 = +5 V, 2 = GND). **Motor 12 V goes from the PSU straight to the CNC Shield's own terminal.** GND stays common via the link header. |
+| Bluetooth | MCU TX → module RX on PIO0_24 (pin 10, the debug probe only listens there). Module TX → MCU RX on **PIO0_11 (pin 24)**, open-drain input with a 10 kΩ pull-up (R34) to 3.3 V. HC-06 socket order is now **RXD-TXD-GND-VCC** (pin 1 = RXD), the most common 4-pin module layout; check yours. The symbol now lives in the project library `HC-06.kicad_sym`. |
+| Buttons | R32/R33 removed: MARCHA_UP (PIO0_4) uses the BRK's own 10 kΩ pull-up, MARCHA_DOWN (PIO0_1) and PINT (PIO0_0) use internal pull-ups. |
+| LED drivers | R20–R23 2.2 k → 1 k (solid saturation with white, 36 mA). |
+| Added | C6 100 µF + C7 100 nF on +5 V at J4; H1–H4 M3 mounting holes. |
+| Footprints | LPC845-BRK with 1.0 mm holes; RGB LEDs with 1.6 mm pads; CNC link header reordered (5V, G, YS, YD, EN, XS, XD) without 12 V pads; several resistors as 7.62 / 10.16 mm horizontal (may go back to vertical depending on the final PCB approach). |
+
+### MCU pin map (current — use this one in the firmware)
+
+| Header pin | LPC845 pin | Function |
+|---|---|---|
+| 1 / 2 | PIO0_16 / PIO0_17 | STEP / DIR transmission stepper (shield Y) |
+| 3 | PIO0_18 | Drivers enable (shield EN) |
+| 4 / 5 | PIO0_19 / PIO0_20 | STEP / DIR engine stepper (shield X) |
+| 6 / 7 | PIO0_21 / PIO0_22 | HC-SR04 TRIG / ECHO |
+| 8 | PIO0_23 (ADC_3) | Brake pedal (FRENO) |
+| 10 | PIO0_24 | UART TX → HC-06 RXD |
+| 12–16, 19 | PIO0_26–30, PIO0_8 | LCD RS, E, D4, D5, D6, D7 |
+| 20 / 40 | GND / VDD | VDD fed through JP1 (or by the BRK's USB with JP1 removed) |
+| 22 | PIO0_9 | EN_C4 |
+| 24 | PIO0_11 | UART RX ← HC-06 TXD (open-drain pin, external pull-up R34) |
+| 26 / 27 / 28 | PIO0_13 / PIO0_14 / PIO0_15 | EN_C3 / EN_C2 / EN_C1 |
+| 29 / 30 / 31 | PIO1_2 / PIO1_1 / PIO1_0 | LED_B / LED_G / LED_R (also the BRK's own RGB LED, lit when low) |
+| 33 | PIO0_6 (ADC_1) | Throttle pedal (ACEL) |
+| 35 | PIO0_4 | MARCHA_UP (BRK pull-up + USER button in parallel) |
+| 38 | PIO0_1 | MARCHA_DOWN (enable internal pull-up) |
+| 39 | PIO0_0 | PINT_FALLA (enable internal pull-up) |
+| unused | 9/34 reset, 11 VCOM RX, 17 (tied to pin 16 by R19), 18 & 21 (duplicates of 22 & 19), 23, 25 ISP, 32 BRK pot, 36/37 SWD | leave unconnected |
+
+The original review follows unchanged.
+
 ## Verdict
 
 **The schematic is electrically sound. The PCB is NOT ready for homemade CNC fabrication as currently routed.**

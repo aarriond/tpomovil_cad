@@ -25,7 +25,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-40_W15.24mm_Socket"
+		(property "Footprint" "TPOMovil:LPC845-BRK_DIP40"
 			(at 0 10.16 0)
 			(effects
 				(font

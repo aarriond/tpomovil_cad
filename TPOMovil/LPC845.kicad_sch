@@ -28,7 +28,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DIP:DIP-40_W15.24mm_Socket"
+			(property "Footprint" "TPOMovil:LPC845-BRK_DIP40"
 				(at 0 10.16 0)
 				(effects
 					(font
@@ -1268,46 +1268,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(no_connect
-		(at 133.35 96.52)
-		(uuid "75a2aea6-8412-4751-ac01-3af4d7c46ef1")
-	)
-	(no_connect
-		(at 133.35 99.06)
-		(uuid "1458f871-2adb-4207-9280-6d5a403b39ca")
-	)
-	(no_connect
-		(at 167.64 111.76)
-		(uuid "03407f91-986d-49a4-81f1-23172d052433")
-	)
-	(no_connect
-		(at 167.64 121.92)
-		(uuid "0808a639-0d01-446f-abdf-159e5ac197c0")
-	)
-	(no_connect
-		(at 133.35 116.84)
-		(uuid "201a7772-105d-43ac-9b73-a318726e14f1")
-	)
-	(no_connect
-		(at 167.64 81.28)
-		(uuid "a584f207-426e-4828-ae43-28d0f3b5aae2")
-	)
-	(no_connect
-		(at 167.64 83.82)
-		(uuid "c3786989-3de3-4e30-862b-1c7f9b043cd8")
-	)
-	(no_connect
-		(at 167.64 88.9)
-		(uuid "dac906c1-bf66-4a26-82bb-1728dad39f8a")
-	)
-	(no_connect
-		(at 167.64 114.3)
-		(uuid "e06db18f-9201-4b34-82c8-c0f59d427457")
-	)
-	(no_connect
-		(at 133.35 93.98)
-		(uuid "e63b9674-9535-471a-8be5-437f6422099f")
-	)
 	(wire
 		(pts
 			(xy 107.95 101.6) (xy 133.35 101.6)
@@ -1340,7 +1300,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 96.52) (xy 193.04 96.52)
+			(xy 167.64 99.06) (xy 193.04 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1370,7 +1330,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 76.2) (xy 193.04 76.2)
+			(xy 167.64 78.74) (xy 193.04 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1380,7 +1340,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 78.74) (xy 193.04 78.74)
+			(xy 167.64 86.36) (xy 193.04 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1390,7 +1350,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 114.3) (xy 133.35 114.3)
+			(xy 167.64 114.3) (xy 193.04 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1430,7 +1390,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 101.6) (xy 193.04 101.6)
+			(xy 167.64 96.52) (xy 193.04 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1450,7 +1410,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 116.84) (xy 193.04 116.84)
+			(xy 107.95 96.52) (xy 133.35 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1470,7 +1430,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 99.06) (xy 193.04 99.06)
+			(xy 167.64 101.6) (xy 193.04 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1490,7 +1450,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 86.36) (xy 193.04 86.36)
+			(xy 167.64 76.2) (xy 193.04 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1570,7 +1530,7 @@
 	)
 	(hierarchical_label "LED_B"
 		(shape output)
-		(at 193.04 99.06 0)
+		(at 193.04 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1614,7 +1574,7 @@
 	)
 	(hierarchical_label "MARCHA_UP"
 		(shape input)
-		(at 193.04 78.74 0)
+		(at 193.04 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1669,12 +1629,12 @@
 	)
 	(hierarchical_label "BT_RX"
 		(shape output)
-		(at 193.04 116.84 0)
+		(at 107.95 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "42cce248-45cd-4634-b9b0-9ddf3ed45f43")
 	)
@@ -1691,12 +1651,12 @@
 	)
 	(hierarchical_label "BT_TX"
 		(shape input)
-		(at 107.95 114.3 180)
+		(at 193.04 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "47ab154b-f439-4901-9087-42c763844c50")
 	)
@@ -1735,7 +1695,7 @@
 	)
 	(hierarchical_label "MARCHA_DOWN"
 		(shape input)
-		(at 193.04 76.2 0)
+		(at 193.04 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1757,7 +1717,7 @@
 	)
 	(hierarchical_label "LED_G"
 		(shape output)
-		(at 193.04 96.52 0)
+		(at 193.04 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1790,7 +1750,7 @@
 	)
 	(hierarchical_label "LED_R"
 		(shape output)
-		(at 193.04 101.6 0)
+		(at 193.04 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1845,7 +1805,7 @@
 	)
 	(hierarchical_label "PINT_FALLA"
 		(shape input)
-		(at 193.04 86.36 0)
+		(at 193.04 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1957,7 +1917,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-40_W15.24mm_Socket"
+		(property "Footprint" "TPOMovil:LPC845-BRK_DIP40"
 			(at 119.38 63.5 0)
 			(effects
 				(font
@@ -2331,10 +2291,6 @@
 		)
 		(uuid "1e63f0b7-9324-46f5-b7b5-07498bc8e553")
 	)
-	(no_connect
-		(at 167.64 93.98)
-		(uuid "caed87bb-a209-4e2d-b604-8dab7adec19c")
-	)
 	(wire
 		(pts
 			(xy 107.95 119.38) (xy 133.35 119.38)
@@ -2354,5 +2310,49 @@
 			(type default)
 		)
 		(uuid "a49a775a-bcbb-4fca-a9d0-701f4c3d9282")
+	)
+	(no_connect
+		(at 133.35 93.98)
+		(uuid "0a8b3660-f6e1-425c-9fe0-1e60a2f778e3")
+	)
+	(no_connect
+		(at 133.35 99.06)
+		(uuid "eab0840f-ed87-4fe0-92e3-999d65047ab0")
+	)
+	(no_connect
+		(at 133.35 116.84)
+		(uuid "89d3ecb0-7456-4d45-b4dc-e52069e003ad")
+	)
+	(no_connect
+		(at 167.64 81.28)
+		(uuid "f354c3db-1a22-4781-ab71-c86a674b0e46")
+	)
+	(no_connect
+		(at 167.64 83.82)
+		(uuid "305bdaba-9a03-42f3-9ed8-e2e0b4bfbd58")
+	)
+	(no_connect
+		(at 167.64 88.9)
+		(uuid "44c355b0-95f4-41d4-9040-d743be21a15d")
+	)
+	(no_connect
+		(at 167.64 93.98)
+		(uuid "4b8cd489-2415-4566-a3ef-43ac4362c0df")
+	)
+	(no_connect
+		(at 167.64 111.76)
+		(uuid "1d72b877-0c27-406f-8a22-9b4bdd11885e")
+	)
+	(no_connect
+		(at 167.64 116.84)
+		(uuid "c25ae822-ca61-4e4c-b8bc-9a87294cdef4")
+	)
+	(no_connect
+		(at 167.64 121.92)
+		(uuid "c143a42b-907d-49b9-8f64-15a511e6d20d")
+	)
+	(no_connect
+		(at 133.35 114.3)
+		(uuid "823ab86e-07b9-44fb-9469-5ca1d9741e62")
 	)
 )

@@ -1,7 +1,14 @@
 (version 1)
-# Local fab: 0.4 mm clearance everywhere, except between the pads of the fine-pitch parts
-# whose footprints cannot meet it (SOT-23-5 regulator U5 and the staggered RGB LEDs D1-D4).
-(rule "fine_pitch_pads"
-	(condition "A.Type == 'Pad' && B.Type == 'Pad' && (A.memberOfFootprint('U5') || A.memberOfFootprint('D?'))")
-	(constraint clearance (min 0.3mm)))
+# Homemade single-sided board (CNC isolation milling), 0.5 mm clearance everywhere.
+# F.Cu holds ONLY the wire jumpers (straight segments between two 1.8/0.8 mm via holes).
+# The board must be single-sided copper-clad (or have its top copper fully removed).
+(rule "jumpers_only_on_top"
+	(layer F.Cu)
+	(condition "A.Type == 'Track'")
+	(constraint track_width (min 0.5mm)))
 
+# R31 (LCD backlight resistor) lies flat on the board UNDER the LCD module (module sits ~10 mm up on its header).
+(rule "R31_under_LCD"
+	(severity ignore)
+	(condition "A.Reference == 'R31' && B.Reference == 'DS1'")
+	(constraint courtyard_clearance (min 0mm)))
