@@ -1269,6 +1269,14 @@
 		)
 	)
 	(no_connect
+		(at 133.35 96.52)
+		(uuid "75a2aea6-8412-4751-ac01-3af4d7c46ef1")
+	)
+	(no_connect
+		(at 133.35 99.06)
+		(uuid "1458f871-2adb-4207-9280-6d5a403b39ca")
+	)
+	(no_connect
 		(at 167.64 111.76)
 		(uuid "03407f91-986d-49a4-81f1-23172d052433")
 	)
@@ -1283,10 +1291,6 @@
 	(no_connect
 		(at 167.64 81.28)
 		(uuid "a584f207-426e-4828-ae43-28d0f3b5aae2")
-	)
-	(no_connect
-		(at 167.64 116.84)
-		(uuid "c2e399ac-7d5e-4d38-b15e-dbf658ba04f8")
 	)
 	(no_connect
 		(at 167.64 83.82)
@@ -1386,7 +1390,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 99.06) (xy 133.35 99.06)
+			(xy 107.95 114.3) (xy 133.35 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1446,7 +1450,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 96.52) (xy 133.35 96.52)
+			(xy 167.64 116.84) (xy 193.04 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1665,12 +1669,12 @@
 	)
 	(hierarchical_label "BT_RX"
 		(shape output)
-		(at 107.95 96.52 180)
+		(at 193.04 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "42cce248-45cd-4634-b9b0-9ddf3ed45f43")
 	)
@@ -1687,7 +1691,7 @@
 	)
 	(hierarchical_label "BT_TX"
 		(shape input)
-		(at 107.95 99.06 180)
+		(at 107.95 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2340,10 +2344,6 @@
 			(type default)
 		)
 		(uuid "5c00322f-bcfb-4999-9cd4-95fbeb7db1a5")
-	)
-	(no_connect
-		(at 133.35 114.3)
-		(uuid "adc08730-c52e-4d41-9604-333754c952fe")
 	)
 	(wire
 		(pts

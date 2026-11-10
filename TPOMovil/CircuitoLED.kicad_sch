@@ -4570,7 +4570,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "1k"
 			(at 46.99 157.48 90)
 			(effects
 				(font
@@ -6391,7 +6391,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "1k"
 			(at 46.99 143.51 90)
 			(effects
 				(font
@@ -6459,7 +6459,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "1k"
 			(at 46.99 149.86 90)
 			(effects
 				(font
@@ -6663,7 +6663,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "1k"
 			(at 46.99 137.16 90)
 			(effects
 				(font
