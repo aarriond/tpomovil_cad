@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "TPOMovil.kicad_pro",
-  "current": "2026-11-07_1829",
+  "current": "2026-11-09_2046",
   "runs": {
     "2026-11-07_1747": {
       "source_hashes": {
@@ -54,6 +54,27 @@
         "schematic": "analyze_schematic.py TPOMovil.kicad_sch"
       },
       "generated": "2026-11-07T20:24:04-03:00",
+      "pinned": false
+    },
+    "2026-11-09_2046": {
+      "source_hashes": {
+        "TPOMovil.kicad_sch": "sha256:1671119e84926c9cfbda5dd9c86878a27d2e2b3fb4d1d090f9735cfa7fcb9829",
+        "TPOMovil.kicad_pcb": "sha256:7ef03a77e8bf9b6305e20158871a95753fbbf0d2559cd8c83cda11d5913c6b8f",
+        "schematic.json": "sha256:f3567561a06044535c4346358de4d67b10fc614e2cf754ad22b049d3c39a583f",
+        "pcb.json": "sha256:77a3e0580f29548000701d4c61a4ea620ec0b9bd0e92e299bf26061016abffad"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "gerber": "gerber.json",
+        "pcb": "pcb.json",
+        "cross_analysis": "cross_analysis.json",
+        "emc": "emc.json",
+        "thermal": "thermal.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py TPOMovil.kicad_sch"
+      },
+      "generated": "2026-11-09T20:46:22-03:00",
       "pinned": false
     }
   }
