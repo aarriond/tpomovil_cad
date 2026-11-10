@@ -7,7 +7,7 @@
 
 ## Update — schematic revision after the review (2026-11-09)
 
-The schematic was revised after this review (branch `feature/pcb-simple-faz`). ERC: 0 violations. **The PCB has not been redone yet**; the PCB findings below refer to the old 145 × 91 mm layout.
+The schematic was revised after this review (branch `feature/pcb-simple-faz`). ERC: 0 violations. The PCB was redone as a **single-sided 180 × 130 mm board for the toner-transfer (iron) method**: all copper on B.Cu plus a GND pour, 10 wire jumpers on the component side, 0.6 mm signal / 1.0 mm power tracks, 0.5 mm clearance. DRC: 0 violations, 0 unconnected, schematic parity OK. Printing and assembly instructions: `TPOMovil/fab/plancha/LEEME.md`. The PCB findings further below refer to the old 145 × 91 mm two-layer layout.
 
 ### Corrections to this review
 
