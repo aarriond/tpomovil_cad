@@ -26,6 +26,10 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 | Buttons | R32/R33 removed: MARCHA_UP (PIO0_4) uses the BRK's own 10 kΩ pull-up, MARCHA_DOWN (PIO0_1) and PINT (PIO0_0) use internal pull-ups. |
 | LED drivers | R20–R23 2.2 k → 1 k (solid saturation with white, 36 mA). |
 | Added | C6 100 µF + C7 100 nF on +5 V at J4; H1–H4 M3 mounting holes. |
+| ADC pull-downs | **R39 / R40 100 kΩ** from ADC_ACEL / ADC_FRENO to GND (after the RC filter). An unplugged pedal now reads 0 (idle / no brake) instead of floating; error with the pedal plugged in < 2.5 %. |
+| Boot glitch | **R35–R38 10 kΩ** base-to-GND on the four cathode NPNs (Q1, Q2, Q3, Q8). While the MCU is in reset its pins have pull-ups, so the cylinder LEDs could flash; with the pull-down the base stays ≈ 0.4 V. The colour NPNs (Q4/Q5/Q7) don't need it: a LED only lights with its cathode transistor on, and those pins are also pulled by the BRK's own RGB LED. On-time base current drops only 2.6 → 2.5 mA. |
+| LCD backlight | R31 270 Ω → **100 Ω** (≈ 15–20 mA instead of 4–7 mA). If the module already has its own backlight resistor and looks too bright, go back to 270 Ω. |
+| LED colour pins | LED_R / LED_G / LED_B moved to header pins 29 / 31 / 30 so each bus matches the colour of the BRK's on-board LED on the same pin. |
 | Footprints | LPC845-BRK with 1.0 mm holes; RGB LEDs with 1.6 mm pads; CNC link header reordered (5V, G, YS, YD, EN, XS, XD) without 12 V pads; several resistors as 7.62 / 10.16 mm horizontal (may go back to vertical depending on the final PCB approach). |
 
 ### MCU pin map (current — use this one in the firmware)
@@ -43,12 +47,27 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 | 22 | PIO0_9 | EN_C4 |
 | 24 | PIO0_11 | UART RX ← HC-06 TXD (open-drain pin, external pull-up R34) |
 | 26 / 27 / 28 | PIO0_13 / PIO0_14 / PIO0_15 | EN_C3 / EN_C2 / EN_C1 |
-| 29 / 30 / 31 | PIO1_2 / PIO1_1 / PIO1_0 | LED_B / LED_G / LED_R (also the BRK's own RGB LED, lit when low) |
+| 29 / 30 / 31 | PIO1_2 / PIO1_1 / PIO1_0 | LED_R / LED_B / LED_G — same colours as the BRK's own RGB LED on those pins (the BRK LED is lit when the pin is low, the cylinder bus when it is high) |
 | 33 | PIO0_6 (ADC_1) | Throttle pedal (ACEL) |
 | 35 | PIO0_4 | MARCHA_UP (BRK pull-up + USER button in parallel) |
 | 38 | PIO0_1 | MARCHA_DOWN (enable internal pull-up) |
 | 39 | PIO0_0 | PINT_FALLA (enable internal pull-up) |
 | unused | 9/34 reset, 11 VCOM RX, 17 (tied to pin 16 by R19), 18 & 21 (duplicates of 22 & 19), 23, 25 ISP, 32 BRK pot, 36/37 SWD | leave unconnected |
+
+### Notes for purchasing, assembly and firmware
+
+- **C6** 100 µF electrolytic: ≥ 10 V. **C5** 4.7 µF: multilayer ceramic (radial), 5 mm pitch.
+- **J4** has no reverse-polarity protection and the MCP1700 is rated 6 V max: mark "+5V / GND" clearly next to the terminal and check the PSU polarity before plugging in.
+- **RV1 / RV2** are JST-XH connectors to the external pedal pots (3V3 – wiper – GND), not on-board pots.
+- **PINT_FALLA** (PIO0_0): C3 is discharged at power-up, so the pin reads 0 for a few ms. Use a **falling-edge** interrupt (not low level), or enable it after ~20 ms, or every reset will raise a false fault.
+- **CNC Shield EN pull-up**: some CNC Shield V3 boards pull EN (D8) up to 5 V. If yours does, header pin 3 (PIO0_18) sees 5 V through that resistor: fine in digital mode with the MCU powered, but don't power the shield while the BRK is unpowered (with JP1 fitted both come up together). Never configure PIO0_18 as analog (ADC_8).
+- **PIO0_10** (header pin 23, unused) is true open-drain with no internal pull-up: configure it as an output driven low so it doesn't float.
+- **JP1** needs a 2.54 mm jumper shunt in the BOM.
+- **R31 100 Ω**: actual backlight current depends on whether the LCD module has its own series resistor (often ~100 Ω). Anything up to ~20 mA is fine.
+- **Resistor footprints** are currently mixed (2.54 mm vertical, 7.62 / 10.16 mm horizontal), a leftover of the single-sided layout attempt. Unify them once the PCB approach is chosen (10.16 mm horizontal for single-sided, so resistors can bridge tracks; 7.62 mm or vertical for double-sided).
+- **DRV8825**: the 17HS2408 motors are 0.6 A → set **Vref ≈ 0.3 V** on each driver before connecting them.
+- **RGB LEDs** (R-K-G-B, cathode = longest leg) and the **HC-06 pin order** (RXD-TXD-GND-VCC): check against the actual parts.
+- Power budget: +5 V ≈ 150 mA worst case (a 1 A supply is plenty); +3V3 far below the MCP1700's 250 mA.
 
 The original review follows unchanged.
 

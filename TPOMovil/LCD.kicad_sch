@@ -1447,7 +1447,7 @@
 				)
 			)
 		)
-		(property "Value" "270"
+		(property "Value" "100"
 			(at 162.56 69.85 90)
 			(effects
 				(font

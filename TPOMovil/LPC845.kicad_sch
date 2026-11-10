@@ -1528,7 +1528,7 @@
 		)
 		(uuid "f605d79d-0361-4368-9cd2-cfdf115bf4ad")
 	)
-	(hierarchical_label "LED_B"
+	(hierarchical_label "LED_R"
 		(shape output)
 		(at 193.04 101.6 0)
 		(effects
@@ -1715,7 +1715,7 @@
 		)
 		(uuid "a34b711e-2d68-4d72-9ffe-4fbfdf64dc12")
 	)
-	(hierarchical_label "LED_G"
+	(hierarchical_label "LED_B"
 		(shape output)
 		(at 193.04 99.06 0)
 		(effects
@@ -1748,7 +1748,7 @@
 		)
 		(uuid "b2aaafe2-6d64-497f-a360-c8fbc20c3a0d")
 	)
-	(hierarchical_label "LED_R"
+	(hierarchical_label "LED_G"
 		(shape output)
 		(at 193.04 96.52 0)
 		(effects
