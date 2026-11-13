@@ -91,7 +91,7 @@
 	(net 11 "/LCD/LCD_D4")
 	(net 12 "Net-(DS1-VO)")
 	(net 13 "Net-(DS1-LED(+))")
-	(net 14 "/LCD/LCD-RS")
+	(net 14 "/LCD/LCD_RS")
 	(net 15 "Net-(Q6-C)")
 	(net 16 "Net-(Q6-B)")
 	(net 17 "Net-(Q9-C)")
@@ -1201,7 +1201,7 @@
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 14 "/LCD/LCD-RS")
+			(net 14 "/LCD/LCD_RS")
 			(uuid "462d2538-f5a0-4f61-809f-b0363ddba9c8")
 		)
 		(pad "5" thru_hole oval
@@ -2048,7 +2048,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 14 "/LCD/LCD-RS")
+			(net 14 "/LCD/LCD_RS")
 			(uuid "5ee9a641-da86-470c-92ea-87798075c307")
 		)
 		(pad "13" thru_hole oval

@@ -1710,7 +1710,7 @@
 		)
 		(uuid "91794368-d081-409a-b08d-d076a5945708")
 	)
-	(hierarchical_label "LCD-RS"
+	(hierarchical_label "LCD_RS"
 		(shape output)
 		(at 107.95 101.6 180)
 		(effects

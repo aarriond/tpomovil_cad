@@ -1300,7 +1300,7 @@
 		)
 		(uuid "8c959686-f2de-45b2-ba8b-ad5c3aaee2b7")
 	)
-	(hierarchical_label "LCD-RS"
+	(hierarchical_label "LCD_RS"
 		(shape input)
 		(at 109.22 71.12 180)
 		(effects

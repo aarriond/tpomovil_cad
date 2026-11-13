@@ -407,7 +407,7 @@
 				(justify left top)
 			)
 		)
-		(pin "LCD-RS" input
+		(pin "LCD_RS" input
 			(at 91.44 144.78 0)
 			(uuid "b8311fb7-798f-4a4f-b1aa-7e219c3de173")
 			(effects
@@ -1029,7 +1029,7 @@
 				(justify left)
 			)
 		)
-		(pin "LCD-RS" output
+		(pin "LCD_RS" output
 			(at 107.95 144.78 180)
 			(uuid "056c0a5f-ed32-4402-b092-94e52614d0d1")
 			(effects
