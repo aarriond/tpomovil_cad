@@ -1052,4 +1052,15 @@
 		(color 0 0 0 0)
 		(uuid "edbd92c6-59f2-48af-9f93-2e85b78d8abe")
 	)
+	(text "ASSEMBLY - U2 (HC-06 socket)\n- Pin 1 = RXD (square pad). Before soldering the socket, put a marker dot\n  next to pin 1 on the component side; plug the module with its RXD on the dot.\n- Order on the board: RXD  TXD  GND  VCC. Reversed, the module gets 5 V on RXD."
+		(exclude_from_sim no)
+		(at 88.9 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d997243f-0b72-419e-9bdd-3bd7c161acad")
+	)
 )
