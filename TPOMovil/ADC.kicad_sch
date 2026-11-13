@@ -4,6 +4,12 @@
 	(generator_version "9.0")
 	(uuid "2458c6b6-636f-4a76-8357-b478718a0a2a")
 	(paper "A4")
+	(title_block
+		(title "Pedales: acelerador y freno (ADC)")
+		(date "2026-11-12")
+		(rev "3")
+		(company "UTN FRBA - Informática II - R2001 - Grupo 2")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers

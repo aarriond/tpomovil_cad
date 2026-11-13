@@ -4,6 +4,12 @@
 	(generator_version "9.0")
 	(uuid "fb934545-7b8e-45ba-8af2-cc00bca7935e")
 	(paper "A4")
+	(title_block
+		(title "Fuente: 5 V y regulador 3.3 V")
+		(date "2026-11-12")
+		(rev "3")
+		(company "UTN FRBA - Informática II - R2001 - Grupo 2")
+	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x03"
 			(pin_names

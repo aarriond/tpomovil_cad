@@ -4,6 +4,12 @@
 	(generator_version "9.0")
 	(uuid "e5f65c39-2b50-4ad0-87e5-c0b110a20be6")
 	(paper "A4")
+	(title_block
+		(title "LPC845-BRK")
+		(date "2026-11-12")
+		(rev "3")
+		(company "UTN FRBA - Informática II - R2001 - Grupo 2")
+	)
 	(lib_symbols
 		(symbol "LPC845_Custom:LPC845-BRK"
 			(pin_names

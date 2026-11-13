@@ -4,6 +4,12 @@
 	(generator_version "9.0")
 	(uuid "691bfaff-6171-40fd-aa17-267584b9a41e")
 	(paper "A4")
+	(title_block
+		(title "CNC Shield V3: motores paso a paso")
+		(date "2026-11-12")
+		(rev "3")
+		(company "UTN FRBA - Informática II - R2001 - Grupo 2")
+	)
 	(lib_symbols
 		(symbol "CNC_Shield_V3:CNC_Shield_V3"
 			(exclude_from_sim no)
