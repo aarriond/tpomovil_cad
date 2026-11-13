@@ -22,7 +22,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
 			(at 0 0 0)
 			(effects
 				(font
@@ -40,7 +40,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Modulo Bluetooth HC-06 (4 pines, orden RXD-TXD-GND-VCC)"
+		(property "Description" "Modulo Bluetooth HC-06 de 6 pines (POWER 3.6-6V, LEVEL 3.3V). Orden del conector: STATE-RXD-TXD-GND-VCC-EN"
 			(at 0 0 0)
 			(effects
 				(font
@@ -51,20 +51,38 @@
 		)
 		(symbol "HC-06_1_1"
 			(rectangle
-				(start 0 2.54)
-				(end 5.08 -7.62)
+				(start 0 5.08)
+				(end 15.24 -7.62)
 				(stroke
-					(width 0)
-					(type solid)
+					(width 0.254)
+					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 			(pin output line
-				(at 0 -2.54 180)
+				(at -2.54 0 0)
 				(length 2.54)
 				(name "TXD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -2.54 -2.54 0)
+				(length 2.54)
+				(name "RXD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -79,10 +97,10 @@
 					)
 				)
 			)
-			(pin input line
-				(at 0 -5.08 180)
+			(pin output line
+				(at 17.78 0 180)
 				(length 2.54)
-				(name "RXD"
+				(name "STATE"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -97,17 +115,17 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 2.54 2.54 90)
+			(pin input line
+				(at 17.78 -2.54 180)
 				(length 2.54)
-				(name "VCC"
+				(name "EN"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4"
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -116,7 +134,25 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 -7.62 270)
+				(at 7.62 7.62 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 7.62 -10.16 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -125,7 +161,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)

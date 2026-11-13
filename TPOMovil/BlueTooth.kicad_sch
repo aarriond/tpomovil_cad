@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Bluetooth HC-06")
-		(date "2026-11-12")
-		(rev "3")
+		(date "2026-11-13")
+		(rev "4")
 		(company "UTN FRBA - Informática II - R2001 - Grupo 2")
 	)
 	(lib_symbols
@@ -31,7 +31,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
 				(at 0 0 0)
 				(effects
 					(font
@@ -49,7 +49,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Modulo Bluetooth HC-06 (4 pines, orden RXD-TXD-GND-VCC)"
+			(property "Description" "Modulo Bluetooth HC-06 de 6 pines (POWER 3.6-6V, LEVEL 3.3V). Orden del conector: STATE-RXD-TXD-GND-VCC-EN"
 				(at 0 0 0)
 				(effects
 					(font
@@ -60,20 +60,38 @@
 			)
 			(symbol "HC-06_1_1"
 				(rectangle
-					(start 0 2.54)
-					(end 5.08 -7.62)
+					(start 0 5.08)
+					(end 15.24 -7.62)
 					(stroke
-						(width 0)
-						(type solid)
+						(width 0.254)
+						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
 				(pin output line
-					(at 0 -2.54 180)
+					(at -2.54 0 0)
 					(length 2.54)
 					(name "TXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 -2.54 0)
+					(length 2.54)
+					(name "RXD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -88,10 +106,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at 0 -5.08 180)
+				(pin output line
+					(at 17.78 0 180)
 					(length 2.54)
-					(name "RXD"
+					(name "STATE"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -106,17 +124,17 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 2.54 2.54 90)
+				(pin input line
+					(at 17.78 -2.54 180)
 					(length 2.54)
-					(name "VCC"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "4"
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -125,7 +143,25 @@
 					)
 				)
 				(pin power_in line
-					(at 2.54 -7.62 270)
+					(at 7.62 7.62 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 7.62 -10.16 90)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -134,7 +170,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -643,7 +679,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 68.58) (xy 114.3 86.36)
+			(xy 121.92 73.66) (xy 121.92 78.74)
 		)
 		(stroke
 			(width 0)
@@ -653,7 +689,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 48.26) (xy 114.3 58.42)
+			(xy 121.92 48.26) (xy 121.92 55.88)
 		)
 		(stroke
 			(width 0)
@@ -695,7 +731,7 @@
 	)
 	(symbol
 		(lib_id "HC-06:HC-06")
-		(at 111.76 60.96 0)
+		(at 114.3 63.5 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -703,7 +739,7 @@
 		(dnp no)
 		(uuid "3c84b136-3a8c-4d38-a4dc-747795bcb4e6")
 		(property "Reference" "U2"
-			(at 118.11 59.69 0)
+			(at 114.3 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -712,7 +748,7 @@
 			)
 		)
 		(property "Value" "HC-06"
-			(at 118.11 62.23 0)
+			(at 124.46 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -720,8 +756,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
-			(at 111.76 60.96 0)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
+			(at 114.3 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -730,7 +766,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 60.96 0)
+			(at 114.3 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -739,7 +775,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 111.76 60.96 0)
+			(at 114.3 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -747,17 +783,23 @@
 				(hide yes)
 			)
 		)
-		(pin "4"
-			(uuid "0ca1e092-855d-4939-96d8-3a184f7ec761")
+		(pin "1"
+			(uuid "ea1506db-2fee-4f11-97a9-37f9486c7ca4")
 		)
 		(pin "2"
 			(uuid "5842a99a-e9eb-46e6-85cf-b7a1b8fc2107")
 		)
-		(pin "1"
-			(uuid "ea1506db-2fee-4f11-97a9-37f9486c7ca4")
-		)
 		(pin "3"
 			(uuid "4ef468c9-f7bd-4e98-b1cd-311e5e360107")
+		)
+		(pin "4"
+			(uuid "0ca1e092-855d-4939-96d8-3a184f7ec761")
+		)
+		(pin "5"
+			(uuid "f300855c-e42f-4220-8f57-f7cd992f080f")
+		)
+		(pin "6"
+			(uuid "f66b2f9b-e699-428b-84fb-5d23199c8a15")
 		)
 		(instances
 			(project ""
@@ -770,7 +812,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 114.3 48.26 0)
+		(at 121.92 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -779,7 +821,7 @@
 		(fields_autoplaced yes)
 		(uuid "a09121e7-c75d-4325-a8fd-75365872e326")
 		(property "Reference" "#PWR017"
-			(at 114.3 52.07 0)
+			(at 121.92 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -788,7 +830,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 114.3 43.18 0)
+			(at 121.92 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -796,7 +838,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 48.26 0)
+			(at 121.92 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -805,7 +847,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 48.26 0)
+			(at 121.92 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -814,7 +856,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 114.3 48.26 0)
+			(at 121.92 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -836,7 +878,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 114.3 86.36 0)
+		(at 121.92 78.74 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -844,7 +886,7 @@
 		(dnp no)
 		(uuid "c98ab6e7-4cb8-4eeb-ae81-38719ed09c60")
 		(property "Reference" "#PWR016"
-			(at 114.3 92.71 0)
+			(at 121.92 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -853,7 +895,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 82.55 0)
+			(at 121.92 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -861,7 +903,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 86.36 0)
+			(at 121.92 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -870,7 +912,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 86.36 0)
+			(at 121.92 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -879,7 +921,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 114.3 86.36 0)
+			(at 121.92 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1052,7 +1094,11 @@
 		(color 0 0 0 0)
 		(uuid "edbd92c6-59f2-48af-9f93-2e85b78d8abe")
 	)
-	(text "ASSEMBLY - U2 (HC-06 socket)\n- Pin 1 = RXD (square pad). Before soldering the socket, put a marker dot\n  next to pin 1 on the component side; plug the module with its RXD on the dot.\n- Order on the board: RXD  TXD  GND  VCC. Reversed, the module gets 5 V on RXD."
+	(text "ASSEMBLY - U2 (6-pin Bluetooth module socket)
+- Order on the board: STATE  RXD  TXD  GND  VCC  EN. Pin 1 = STATE (square pad).
+  Before soldering the socket, put a marker dot next to pin 1 on the component side;
+  plug the module with its STATE pin on the dot. Reversed, the module gets 5 V on RXD.
+- STATE and EN are not used (left open). VCC 3.6-6 V: fed from +5V. RXD/TXD are 3.3 V logic."
 		(exclude_from_sim no)
 		(at 88.9 96.52 0)
 		(effects
@@ -1062,5 +1108,13 @@
 			(justify left top)
 		)
 		(uuid "d997243f-0b72-419e-9bdd-3bd7c161acad")
+	)
+	(no_connect
+		(at 132.08 63.5)
+		(uuid "a3496e25-6ef3-455f-92c1-d13ab6704056")
+	)
+	(no_connect
+		(at 132.08 66.04)
+		(uuid "2accca7d-50b7-4e24-9479-0b2ca25722d0")
 	)
 )

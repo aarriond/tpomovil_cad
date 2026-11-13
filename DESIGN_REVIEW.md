@@ -22,7 +22,7 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 |---|---|
 | 3.3 V regulator | LP2985 (SOT-23-5) → **MCP1700-3302E, TO-92** (1 GND, 2 VIN, 3 VOUT; **max 6 V input**). Feeds VDD through JP1 (net `3V3_REG` → `+3V3`). |
 | 12 V removed from the board | J1 is now 2-pin (1 = +5 V, 2 = GND). **Motor 12 V goes from the PSU straight to the CNC Shield's own terminal.** GND stays common via the link header. |
-| Bluetooth | MCU TX → module RX on PIO0_24 (pin 10, the debug probe only listens there). Module TX → MCU RX on **PIO0_11 (pin 24)**, open-drain input with a 10 kΩ pull-up (R32) to 3.3 V. HC-06 socket order is now **RXD-TXD-GND-VCC** (pin 1 = RXD), the most common 4-pin module layout; check yours. The symbol now lives in the project library `HC-06.kicad_sym`. |
+| Bluetooth | MCU TX → module RX on PIO0_24 (pin 10, the debug probe only listens there). Module TX → MCU RX on **PIO0_11 (pin 24)**, open-drain input with a 10 kΩ pull-up (R32) to 3.3 V. Since 2026-11-13 the socket is **6-pin, STATE-RXD-TXD-GND-VCC-EN** (pin 1 = STATE), matching the module actually used (POWER 3.6–6 V, LEVEL 3.3 V); STATE and EN are left open. The symbol lives in the project library `HC-06.kicad_sym`. |
 | Buttons | The old button pull-ups (the R32/R33 of that revision, not today's parts) were removed: MARCHA_UP (PIO0_4) uses the BRK's own 10 kΩ pull-up, MARCHA_DOWN (PIO0_1) and PINT (PIO0_0) use internal pull-ups. |
 | LED drivers | R20–R23 2.2 k → 1 k (solid saturation with white, 36 mA). |
 | Added | C6 100 µF + C7 100 nF on +5 V at J1; H1–H4 M3 mounting holes. |
@@ -67,14 +67,32 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 - **Resistor footprints** are currently mixed (2.54 mm vertical, 7.62 / 10.16 mm horizontal), a leftover of the single-sided layout attempt. Unify them once the PCB approach is chosen (10.16 mm horizontal for single-sided, so resistors can bridge tracks; 7.62 mm or vertical for double-sided).
 - **DRV8825**: the 17HS2408 motors are 0.6 A → set **Vref ≈ 0.3 V** on each driver before connecting them. **Done (confirmed 2026-11-12).** Set it again only if a driver is replaced or moved to another socket.
 - **Microstepping: 1/16** (200 × 16 = **3200 steps/rev**). On the DRV8825 that is **only the M2 jumper** under each driver; all three jumpers give 1/32 (all three = 1/16 only on an A4988). Firmware: STEP frequency = rpm × 3200 / 60, so 15–150 rpm = 800 Hz – 8 kHz.
-- **RGB LEDs** (R-K-G-B, cathode = longest leg) and the **HC-06 pin order** (RXD-TXD-GND-VCC): check against the actual parts.
-- **Copper pin labels** next to U1 (HC-SR04), U2 (HC-06) and SH1 (CNC Shield link) name the module pin on each pad; the square pad is pin 1. Fixed 2026-11-12: the U1 and SH1 labels were in reverse order (VCC was printed next to the GND pad), and U2 now uses the module's own names (RXD TXD GND VCC).
+- **RGB LEDs** (R-K-G-B, cathode = longest leg) and the **Bluetooth module pin order** (STATE-RXD-TXD-GND-VCC-EN, checked against the module on 2026-11-13): check the LEDs against the actual parts.
+- **Copper pin labels** next to U1 (HC-SR04), U2 (HC-06) and SH1 (CNC Shield link) name the module pin on each pad; the square pad is pin 1. Fixed 2026-11-12: the U1 and SH1 labels were in reverse order (VCC was printed next to the GND pad), and U2 now uses the module's own names (STA RXD TXD GND VCC EN since the 6-pin change of 2026-11-13).
 - **J1 reverse-polarity / overvoltage protection**: decided against (2026-11-12). Check the PSU polarity and never connect the 12 V motor supply to J1.
 - **Before 2026-11-12, `TPOMovil-cobre-1a1.pdf` was plotted from an out-of-date ground-pour fill.** A 19 cm² GND area around the LCD was missing, which left RV3 pin 3 (contrast pot GND) unconnected. The current PDF matches the board and the gerbers; discard any older printout.
 - **PIO0_8 / PIO0_9 are the LPC845's XTALIN / XTALOUT**, and they carry LCD D7 and EN_C4. **Checked on the board (2026-11-12): the BRK has no crystal fitted**, so both pins are free. Firmware rule: **don't enable XTALIN / XTALOUT in SWM `PINENABLE0`** (they are disabled after reset), and use PIO0_8 / PIO0_9 as plain GPIO.
-- **Assembly guide pin names** (`TPOMovil-armado.pdf`, front silkscreen): U1 VCC TRG ECO GND, U2 RXD TXD GND VCC, J1 +5V / GND. Mark pin 1 of U1 and U2 by hand before soldering the sockets.
+- **Assembly guide pin names** (`TPOMovil-armado.pdf`, front silkscreen): U1 VCC TRG ECO GND, U2 STATE RXD TXD GND VCC EN, J1 +5V / GND. Mark pin 1 of U1 (VCC) and U2 (STATE) by hand before soldering the sockets.
 - **Regenerating outputs**: run `python analysis/helpers/regen_fab.py` after any PCB or schematic change (see `analysis/README.md`).
 - Power budget: +5 V ≈ 150 mA worst case (a 1 A supply is plenty); +3V3 far below the MCP1700's 250 mA.
+
+### Bluetooth module: 6-pin socket (2026-11-13)
+
+The module on hand is the 6-pin breakout (back label "POWER: 3.6V-6V"), not a bare 4-pin HC-06. U2 changed accordingly:
+
+| Pin | Name | Use on this board |
+|---|---|---|
+| 1 (square) | STATE | Not connected. Goes high when a phone is paired (it also drives the module's LED). Could be read on a spare GPIO if the firmware ever needs a "connected" flag. |
+| 2 | RXD | Module UART input ← MCU TX (PIO0_24, net BT_RX). 3.3 V logic. |
+| 3 | TXD | Module UART output → MCU RX (PIO0_11, net BT_TX, 10k pull-up R32 to 3V3). |
+| 4 | GND | GND. |
+| 5 | VCC | +5V (module range 3.6–6 V; an on-module regulator makes 3.3 V). Do not feed it 3.3 V. |
+| 6 | EN / KEY | Not connected. Only used to enter AT-command mode (HC-05) or to switch the module off; not needed in normal data mode. |
+
+- Symbol: 6 pins, numbered in header order; STATE and EN have no-connect flags. Footprint: `PinSocket_1x06`.
+- PCB: U2 moved to (266, 187.46), so RXD to VCC keep the same pad positions as before; STATE is added above and EN below. The +5V track that ran straight up into the old VCC pad would have crossed the new EN pad, so it now runs x = 269 and comes in to VCC from the right. Copper label moved to x = 271.2 (`STA RXD TXD GND VCC EN`); silkscreen adds `STATE` and `EN`.
+- Checked by script: every new pad and track clears other nets by ≥ 0.56 mm (rule 0.5 mm).
+- **The GND pour fill was cleared from the board file** because the old fill overlapped the new STATE pad and the moved +5V track. **Gerbers, the plancha PDFs, `TPOMovil.pdf` and `TPOMovil.step` are not regenerated yet:** open the project in KiCad 9 and run `python analysis/helpers/regen_fab.py --drill --step` (it refills the pour, runs ERC/DRC and replots). Don't print the old `TPOMovil-cobre-1a1.pdf`.
 
 ### Part renumbering (2026-11-12)
 
