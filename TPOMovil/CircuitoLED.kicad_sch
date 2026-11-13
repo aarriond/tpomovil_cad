@@ -3393,7 +3393,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08dfb263-f807-4280-bcbf-f69dcb68b93f")
-		(property "Reference" "Q11"
+		(property "Reference" "Q10"
 			(at 68.58 46.99 90)
 			(effects
 				(font
@@ -3451,7 +3451,7 @@
 		(instances
 			(project "TPOMovil"
 				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/3fb74848-4eac-481f-9226-e404a7809b99"
-					(reference "Q11")
+					(reference "Q10")
 					(unit 1)
 				)
 			)
@@ -7035,7 +7035,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26a88f7a-7ce3-415a-a0f2-47f1dfc20025")
-		(property "Reference" "R35"
+		(property "Reference" "R33"
 			(at 60.96 168.91 0)
 			(effects
 				(font
@@ -7089,7 +7089,7 @@
 		(instances
 			(project "TPOMovil"
 				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/3fb74848-4eac-481f-9226-e404a7809b99"
-					(reference "R35")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -7131,7 +7131,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c42fcc6e-653d-49a4-bca7-07a51015c0b0")
-		(property "Reference" "R36"
+		(property "Reference" "R34"
 			(at 96.52 168.91 0)
 			(effects
 				(font
@@ -7185,7 +7185,7 @@
 		(instances
 			(project "TPOMovil"
 				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/3fb74848-4eac-481f-9226-e404a7809b99"
-					(reference "R36")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -7233,7 +7233,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be7fdb21-79a7-4009-8b14-cefa93b5d5a9")
-		(property "Reference" "R37"
+		(property "Reference" "R35"
 			(at 129.54 168.91 0)
 			(effects
 				(font
@@ -7287,7 +7287,7 @@
 		(instances
 			(project "TPOMovil"
 				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/3fb74848-4eac-481f-9226-e404a7809b99"
-					(reference "R37")
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -7335,7 +7335,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6401924e-7b7c-4f52-8350-167ed13294ec")
-		(property "Reference" "R38"
+		(property "Reference" "R36"
 			(at 162.56 168.91 0)
 			(effects
 				(font
@@ -7389,7 +7389,7 @@
 		(instances
 			(project "TPOMovil"
 				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/3fb74848-4eac-481f-9226-e404a7809b99"
-					(reference "R38")
+					(reference "R36")
 					(unit 1)
 				)
 			)

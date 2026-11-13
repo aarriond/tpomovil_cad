@@ -38,7 +38,7 @@ Los pads tienen un puntito blanco en el centro para guiar la mecha.
 | 1.0 mm | LPC845-BRK, conector del CNC Shield, HC-SR04, HC-06, JP1, conectores JST de pedales (0.95) |
 | 1.1 mm | Pulsadores |
 | 1.2 mm | Pines del LCD |
-| 1.3 mm | Bornera J4 |
+| 1.3 mm | Bornera J1 |
 | 2.5 mm | Fijaciones del LCD |
 | 3.2 mm | Agujeros de montaje (M3) en las esquinas |
 
@@ -63,11 +63,11 @@ Poner los puentes **antes** que los componentes, sobre todo los que pasan debajo
 - **Antes de enchufar nada**: con el téster en continuidad, comprobar que no haya corto entre +5V y GND ni entre +3V3 y GND.
 - Primera prueba con la fuente de 5 V sola (sin BRK, sin LCD ni módulos): medir 3.3 V en JP1.
 - **JP1 puesto** = la BRK se alimenta desde la placa. **Sacar JP1 antes de enchufar el USB de la BRK.**
-- **Orientación de módulos**: `TPOMovil-armado.pdf` muestra el nombre de cada pin junto a los zócalos del HC-SR04 (U1: VCC TRG ECO GND), del HC-06 (U4: RXD TXD GND VCC) y junto a la bornera J4 (+5V / GND). Del lado del cobre están los mismos nombres, y el pad cuadrado es el pin 1. **Antes de soldar los zócalos de U1 y U4, marcar con marcador indeleble un punto junto al pin 1 (VCC en U1, RXD en U4) del lado de los componentes**, para no enchufar un módulo al revés (recibiría 5 V en un pin de señal).
+- **Orientación de módulos**: `TPOMovil-armado.pdf` muestra el nombre de cada pin junto a los zócalos del HC-SR04 (U1: VCC TRG ECO GND), del HC-06 (U2: RXD TXD GND VCC) y junto a la bornera J1 (+5V / GND). Del lado del cobre están los mismos nombres, y el pad cuadrado es el pin 1. **Antes de soldar los zócalos de U1 y U2, marcar con marcador indeleble un punto junto al pin 1 (VCC en U1, RXD en U2) del lado de los componentes**, para no enchufar un módulo al revés (recibiría 5 V en un pin de señal).
 - **CNC Shield, antes de conectar los motores** (para cada uno de los dos DRV8825):
   1. Micropasos 1/16: poner **solo el jumper M2** debajo del driver (en algunas placas está serigrafiado **MS3**; es el que va al pin M2 del DRV8825). Con los tres jumpers queda en 1/32.
   2. Alimentar solo la lógica (5 V por el link, **sin** 12 V y **sin** motores). Medir con el téster entre la parte de metal del potenciómetro del driver y GND, y girarlo con un destornillador plástico o aislado hasta leer **Vref ≈ 0.30 V** (corriente = 2 × Vref = 0.6 A, la del 17HS2408). Si después el motor calienta mucho, bajar a 0.25 V.
-  3. Recién entonces conectar los motores y los 12 V. Los 12 V van directo a la bornera del shield, **nunca a J4**. No desconectar un motor con el driver alimentado.
+  3. Recién entonces conectar los motores y los 12 V. Los 12 V van directo a la bornera del shield, **nunca a J1**. No desconectar un motor con el driver alimentado.
 - **Cristal de la BRK (PIO0_8 / PIO0_9)**: estos pines manejan LCD_D7 y EN_C4. Mirar si la BRK tiene un cristal soldado al lado del LPC845 (componente metálico o con "12.000"). Aunque esté, funciona igual: en el firmware **no habilitar el oscilador externo** (XTALIN/XTALOUT en `PINENABLE0`, que vienen apagados) y usar esos pines como GPIO comunes.
 - **Si imprimiste el PDF de cobre antes del 12/11/2026, volvé a imprimirlo**: el anterior tenía mal los textos de U1 y SH1 y le faltaba una zona de GND (el pote de contraste RV3 quedaba sin masa).
 - Ver también las notas de compra, armado y firmware en `DESIGN_REVIEW.md`.

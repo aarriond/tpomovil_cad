@@ -6,6 +6,7 @@ to the PCB or the schematic:
     python analysis/helpers/regen_fab.py            # everything except the drill file
     python analysis/helpers/regen_fab.py --drill    # also the drill file + map
     python analysis/helpers/regen_fab.py --no-refill
+    python analysis/helpers/regen_fab.py --step     # also the 3D model (when references or parts change)
 
 Steps:
   1. Refill the GND pour (KiCad's bundled Python + pcbnew) and save the board.
@@ -102,6 +103,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--drill", action="store_true", help="also regenerate the drill file and map")
     ap.add_argument("--no-refill", action="store_true", help="skip refilling the GND pour")
+    ap.add_argument("--step", action="store_true", help="also regenerate the 3D model TPOMovil.step (slow)")
     args = ap.parse_args()
 
     for exe in (CLI, KPY):
@@ -145,6 +147,11 @@ def main():
             run([CLI, "pcb", "export", "drill", "--generate-map", "--map-format", "pdf",
                  "-o", GERBER + os.sep, PCB])
         restore_if_only_dates(GERBER)
+
+        if args.step:
+            print("6. 3D model")
+            run([CLI, "pcb", "export", "step", "--force", "--subst-models",
+                 "-o", os.path.join(PRJ, "TPOMovil.step"), PCB])
 
     print("Done. Check `git diff --stat` and look at the PDFs before committing.")
 
