@@ -17691,6 +17691,122 @@
 			(justify mirror)
 		)
 	)
+	(gr_text "ECO"
+		(at 117.08 182.2 0)
+		(layer "F.SilkS")
+		(uuid "0ab1b60f-9e89-4a0f-b06f-72d39d5d814b")
+		(effects
+			(font
+				(size 0.8 0.6)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 264 195.08 0)
+		(layer "F.SilkS")
+		(uuid "15aff6e8-37b9-4b5f-a5d8-ed7291bf6bab")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "GND"
+		(at 119.62 182.2 0)
+		(layer "F.SilkS")
+		(uuid "1fc22fc2-36cb-4303-8132-d5f4b4d5a430")
+		(effects
+			(font
+				(size 0.8 0.6)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "+5V"
+		(at 112.5 203 0)
+		(layer "F.SilkS")
+		(uuid "3725091b-3313-4f9b-a575-c7e9a2b9473d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "VCC"
+		(at 264 197.62 0)
+		(layer "F.SilkS")
+		(uuid "38bb5a3f-e67a-4bce-9cab-e9b4564b7bc9")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "RXD"
+		(at 264 190 0)
+		(layer "F.SilkS")
+		(uuid "6433ceb5-5dc6-4565-8e54-fdefc50990c5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "TXD"
+		(at 264 192.54 0)
+		(layer "F.SilkS")
+		(uuid "6796969d-51f9-4588-8dfa-291756bf1783")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "VCC"
+		(at 112 182.2 0)
+		(layer "F.SilkS")
+		(uuid "e266a818-401b-4bd9-923d-f7fb2f514a34")
+		(effects
+			(font
+				(size 0.8 0.6)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 112.5 197.92 0)
+		(layer "F.SilkS")
+		(uuid "f6b5748c-5439-48db-9120-a52a8d8f0338")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "TRG"
+		(at 114.54 182.2 0)
+		(layer "F.SilkS")
+		(uuid "f718347f-ff7e-4370-81eb-5793cc35cf5c")
+		(effects
+			(font
+				(size 0.8 0.6)
+				(thickness 0.12)
+			)
+		)
+	)
 	(segment
 		(start 195.58 175.26)
 		(end 205 188)

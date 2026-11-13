@@ -71,7 +71,9 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 - **Copper pin labels** next to U1 (HC-SR04), U4 (HC-06) and SH1 (CNC Shield link) name the module pin on each pad; the square pad is pin 1. Fixed 2026-11-12: the U1 and SH1 labels were in reverse order (VCC was printed next to the GND pad), and U4 now uses the module's own names (RXD TXD GND VCC).
 - **J4 reverse-polarity / overvoltage protection**: decided against (2026-11-12). Check the PSU polarity and never connect the 12 V motor supply to J4.
 - **Before 2026-11-12, `TPOMovil-cobre-1a1.pdf` was plotted from an out-of-date ground-pour fill.** A 19 cm² GND area around the LCD was missing, which left RV3 pin 3 (contrast pot GND) unconnected. The current PDF matches the board and the gerbers; discard any older printout.
-- **No crystal on PIO0_8 / PIO0_9**: these pins carry LCD D7 and EN_C4. Check that the BRK's crystal position is empty.
+- **PIO0_8 / PIO0_9 are the LPC845's XTALIN / XTALOUT**, and they carry LCD D7 and EN_C4. NXP's BRK manual (UM11181) couldn't be downloaded to confirm whether a crystal is fitted. It doesn't matter much: a crystal plus its load capacitors is open at DC and adds only about 20 pF, so these slow signals still work. The real rule is for the firmware: **never enable XTALIN / XTALOUT in SWM `PINENABLE0`** (they are disabled after reset), and use PIO0_8 / PIO0_9 as plain GPIO.
+- **Assembly guide pin names** (`TPOMovil-armado.pdf`, front silkscreen): U1 VCC TRG ECO GND, U4 RXD TXD GND VCC, J4 +5V / GND. Mark pin 1 of U1 and U4 by hand before soldering the sockets.
+- **Regenerating outputs**: run `python analysis/helpers/regen_fab.py` after any PCB or schematic change (see `analysis/README.md`).
 - Power budget: +5 V ≈ 150 mA worst case (a 1 A supply is plenty); +3V3 far below the MCP1700's 250 mA.
 
 The original review follows unchanged.
