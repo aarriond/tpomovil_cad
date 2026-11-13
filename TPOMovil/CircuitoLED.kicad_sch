@@ -4,6 +4,12 @@
 	(generator_version "9.0")
 	(uuid "2fe15dbb-c8b4-4a43-b680-cc9682b0b0b6")
 	(paper "A4")
+	(title_block
+		(title "LEDs RGB de cilindros")
+		(date "2026-11-12")
+		(rev "3")
+		(company "UTN FRBA - Informática II - R2001 - Grupo 2")
+	)
 	(lib_symbols
 		(symbol "2N5551:2N5551"
 			(pin_names

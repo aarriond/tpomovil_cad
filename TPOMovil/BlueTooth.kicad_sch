@@ -4,6 +4,12 @@
 	(generator_version "9.0")
 	(uuid "e02cc845-ac0d-4043-90b9-965e654b7e3f")
 	(paper "A4")
+	(title_block
+		(title "Bluetooth HC-06")
+		(date "2026-11-12")
+		(rev "3")
+		(company "UTN FRBA - Informática II - R2001 - Grupo 2")
+	)
 	(lib_symbols
 		(symbol "HC-06:HC-06"
 			(exclude_from_sim no)

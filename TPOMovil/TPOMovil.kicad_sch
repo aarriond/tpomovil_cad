@@ -6,9 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Circuito para TPOMovil")
-		(date "2026-09-14")
-		(rev "2")
-		(company "Grupo 1")
+		(date "2026-11-12")
+		(rev "3")
+		(company "UTN FRBA - Informática II - R2001 - Grupo 2")
 	)
 	(lib_symbols)
 	(wire
