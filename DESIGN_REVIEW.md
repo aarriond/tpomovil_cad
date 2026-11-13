@@ -66,7 +66,12 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 - **R31 100 Ω**: actual backlight current depends on whether the LCD module has its own series resistor (often ~100 Ω). Anything up to ~20 mA is fine.
 - **Resistor footprints** are currently mixed (2.54 mm vertical, 7.62 / 10.16 mm horizontal), a leftover of the single-sided layout attempt. Unify them once the PCB approach is chosen (10.16 mm horizontal for single-sided, so resistors can bridge tracks; 7.62 mm or vertical for double-sided).
 - **DRV8825**: the 17HS2408 motors are 0.6 A → set **Vref ≈ 0.3 V** on each driver before connecting them.
+- **Microstepping: 1/16** (200 × 16 = **3200 steps/rev**). On the DRV8825 that is **only the M2 jumper** under each driver; all three jumpers give 1/32 (all three = 1/16 only on an A4988). Firmware: STEP frequency = rpm × 3200 / 60, so 15–150 rpm = 800 Hz – 8 kHz.
 - **RGB LEDs** (R-K-G-B, cathode = longest leg) and the **HC-06 pin order** (RXD-TXD-GND-VCC): check against the actual parts.
+- **Copper pin labels** next to U1 (HC-SR04), U4 (HC-06) and SH1 (CNC Shield link) name the module pin on each pad; the square pad is pin 1. Fixed 2026-11-12: the U1 and SH1 labels were in reverse order (VCC was printed next to the GND pad), and U4 now uses the module's own names (RXD TXD GND VCC).
+- **J4 reverse-polarity / overvoltage protection**: decided against (2026-11-12). Check the PSU polarity and never connect the 12 V motor supply to J4.
+- **Before 2026-11-12, `TPOMovil-cobre-1a1.pdf` was plotted from an out-of-date ground-pour fill.** A 19 cm² GND area around the LCD was missing, which left RV3 pin 3 (contrast pot GND) unconnected. The current PDF matches the board and the gerbers; discard any older printout.
+- **No crystal on PIO0_8 / PIO0_9**: these pins carry LCD D7 and EN_C4. Check that the BRK's crystal position is empty.
 - Power budget: +5 V ≈ 150 mA worst case (a 1 A supply is plenty); +3V3 far below the MCP1700's 250 mA.
 
 The original review follows unchanged.
