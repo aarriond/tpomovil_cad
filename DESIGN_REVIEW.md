@@ -92,7 +92,7 @@ The module on hand is the 6-pin breakout (back label "POWER: 3.6V-6V"), not a ba
 - Symbol: 6 pins, numbered in header order; STATE and EN have no-connect flags. Footprint: `PinSocket_1x06`.
 - PCB: U2 moved to (266, 187.46), so RXD to VCC keep the same pad positions as before; STATE is added above and EN below. The +5V track that ran straight up into the old VCC pad would have crossed the new EN pad, so it now runs x = 269 and comes in to VCC from the right. Copper label moved to x = 271.2 (`STA RXD TXD GND VCC EN`); silkscreen adds `STATE` and `EN`.
 - Checked by script: every new pad and track clears other nets by ≥ 0.56 mm (rule 0.5 mm).
-- **The GND pour fill was cleared from the board file** because the old fill overlapped the new STATE pad and the moved +5V track. **Gerbers, the plancha PDFs, `TPOMovil.pdf` and `TPOMovil.step` are not regenerated yet:** open the project in KiCad 9 and run `python analysis/helpers/regen_fab.py --drill --step` (it refills the pour, runs ERC/DRC and replots). Don't print the old `TPOMovil-cobre-1a1.pdf`.
+- **Outputs regenerated** with `regen_fab.py --drill --step` using KiCad 10.0.8 on a scratch copy: ERC 0, DRC 0 (all severities, schematic parity OK). Gerbers, drill file, plancha PDFs and `TPOMovil.step` are from that run. The board and schematic files in the repo stay in **KiCad 9 format**: only the refilled GND pour was copied back into `TPOMovil.kicad_pcb`. Opening and saving the project in KiCad 10 converts it, and KiCad 9 can no longer open it.
 
 ### Part renumbering (2026-11-12)
 
