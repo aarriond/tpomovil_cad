@@ -63,4 +63,7 @@ Poner los puentes **antes** que los componentes, sobre todo los que pasan debajo
 - **Antes de enchufar nada**: con el téster en continuidad, comprobar que no haya corto entre +5V y GND ni entre +3V3 y GND.
 - Primera prueba con la fuente de 5 V sola (sin BRK, sin LCD ni módulos): medir 3.3 V en JP1.
 - **JP1 puesto** = la BRK se alimenta desde la placa. **Sacar JP1 antes de enchufar el USB de la BRK.**
+- **Orientación de módulos**: los textos de cobre junto al HC-SR04 (U1), al HC-06 (U4) y al conector del CNC Shield (SH1) dicen qué pin del módulo va en cada pad; el pad cuadrado es el pin 1. Antes de soldar los zócalos, marcar el pin 1 con marcador del lado de los componentes. Un módulo enchufado al revés recibe 5 V donde no corresponde.
+- **CNC Shield**: micropasos 1/16 = poner **solo el jumper M2** debajo de cada DRV8825 (con los tres jumpers queda en 1/32). Ajustar **Vref ≈ 0.3 V** en cada driver antes de conectar los motores. Los 12 V de los motores van directo a la bornera del shield, **nunca a J4**.
+- **Si imprimiste el PDF de cobre antes del 12/11/2026, volvé a imprimirlo**: el anterior tenía mal los textos de U1 y SH1 y le faltaba una zona de GND (el pote de contraste RV3 quedaba sin masa).
 - Ver también las notas de compra, armado y firmware en `DESIGN_REVIEW.md`.
