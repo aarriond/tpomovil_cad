@@ -1201,21 +1201,21 @@
 		(fields_autoplaced yes)
 		(uuid "704b110a-080b-420a-aa5c-da4b70f60575")
 		(property "Reference" "C1"
-			(at 181.61 67.3099 0)
+			(at 175.26 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "100nF"
-			(at 181.61 69.8499 0)
+			(at 175.26 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"

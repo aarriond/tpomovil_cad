@@ -1391,5 +1391,15 @@
 			)
 		)
 	)
-	
+	(text "NOTES\n- Motor 12 V goes from the PSU straight to the shield's own screw terminal, NOT through this board.\n  Only 5V/GND and the logic signals use this link (GND is common through it).\n- DRV8825 + 17HS2408 (0.6 A): set Vref = 0.3 V on each driver before connecting the motors.\n- Microstepping jumpers M0-M2 (under each driver) must match the steps/rev used in the firmware.\n- EN (D8) is active low; both drivers share it."
+		(exclude_from_sim no)
+		(at 60.96 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "cfa6249e-998a-4253-a107-62e5fa9b2229")
+	)
 )

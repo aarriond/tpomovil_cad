@@ -646,36 +646,10 @@
 		)
 	)
 	(junction
-		(at 186.69 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3f1130fe-299e-4740-8e46-e7b1dcb6afac")
-	)
-	(junction
 		(at 115.57 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8e0bed4e-690e-47f3-aa82-b71c54c06dd6")
-	)
-	(wire
-		(pts
-			(xy 134.62 140.97) (xy 186.69 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1054f7db-d654-4302-8988-9ed01ff651d8")
-	)
-	(wire
-		(pts
-			(xy 134.62 77.47) (xy 134.62 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26516c94-e65b-451b-9199-607ec42459cf")
 	)
 	(wire
 		(pts
@@ -706,16 +680,6 @@
 			(type default)
 		)
 		(uuid "5d054380-cef8-4499-bb2e-2eb03f6d39a8")
-	)
-	(wire
-		(pts
-			(xy 115.57 77.47) (xy 134.62 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2dad0bb-6882-472b-b7cd-8518472958cb")
 	)
 	(hierarchical_label "MARCHA_DOWN"
 		(shape input)
@@ -949,6 +913,72 @@
 			(project ""
 				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/69106fcb-06dd-4632-8059-6d389aee0a70"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 115.57 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d6ff5d3-2911-48eb-9abd-b70c3891b5a1")
+		(property "Reference" "#PWR0104"
+			(at 115.57 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 115.57 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cdef338a-310d-47f3-8b27-61c9b7ea2413")
+		)
+		(instances
+			(project ""
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/69106fcb-06dd-4632-8059-6d389aee0a70"
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)

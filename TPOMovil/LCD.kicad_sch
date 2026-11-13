@@ -1437,10 +1437,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5d974cd8-563b-4d20-91f6-2b96a12be8a4")
 		(property "Reference" "R31"
-			(at 162.56 67.31 90)
+			(at 162.56 76.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1448,7 +1447,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 162.56 69.85 90)
+			(at 162.56 78.74 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1742,7 +1741,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 156.21 80.01 0)
+			(at 156.21 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)

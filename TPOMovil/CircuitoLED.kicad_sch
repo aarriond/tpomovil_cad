@@ -3050,24 +3050,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "001bc3e0-6fbb-4e0e-b62d-ce3f262e2d26")
 		(property "Reference" "R15"
-			(at 170.18 114.2999 0)
+			(at 170.18 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 170.18 116.8399 0)
+			(at 170.18 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
@@ -4490,24 +4487,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5df7b988-55f2-4f39-a8fc-1fb04f55c762")
 		(property "Reference" "R10"
-			(at 107.95 114.2999 0)
+			(at 107.95 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 107.95 116.8399 0)
+			(at 107.95 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
@@ -4560,24 +4554,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "67de27bc-b644-4f58-a178-0cbf8e08d7c9")
 		(property "Reference" "R13"
-			(at 142.24 114.2999 0)
+			(at 142.24 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 142.24 116.8399 0)
+			(at 142.24 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
@@ -4630,10 +4621,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6c335cff-4dbb-4627-a503-57ed996c6d0a")
 		(property "Reference" "R20"
-			(at 46.99 154.94 90)
+			(at 44.45 158.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4641,7 +4631,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 46.99 157.48 90)
+			(at 49.53 158.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4840,24 +4830,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7646984c-e107-45e5-a4af-cbf4fdaddf1c")
 		(property "Reference" "R5"
-			(at 63.5 114.2999 0)
+			(at 63.5 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "220"
-			(at 63.5 116.8399 0)
+			(at 63.5 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
@@ -4976,24 +4963,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8be30a7e-9147-44ea-9cc9-4220e7394044")
 		(property "Reference" "R14"
-			(at 165.1 114.2999 0)
+			(at 165.1 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "220"
-			(at 165.1 116.8399 0)
+			(at 165.1 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
@@ -5310,24 +5294,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a9062f22-295b-4ef1-aff6-56608632e64f")
 		(property "Reference" "R9"
-			(at 102.87 114.2999 0)
+			(at 102.87 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 102.87 116.8399 0)
+			(at 102.87 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
@@ -5456,24 +5437,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b115a12c-0e15-453c-bc28-0516722ab026")
 		(property "Reference" "R6"
-			(at 68.58 114.2999 0)
+			(at 68.58 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 68.58 116.8399 0)
+			(at 68.58 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
@@ -5720,24 +5698,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ba6f36a8-97e3-466d-a701-d357c0912ef6")
 		(property "Reference" "R12"
-			(at 137.16 114.2999 0)
+			(at 137.16 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 137.16 116.8399 0)
+			(at 137.16 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
@@ -6311,24 +6286,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cd9fd159-7ed2-4412-9789-bee02722b7c5")
 		(property "Reference" "R16"
-			(at 175.26 114.2999 0)
+			(at 175.26 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 175.26 116.8399 0)
+			(at 175.26 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
@@ -6381,24 +6353,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ce115a1d-d5c7-478e-a63f-7c804202e57c")
 		(property "Reference" "R8"
-			(at 97.79 114.2999 0)
+			(at 97.79 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "220"
-			(at 97.79 116.8399 0)
+			(at 97.79 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
@@ -6451,10 +6420,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d9368ffd-8a3d-48da-9294-049d76b57f98")
 		(property "Reference" "R22"
-			(at 46.99 140.97 90)
+			(at 44.45 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6462,7 +6430,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 46.99 143.51 90)
+			(at 49.53 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6519,10 +6487,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e3318739-d94a-4307-8fbe-ecb9f64d3808")
 		(property "Reference" "R21"
-			(at 46.99 147.32 90)
+			(at 44.45 151.13 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6530,7 +6497,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 46.99 149.86 90)
+			(at 49.53 151.13 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6653,24 +6620,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f186d871-75f9-4de1-873f-cd123d60aaa3")
 		(property "Reference" "R7"
-			(at 73.66 114.2999 0)
+			(at 73.66 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 73.66 116.8399 0)
+			(at 73.66 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
@@ -6723,10 +6687,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fd1f4ad4-6156-478b-bccd-58a66914c362")
 		(property "Reference" "R23"
-			(at 46.99 134.62 90)
+			(at 44.45 138.43 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6734,7 +6697,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 46.99 137.16 90)
+			(at 49.53 138.43 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6791,24 +6754,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fdefd4b7-6dfc-42c9-bc58-a83bc0b37b36")
 		(property "Reference" "R11"
-			(at 132.08 114.2999 0)
+			(at 132.08 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "220"
-			(at 132.08 116.8399 0)
+			(at 132.08 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"

@@ -2093,10 +2093,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "205daada-5bbb-4e79-80d0-976a39bd621d")
 		(property "Reference" "C4"
-			(at 133.35 86.3599 0)
+			(at 132.715 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2105,7 +2104,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 133.35 88.8999 0)
+			(at 132.715 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2667,24 +2666,23 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "804404ab-e4de-4fd7-9faf-a9d1f4b6c402")
 		(property "Reference" "C6"
-			(at 123.19 86.3599 0)
+			(at 116.205 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "100uF"
-			(at 123.19 88.8999 0)
+			(at 116.205 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
@@ -2759,24 +2757,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ecf7c6e6-0fac-46da-b2b3-6c1f7b88401c")
 		(property "Reference" "C7"
-			(at 128.27 86.3599 0)
+			(at 124.46 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 128.27 88.8999 0)
+			(at 124.46 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
@@ -2851,7 +2846,6 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bc81c19f-6105-4711-8222-dba6332aa715")
 		(property "Reference" "H1"
 			(at 114.3 107.95 0)
@@ -2869,6 +2863,7 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
@@ -2915,7 +2910,6 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f91997ce-8984-43bf-bc6b-3f73ba396ba0")
 		(property "Reference" "H2"
 			(at 124.46 107.95 0)
@@ -2933,6 +2927,7 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
@@ -2979,7 +2974,6 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a127100b-cef7-43df-8fe6-0bd6dc5eb2aa")
 		(property "Reference" "H3"
 			(at 134.62 107.95 0)
@@ -2997,6 +2991,7 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
@@ -3043,7 +3038,6 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1ad17233-02ce-4c84-8f38-3bc0bb88490b")
 		(property "Reference" "H4"
 			(at 144.78 107.95 0)
@@ -3061,6 +3055,7 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
