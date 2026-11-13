@@ -2177,13 +2177,23 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 140.97) (xy 60.96 140.97)
+			(xy 50.8 140.97) (xy 58.42 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2f035a27-eb5c-42f5-8382-ed1c58706264")
+		(uuid "dd04dc70-861e-4b39-b597-c04728cf0625")
+	)
+	(wire
+		(pts
+			(xy 58.42 140.97) (xy 60.96 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9576c9a-dbe6-421a-88f6-ce4541cda506")
 	)
 	(wire
 		(pts
@@ -2197,13 +2207,23 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 161.29) (xy 162.56 161.29)
+			(xy 50.8 161.29) (xy 160.02 161.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "30e59864-a9ed-4a71-b1a4-4feccceadca9")
+		(uuid "88e9fce1-16ff-4d53-ae4c-cde12fe3e789")
+	)
+	(wire
+		(pts
+			(xy 160.02 161.29) (xy 162.56 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c36253f-4d8d-4837-ad49-35ab5052ccb2")
 	)
 	(wire
 		(pts
@@ -2237,13 +2257,23 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 180.34) (xy 134.62 180.34)
+			(xy 134.62 180.34) (xy 160.02 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "34310cae-4169-45df-8969-861c3b9d43eb")
+		(uuid "d1ba8751-ee31-4706-81de-d89d2d05a013")
+	)
+	(wire
+		(pts
+			(xy 160.02 180.34) (xy 167.64 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b5413a8-09b9-4dfb-beaa-86ba4838fbfa")
 	)
 	(wire
 		(pts
@@ -2257,13 +2287,23 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 180.34) (xy 101.6 180.34)
+			(xy 66.04 180.34) (xy 93.98 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "34ee8f50-7c28-4d92-ba49-8928e2cd9772")
+		(uuid "2bb27c6b-a38d-4caa-a60b-1493d437db87")
+	)
+	(wire
+		(pts
+			(xy 93.98 180.34) (xy 101.6 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bed19a4-972c-48a2-9c05-0daa13ff0a08")
 	)
 	(wire
 		(pts
@@ -2347,13 +2387,23 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 180.34) (xy 110.49 180.34)
+			(xy 110.49 180.34) (xy 127 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5061da08-8553-4c5a-ac9c-a01f36e5df09")
+		(uuid "ac6313fd-4fdf-4129-bd7e-adba1bde8026")
+	)
+	(wire
+		(pts
+			(xy 127 180.34) (xy 134.62 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "031f820b-1e9e-4dcb-8190-7904a55f228f")
 	)
 	(wire
 		(pts
@@ -2557,13 +2607,23 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 153.67) (xy 50.8 153.67)
+			(xy 129.54 153.67) (xy 127 153.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a466a491-84e9-4446-9b3d-1ea1fcbe2d16")
+		(uuid "dde3e468-28b0-46a2-8ddd-ed82b3f2ba7e")
+	)
+	(wire
+		(pts
+			(xy 127 153.67) (xy 50.8 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b20de52a-b563-4051-b047-d803435382ef")
 	)
 	(wire
 		(pts
@@ -2747,13 +2807,23 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 147.32) (xy 96.52 147.32)
+			(xy 50.8 147.32) (xy 93.98 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e016ede6-5d5c-44e3-a5fb-94b0bed64f94")
+		(uuid "cd8e2995-05a9-4d4f-897a-6c7583bb6914")
+	)
+	(wire
+		(pts
+			(xy 93.98 147.32) (xy 96.52 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b6ea832-d7d2-4a69-8ed3-fdc1aeda1165")
 	)
 	(wire
 		(pts
@@ -2980,27 +3050,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "001bc3e0-6fbb-4e0e-b62d-ce3f262e2d26")
 		(property "Reference" "R15"
-			(at 170.18 114.2999 0)
+			(at 170.18 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 170.18 116.8399 0)
+			(at 170.18 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 165.862 115.57 90)
 			(effects
 				(font
@@ -3604,7 +3671,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 104.14 47.5 90)
 			(effects
 				(font
@@ -3672,7 +3739,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 35.56 75.438 90)
 			(effects
 				(font
@@ -3812,7 +3879,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins"
+		(property "Footprint" "TPOMovil:LED_D5.0mm-4_RGB_Staggered_Pins_1.6"
 			(at 135.89 130.81 0)
 			(effects
 				(font
@@ -3888,7 +3955,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins"
+		(property "Footprint" "TPOMovil:LED_D5.0mm-4_RGB_Staggered_Pins_1.6"
 			(at 67.31 130.81 0)
 			(effects
 				(font
@@ -4226,7 +4293,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 54.61 37.34 90)
 			(effects
 				(font
@@ -4294,7 +4361,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 161.29 61.47 90)
 			(effects
 				(font
@@ -4364,7 +4431,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins"
+		(property "Footprint" "TPOMovil:LED_D5.0mm-4_RGB_Staggered_Pins_1.6"
 			(at 168.91 130.81 0)
 			(effects
 				(font
@@ -4420,24 +4487,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5df7b988-55f2-4f39-a8fc-1fb04f55c762")
 		(property "Reference" "R10"
-			(at 107.95 114.2999 0)
+			(at 107.95 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 107.95 116.8399 0)
+			(at 107.95 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
@@ -4490,24 +4554,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "67de27bc-b644-4f58-a178-0cbf8e08d7c9")
 		(property "Reference" "R13"
-			(at 142.24 114.2999 0)
+			(at 142.24 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 142.24 116.8399 0)
+			(at 142.24 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
@@ -4560,25 +4621,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6c335cff-4dbb-4627-a503-57ed996c6d0a")
 		(property "Reference" "R20"
-			(at 46.99 154.94 90)
+			(at 44.45 158.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "2.2k"
-			(at 46.99 157.48 90)
+		(property "Value" "1k"
+			(at 49.53 158.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 46.99 163.068 90)
 			(effects
 				(font
@@ -4720,7 +4780,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 35.56 51.308 90)
 			(effects
 				(font
@@ -4770,27 +4830,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7646984c-e107-45e5-a4af-cbf4fdaddf1c")
 		(property "Reference" "R5"
-			(at 63.5 114.2999 0)
+			(at 63.5 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "220"
-			(at 63.5 116.8399 0)
+			(at 63.5 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 59.182 115.57 90)
 			(effects
 				(font
@@ -4906,27 +4963,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8be30a7e-9147-44ea-9cc9-4220e7394044")
 		(property "Reference" "R14"
-			(at 165.1 114.2999 0)
+			(at 165.1 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "220"
-			(at 165.1 116.8399 0)
+			(at 165.1 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 160.782 115.57 90)
 			(effects
 				(font
@@ -5240,27 +5294,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a9062f22-295b-4ef1-aff6-56608632e64f")
 		(property "Reference" "R9"
-			(at 102.87 114.2999 0)
+			(at 102.87 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 102.87 116.8399 0)
+			(at 102.87 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 98.552 115.57 90)
 			(effects
 				(font
@@ -5330,7 +5381,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins"
+		(property "Footprint" "TPOMovil:LED_D5.0mm-4_RGB_Staggered_Pins_1.6"
 			(at 101.6 130.81 0)
 			(effects
 				(font
@@ -5386,27 +5437,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b115a12c-0e15-453c-bc28-0516722ab026")
 		(property "Reference" "R6"
-			(at 68.58 114.2999 0)
+			(at 68.58 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 68.58 116.8399 0)
+			(at 68.58 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 64.262 115.57 90)
 			(effects
 				(font
@@ -5650,27 +5698,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ba6f36a8-97e3-466d-a701-d357c0912ef6")
 		(property "Reference" "R12"
-			(at 137.16 114.2999 0)
+			(at 137.16 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 137.16 116.8399 0)
+			(at 137.16 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 132.842 115.57 90)
 			(effects
 				(font
@@ -5803,7 +5848,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 35.56 62.738 90)
 			(effects
 				(font
@@ -6241,24 +6286,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cd9fd159-7ed2-4412-9789-bee02722b7c5")
 		(property "Reference" "R16"
-			(at 175.26 114.2999 0)
+			(at 175.26 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 175.26 116.8399 0)
+			(at 175.26 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
@@ -6311,27 +6353,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ce115a1d-d5c7-478e-a63f-7c804202e57c")
 		(property "Reference" "R8"
-			(at 97.79 114.2999 0)
+			(at 97.79 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "220"
-			(at 97.79 116.8399 0)
+			(at 97.79 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 93.472 115.57 90)
 			(effects
 				(font
@@ -6381,25 +6420,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d9368ffd-8a3d-48da-9294-049d76b57f98")
 		(property "Reference" "R22"
-			(at 46.99 140.97 90)
+			(at 44.45 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "2.2k"
-			(at 46.99 143.51 90)
+		(property "Value" "1k"
+			(at 49.53 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 46.99 149.098 90)
 			(effects
 				(font
@@ -6449,25 +6487,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e3318739-d94a-4307-8fbe-ecb9f64d3808")
 		(property "Reference" "R21"
-			(at 46.99 147.32 90)
+			(at 44.45 151.13 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "2.2k"
-			(at 46.99 149.86 90)
+		(property "Value" "1k"
+			(at 49.53 151.13 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 46.99 155.448 90)
 			(effects
 				(font
@@ -6583,24 +6620,21 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f186d871-75f9-4de1-873f-cd123d60aaa3")
 		(property "Reference" "R7"
-			(at 73.66 114.2999 0)
+			(at 73.66 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120"
-			(at 73.66 116.8399 0)
+			(at 73.66 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
@@ -6653,25 +6687,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fd1f4ad4-6156-478b-bccd-58a66914c362")
 		(property "Reference" "R23"
-			(at 46.99 134.62 90)
+			(at 44.45 138.43 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "2.2k"
-			(at 46.99 137.16 90)
+		(property "Value" "1k"
+			(at 49.53 138.43 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 46.99 142.748 90)
 			(effects
 				(font
@@ -6721,27 +6754,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fdefd4b7-6dfc-42c9-bc58-a83bc0b37b36")
 		(property "Reference" "R11"
-			(at 132.08 114.2999 0)
+			(at 132.08 113.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "220"
-			(at 132.08 116.8399 0)
+			(at 132.08 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 127.762 115.57 90)
 			(effects
 				(font
@@ -6988,5 +7018,423 @@
 			(type default)
 		)
 		(uuid "0d044847-3a76-40e3-84ad-3dd08f511ac7")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 170.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26a88f7a-7ce3-415a-a0f2-47f1dfc20025")
+		(property "Reference" "R35"
+			(at 60.96 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 60.96 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+			(at 31.242 173.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 33.02 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 33.02 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "81c9f056-ab05-4f2d-a74e-f889b29d37cc")
+		)
+		(pin "1"
+			(uuid "6fc88607-1b65-4d33-a82a-6888413a2a33")
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/3fb74848-4eac-481f-9226-e404a7809b99"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 58.42 140.97) (xy 58.42 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55509300-b97d-4510-b7f0-4a606fb47a2a")
+	)
+	(wire
+		(pts
+			(xy 58.42 173.99) (xy 58.42 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4672438e-20bf-4ce1-b7ed-546e269b8d6d")
+	)
+	(junction
+		(at 58.42 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5f963c7-1160-4839-a97d-740bc56946c5")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 93.98 170.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c42fcc6e-653d-49a4-bca7-07a51015c0b0")
+		(property "Reference" "R36"
+			(at 96.52 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 96.52 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+			(at 66.802 173.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 68.58 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 68.58 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "0e418e67-f16d-40cf-8d3a-79470fe235f9")
+		)
+		(pin "1"
+			(uuid "d13cd947-c5c6-46bc-b16c-d52829559780")
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/3fb74848-4eac-481f-9226-e404a7809b99"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 93.98 147.32) (xy 93.98 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f94fe59f-7235-4256-8387-65c538289464")
+	)
+	(wire
+		(pts
+			(xy 93.98 173.99) (xy 93.98 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b97ceaf0-841c-45f1-944d-25e68a95a406")
+	)
+	(junction
+		(at 93.98 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75f202f3-4e6b-476b-a48f-6bb422902f6c")
+	)
+	(junction
+		(at 93.98 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ac447fd-b3f3-4c59-bd5c-d383403035a0")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 127 170.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "be7fdb21-79a7-4009-8b14-cefa93b5d5a9")
+		(property "Reference" "R37"
+			(at 129.54 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 129.54 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+			(at 99.822 173.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1ba7a082-e0a8-43b7-8ed9-ca6e842aad13")
+		)
+		(pin "1"
+			(uuid "7657bd72-7aa7-41dd-8793-518ff58e792d")
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/3fb74848-4eac-481f-9226-e404a7809b99"
+					(reference "R37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127 153.67) (xy 127 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a335851-79a2-41e6-a018-9bfa2f9cc462")
+	)
+	(wire
+		(pts
+			(xy 127 173.99) (xy 127 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "911eb0a3-fbe5-4b0d-bfb6-d53bc2878c48")
+	)
+	(junction
+		(at 127 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebe2c10c-98f4-4b3b-a045-65c36f672e01")
+	)
+	(junction
+		(at 127 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b89d8c4-3710-4b4e-87ef-bb6a0190ba84")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 160.02 170.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6401924e-7b7c-4f52-8350-167ed13294ec")
+		(property "Reference" "R38"
+			(at 162.56 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 162.56 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+			(at 132.842 173.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 134.62 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 134.62 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "fbeb2bff-2140-4bc0-9236-3258c2de9b55")
+		)
+		(pin "1"
+			(uuid "bcb5b8fd-310a-4bd3-83e9-407abb77a4c0")
+		)
+		(instances
+			(project "TPOMovil"
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/3fb74848-4eac-481f-9226-e404a7809b99"
+					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 160.02 161.29) (xy 160.02 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e08ee2d2-a052-4be9-be64-d44644b2d25e")
+	)
+	(wire
+		(pts
+			(xy 160.02 173.99) (xy 160.02 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eac4f14f-c5bf-4ed1-a144-620db95fa6b2")
+	)
+	(junction
+		(at 160.02 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ef6d745-b295-4260-a359-739d9136595a")
+	)
+	(junction
+		(at 160.02 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1462e0d3-382d-491c-8387-b49016a266f8")
+	)
+	(wire
+		(pts
+			(xy 58.42 180.34) (xy 66.04 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "690b73c7-efd1-4ce5-ab9a-ba71b1b874b1")
+	)
+	(junction
+		(at 66.04 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3253944b-7a75-41cc-9c27-03c9a443c995")
 	)
 )

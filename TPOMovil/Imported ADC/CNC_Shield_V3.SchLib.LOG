@@ -1,0 +1,9 @@
+Importer Log Report
+Document: D:\DescargasLocales\Repositorios\tpomovil_cad\CNC_Shield_V3.kicad_sym
+    Section : Analyze Document from - D:\DescargasLocales\Repositorios\tpomovil_cad\CNC_Shield_V3.kicad_sym
+        Warning: Unknown child 'generator_version' of 'kicad_symbol_lib'.
+        Warning: Unknown child exclude_from_sim of symbol.
+        Warning: Unknown child embedded_fonts of symbol.
+        Warning: Unknown child exclude_from_sim of symbol.
+        Warning: Unknown child embedded_fonts of symbol.
+    EndSection

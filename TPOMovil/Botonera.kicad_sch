@@ -646,36 +646,10 @@
 		)
 	)
 	(junction
-		(at 186.69 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3f1130fe-299e-4740-8e46-e7b1dcb6afac")
-	)
-	(junction
 		(at 115.57 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8e0bed4e-690e-47f3-aa82-b71c54c06dd6")
-	)
-	(wire
-		(pts
-			(xy 134.62 140.97) (xy 186.69 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1054f7db-d654-4302-8988-9ed01ff651d8")
-	)
-	(wire
-		(pts
-			(xy 134.62 77.47) (xy 134.62 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26516c94-e65b-451b-9199-607ec42459cf")
 	)
 	(wire
 		(pts
@@ -706,16 +680,6 @@
 			(type default)
 		)
 		(uuid "5d054380-cef8-4499-bb2e-2eb03f6d39a8")
-	)
-	(wire
-		(pts
-			(xy 115.57 77.47) (xy 134.62 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2dad0bb-6882-472b-b7cd-8518472958cb")
 	)
 	(hierarchical_label "MARCHA_DOWN"
 		(shape input)
@@ -949,6 +913,72 @@
 			(project ""
 				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/69106fcb-06dd-4632-8059-6d389aee0a70"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 115.57 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d6ff5d3-2911-48eb-9abd-b70c3891b5a1")
+		(property "Reference" "#PWR0104"
+			(at 115.57 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 115.57 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cdef338a-310d-47f3-8b27-61c9b7ea2413")
+		)
+		(instances
+			(project ""
+				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/69106fcb-06dd-4632-8059-6d389aee0a70"
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -1243,310 +1273,10 @@
 		(color 0 0 0 0)
 		(uuid "ac7f547f-ba79-493f-b762-ea364ae1d7b0")
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 149.86 81.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3b428d3b-0f35-4429-b0de-2cee7013f231")
-		(property "Reference" "R32"
-			(at 152.4 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 152.4 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
-			(at 148.082 81.28 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 149.86 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 149.86 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "0c8ee8cc-3a9b-45a8-a9c2-17c08b0e04ba")
-		)
-		(pin "1"
-			(uuid "82a3eed0-fbfd-4066-9018-64bff836857a")
-		)
-		(instances
-			(project "TPOMovil"
-				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/69106fcb-06dd-4632-8059-6d389aee0a70"
-					(reference "R32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 149.86 77.47 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "76a6a2ee-6a0f-4545-818b-e850f860e8e9")
-		(property "Reference" "#PWR021"
-			(at 149.86 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 149.86 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 149.86 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 149.86 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a68bf37d-24cc-4c24-8875-db95ad87e4d7")
-		)
-		(instances
-			(project ""
-				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/69106fcb-06dd-4632-8059-6d389aee0a70"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 149.86 85.09) (xy 149.86 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf9fa21c-8fbb-4b9b-b511-33cfce2d1a21")
-	)
-	(junction
-		(at 149.86 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "64c003d3-638e-44cf-969f-3ad88df56c51")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 149.86 101.6 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8f6490d9-c889-486c-9d6c-b900722262d2")
-		(property "Reference" "R33"
-			(at 152.4 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 152.4 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
-			(at 148.082 101.6 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 149.86 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 149.86 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "e7b29403-33a0-46d5-8390-1f7ba52449b6")
-		)
-		(pin "1"
-			(uuid "2a115bb7-46c0-4a2e-a270-8f814bce8909")
-		)
-		(instances
-			(project "TPOMovil"
-				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/69106fcb-06dd-4632-8059-6d389aee0a70"
-					(reference "R33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 149.86 97.79 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0b53e2cd-fb1d-4edc-bfdd-faf8053903ac")
-		(property "Reference" "#PWR022"
-			(at 149.86 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 149.86 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 149.86 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 149.86 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0861268c-25b2-45e8-a86a-510e829b4bbd")
-		)
-		(instances
-			(project ""
-				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/69106fcb-06dd-4632-8059-6d389aee0a70"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 149.86 105.41) (xy 149.86 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b00608a-0efa-4f5f-9276-038f6e80d61a")
-	)
-	(junction
-		(at 149.86 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b4b66fd0-6333-4bfd-811c-13a8fcbc52bd")
-	)
+	
+	
+	
+	
 	(wire
 		(pts
 			(xy 107.95 88.9) (xy 149.86 88.9)

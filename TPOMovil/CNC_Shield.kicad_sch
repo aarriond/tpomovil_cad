@@ -852,7 +852,7 @@
 					)
 				)
 			)
-			(property "Footprint" "TPOMovil:CNC_Shield_Link"
+			(property "Footprint" "TPOMovil:CNC_Shield_Link_v2"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1017,61 +1017,9 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 17.78 -10.16 180)
-					(length 2.54)
-					(name "VMOT_12V"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "EXT_V"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 -12.7 180)
-					(length 2.54)
-					(name "GND_EXT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "GND_EXT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 			)
 			(embedded_fonts no)
 		)
-	)
-	(junction
-		(at 175.26 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c2402b3c-d6f4-4af8-8329-0a3297309e00")
-	)
-	(wire
-		(pts
-			(xy 158.75 43.18) (xy 158.75 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "163e9e5b-a88c-4f23-85a0-084a757ed993")
 	)
 	(wire
 		(pts
@@ -1092,16 +1040,6 @@
 			(type default)
 		)
 		(uuid "278769d3-13fb-4d27-9db5-f67cd19d8828")
-	)
-	(wire
-		(pts
-			(xy 158.75 95.25) (xy 154.94 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39c42258-79df-415d-a162-0770e2bb9897")
 	)
 	(wire
 		(pts
@@ -1182,16 +1120,6 @@
 			(type default)
 		)
 		(uuid "d28f17ca-77ec-4ccc-856b-819a1cbd5df3")
-	)
-	(wire
-		(pts
-			(xy 154.94 97.79) (xy 175.26 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef92018b-abd9-4d80-b4f6-38feea3612fa")
 	)
 	(hierarchical_label "STEP_MOTOR"
 		(shape input)
@@ -1274,7 +1202,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:CNC_Shield_Link"
+		(property "Footprint" "TPOMovil:CNC_Shield_Link_v2"
 			(at 137.16 85.09 0)
 			(effects
 				(font
@@ -1316,17 +1244,11 @@
 		(pin "D6"
 			(uuid "2fa96757-8ad6-4911-982c-fa0d216ee11d")
 		)
-		(pin "GND_EXT"
-			(uuid "7df74ea5-54f1-484d-a143-565406479a09")
-		)
 		(pin "GND"
 			(uuid "bf9be639-3b37-4928-a60e-9ac277869c21")
 		)
 		(pin "5V"
 			(uuid "1e6bec88-0fe8-4bb7-907f-4f5a2458017b")
-		)
-		(pin "EXT_V"
-			(uuid "d3b5a57f-4d7b-469d-8c52-cb4a4546c2be")
 		)
 		(instances
 			(project ""
@@ -1469,70 +1391,15 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 158.75 43.18 0)
-		(unit 1)
+	(text "NOTES\n- Motor 12 V goes from the PSU straight to the shield's own screw terminal, NOT through this board.\n  Only 5V/GND and the logic signals use this link (GND is common through it).\n- DRV8825 + 17HS2408 (0.6 A): set Vref = 0.3 V on each driver before connecting the motors.\n- Microstepping jumpers M0-M2 (under each driver) must match the steps/rev used in the firmware.\n- EN (D8) is active low; both drivers share it."
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f47f81f9-2286-4ae9-8c1c-97bf55965926")
-		(property "Reference" "#PWR02"
-			(at 158.75 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+		(at 60.96 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left top)
 		)
-		(property "Value" "+12V"
-			(at 158.75 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 158.75 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 158.75 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "eed73d35-d57e-4e0a-babb-4811aadf9f2b")
-		)
-		(instances
-			(project "TPOMovil"
-				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/008811f1-4566-4407-b9a9-886167ac023b"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "cfa6249e-998a-4253-a107-62e5fa9b2229")
 	)
 )
