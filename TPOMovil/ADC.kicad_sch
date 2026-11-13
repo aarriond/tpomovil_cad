@@ -1487,7 +1487,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54b37456-0d6a-4588-93e9-5a26cf1faab3")
-		(property "Reference" "R39"
+		(property "Reference" "R37"
 			(at 190.5 67.31 0)
 			(effects
 				(font
@@ -1541,7 +1541,7 @@
 		(instances
 			(project "TPOMovil"
 				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/94db8f52-d76b-44e0-be8a-e44c9d4bc61a"
-					(reference "R39")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -1557,7 +1557,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e1a0343-7341-456a-8e5d-a71d14910feb")
-		(property "Reference" "R40"
+		(property "Reference" "R38"
 			(at 91.44 68.58 0)
 			(effects
 				(font
@@ -1611,7 +1611,7 @@
 		(instances
 			(project "TPOMovil"
 				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/94db8f52-d76b-44e0-be8a-e44c9d4bc61a"
-					(reference "R40")
+					(reference "R38")
 					(unit 1)
 				)
 			)

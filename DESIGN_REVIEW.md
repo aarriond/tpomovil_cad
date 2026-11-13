@@ -21,13 +21,13 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 | Change | Detail |
 |---|---|
 | 3.3 V regulator | LP2985 (SOT-23-5) → **MCP1700-3302E, TO-92** (1 GND, 2 VIN, 3 VOUT; **max 6 V input**). Feeds VDD through JP1 (net `3V3_REG` → `+3V3`). |
-| 12 V removed from the board | J4 is now 2-pin (1 = +5 V, 2 = GND). **Motor 12 V goes from the PSU straight to the CNC Shield's own terminal.** GND stays common via the link header. |
-| Bluetooth | MCU TX → module RX on PIO0_24 (pin 10, the debug probe only listens there). Module TX → MCU RX on **PIO0_11 (pin 24)**, open-drain input with a 10 kΩ pull-up (R34) to 3.3 V. HC-06 socket order is now **RXD-TXD-GND-VCC** (pin 1 = RXD), the most common 4-pin module layout; check yours. The symbol now lives in the project library `HC-06.kicad_sym`. |
-| Buttons | R32/R33 removed: MARCHA_UP (PIO0_4) uses the BRK's own 10 kΩ pull-up, MARCHA_DOWN (PIO0_1) and PINT (PIO0_0) use internal pull-ups. |
+| 12 V removed from the board | J1 is now 2-pin (1 = +5 V, 2 = GND). **Motor 12 V goes from the PSU straight to the CNC Shield's own terminal.** GND stays common via the link header. |
+| Bluetooth | MCU TX → module RX on PIO0_24 (pin 10, the debug probe only listens there). Module TX → MCU RX on **PIO0_11 (pin 24)**, open-drain input with a 10 kΩ pull-up (R32) to 3.3 V. HC-06 socket order is now **RXD-TXD-GND-VCC** (pin 1 = RXD), the most common 4-pin module layout; check yours. The symbol now lives in the project library `HC-06.kicad_sym`. |
+| Buttons | The old button pull-ups (the R32/R33 of that revision, not today's parts) were removed: MARCHA_UP (PIO0_4) uses the BRK's own 10 kΩ pull-up, MARCHA_DOWN (PIO0_1) and PINT (PIO0_0) use internal pull-ups. |
 | LED drivers | R20–R23 2.2 k → 1 k (solid saturation with white, 36 mA). |
-| Added | C6 100 µF + C7 100 nF on +5 V at J4; H1–H4 M3 mounting holes. |
-| ADC pull-downs | **R39 / R40 100 kΩ** from ADC_ACEL / ADC_FRENO to GND (after the RC filter). An unplugged pedal now reads 0 (idle / no brake) instead of floating; error with the pedal plugged in < 2.5 %. |
-| Boot glitch | **R35–R38 10 kΩ** base-to-GND on the four cathode NPNs (Q1, Q2, Q3, Q8). While the MCU is in reset its pins have pull-ups, so the cylinder LEDs could flash; with the pull-down the base stays ≈ 0.4 V. The colour NPNs (Q4/Q5/Q7) don't need it: a LED only lights with its cathode transistor on, and those pins are also pulled by the BRK's own RGB LED. On-time base current drops only 2.6 → 2.5 mA. |
+| Added | C6 100 µF + C7 100 nF on +5 V at J1; H1–H4 M3 mounting holes. |
+| ADC pull-downs | **R37 / R38 100 kΩ** from ADC_ACEL / ADC_FRENO to GND (after the RC filter). An unplugged pedal now reads 0 (idle / no brake) instead of floating; error with the pedal plugged in < 2.5 %. |
+| Boot glitch | **R33–R36 10 kΩ** base-to-GND on the four cathode NPNs (Q1, Q2, Q3, Q8). While the MCU is in reset its pins have pull-ups, so the cylinder LEDs could flash; with the pull-down the base stays ≈ 0.4 V. The colour NPNs (Q4/Q5/Q7) don't need it: a LED only lights with its cathode transistor on, and those pins are also pulled by the BRK's own RGB LED. On-time base current drops only 2.6 → 2.5 mA. |
 | LCD backlight | R31 270 Ω → **100 Ω** (≈ 15–20 mA instead of 4–7 mA). If the module already has its own backlight resistor and looks too bright, go back to 270 Ω. |
 | LED colour pins | LED_R / LED_G / LED_B moved to header pins 29 / 31 / 30 so each bus matches the colour of the BRK's on-board LED on the same pin. |
 | Footprints | LPC845-BRK with 1.0 mm holes; RGB LEDs with 1.6 mm pads; CNC link header reordered (5V, G, YS, YD, EN, XS, XD) without 12 V pads; several resistors as 7.62 / 10.16 mm horizontal (may go back to vertical depending on the final PCB approach). |
@@ -45,7 +45,7 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 | 12–16, 19 | PIO0_26–30, PIO0_8 | LCD RS, E, D4, D5, D6, D7 |
 | 20 / 40 | GND / VDD | VDD fed through JP1 (or by the BRK's USB with JP1 removed) |
 | 22 | PIO0_9 | EN_C4 |
-| 24 | PIO0_11 | UART RX ← HC-06 TXD (open-drain pin, external pull-up R34) |
+| 24 | PIO0_11 | UART RX ← HC-06 TXD (open-drain pin, external pull-up R32) |
 | 26 / 27 / 28 | PIO0_13 / PIO0_14 / PIO0_15 | EN_C3 / EN_C2 / EN_C1 |
 | 29 / 30 / 31 | PIO1_2 / PIO1_1 / PIO1_0 | LED_R / LED_B / LED_G — same colours as the BRK's own RGB LED on those pins (the BRK LED is lit when the pin is low, the cylinder bus when it is high) |
 | 33 | PIO0_6 (ADC_1) | Throttle pedal (ACEL) |
@@ -57,7 +57,7 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 ### Notes for purchasing, assembly and firmware
 
 - **C6** 100 µF electrolytic: ≥ 10 V. **C5** 4.7 µF: multilayer ceramic (radial), 5 mm pitch.
-- **J4** has no reverse-polarity protection and the MCP1700 is rated 6 V max: mark "+5V / GND" clearly next to the terminal and check the PSU polarity before plugging in.
+- **J1** has no reverse-polarity protection and the MCP1700 is rated 6 V max: mark "+5V / GND" clearly next to the terminal and check the PSU polarity before plugging in.
 - **RV1 / RV2** are JST-XH connectors to the external pedal pots (3V3 – wiper – GND), not on-board pots.
 - **PINT_FALLA** (PIO0_0): C3 is discharged at power-up, so the pin reads 0 for a few ms. Use a **falling-edge** interrupt (not low level), or enable it after ~20 ms, or every reset will raise a false fault.
 - **CNC Shield EN pull-up**: some CNC Shield V3 boards pull EN (D8) up to 5 V. If yours does, header pin 3 (PIO0_18) sees 5 V through that resistor: fine in digital mode with the MCU powered, but don't power the shield while the BRK is unpowered (with JP1 fitted both come up together). Never configure PIO0_18 as analog (ADC_8).
@@ -68,13 +68,28 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 - **DRV8825**: the 17HS2408 motors are 0.6 A → set **Vref ≈ 0.3 V** on each driver before connecting them.
 - **Microstepping: 1/16** (200 × 16 = **3200 steps/rev**). On the DRV8825 that is **only the M2 jumper** under each driver; all three jumpers give 1/32 (all three = 1/16 only on an A4988). Firmware: STEP frequency = rpm × 3200 / 60, so 15–150 rpm = 800 Hz – 8 kHz.
 - **RGB LEDs** (R-K-G-B, cathode = longest leg) and the **HC-06 pin order** (RXD-TXD-GND-VCC): check against the actual parts.
-- **Copper pin labels** next to U1 (HC-SR04), U4 (HC-06) and SH1 (CNC Shield link) name the module pin on each pad; the square pad is pin 1. Fixed 2026-11-12: the U1 and SH1 labels were in reverse order (VCC was printed next to the GND pad), and U4 now uses the module's own names (RXD TXD GND VCC).
-- **J4 reverse-polarity / overvoltage protection**: decided against (2026-11-12). Check the PSU polarity and never connect the 12 V motor supply to J4.
+- **Copper pin labels** next to U1 (HC-SR04), U2 (HC-06) and SH1 (CNC Shield link) name the module pin on each pad; the square pad is pin 1. Fixed 2026-11-12: the U1 and SH1 labels were in reverse order (VCC was printed next to the GND pad), and U2 now uses the module's own names (RXD TXD GND VCC).
+- **J1 reverse-polarity / overvoltage protection**: decided against (2026-11-12). Check the PSU polarity and never connect the 12 V motor supply to J1.
 - **Before 2026-11-12, `TPOMovil-cobre-1a1.pdf` was plotted from an out-of-date ground-pour fill.** A 19 cm² GND area around the LCD was missing, which left RV3 pin 3 (contrast pot GND) unconnected. The current PDF matches the board and the gerbers; discard any older printout.
 - **PIO0_8 / PIO0_9 are the LPC845's XTALIN / XTALOUT**, and they carry LCD D7 and EN_C4. NXP's BRK manual (UM11181) couldn't be downloaded to confirm whether a crystal is fitted. It doesn't matter much: a crystal plus its load capacitors is open at DC and adds only about 20 pF, so these slow signals still work. The real rule is for the firmware: **never enable XTALIN / XTALOUT in SWM `PINENABLE0`** (they are disabled after reset), and use PIO0_8 / PIO0_9 as plain GPIO.
-- **Assembly guide pin names** (`TPOMovil-armado.pdf`, front silkscreen): U1 VCC TRG ECO GND, U4 RXD TXD GND VCC, J4 +5V / GND. Mark pin 1 of U1 and U4 by hand before soldering the sockets.
+- **Assembly guide pin names** (`TPOMovil-armado.pdf`, front silkscreen): U1 VCC TRG ECO GND, U2 RXD TXD GND VCC, J1 +5V / GND. Mark pin 1 of U1 and U2 by hand before soldering the sockets.
 - **Regenerating outputs**: run `python analysis/helpers/regen_fab.py` after any PCB or schematic change (see `analysis/README.md`).
 - Power budget: +5 V ≈ 150 mA worst case (a 1 A supply is plenty); +3V3 far below the MCP1700's 250 mA.
+
+### Part renumbering (2026-11-12)
+
+Gaps left by removed parts were closed. The sections above use the new references; the original review below keeps the old ones.
+
+| Old | New | Part |
+|---|---|---|
+| J4 | J1 | 5 V screw terminal |
+| MD2 | MD1 | LPC845-BRK |
+| Q11 | Q10 | BC557, red bus |
+| R34 | R32 | 10k pull-up, HC-06 TXD |
+| R35–R38 | R33–R36 | 10k base pull-downs, cathode NPNs |
+| R39 / R40 | R37 / R38 | 100k pull-downs, ACEL / FRENO |
+| U4 | U2 | HC-06 socket |
+| U5 | U3 | MCP1700 regulator |
 
 The original review follows unchanged.
 

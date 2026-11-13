@@ -1907,7 +1907,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4511a326-d37a-4c40-8b81-fd5acef84354")
-		(property "Reference" "MD2"
+		(property "Reference" "MD1"
 			(at 149.225 66.04 0)
 			(effects
 				(font
@@ -2215,7 +2215,7 @@
 		(instances
 			(project ""
 				(path "/d8edc48e-36dd-4432-89de-42b63a706fed/e15b60da-e015-441e-954c-2916847f266a"
-					(reference "MD2")
+					(reference "MD1")
 					(unit 1)
 				)
 			)
