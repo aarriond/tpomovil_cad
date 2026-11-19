@@ -5,13 +5,13 @@
 	(uuid "e02cc845-ac0d-4043-90b9-965e654b7e3f")
 	(paper "A4")
 	(title_block
-		(title "Bluetooth HC-06")
+		(title "Bluetooth HC-05")
 		(date "2026-11-12")
 		(rev "3")
 		(company "UTN FRBA - Informática II - R2001 - Grupo 2")
 	)
 	(lib_symbols
-		(symbol "HC-06:HC-06"
+		(symbol "HC-05:HC-05"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -23,7 +23,7 @@
 					)
 				)
 			)
-			(property "Value" "HC-06"
+			(property "Value" "HC-05"
 				(at 0 0 0)
 				(effects
 					(font
@@ -49,7 +49,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Modulo Bluetooth HC-06 (4 pines, orden RXD-TXD-GND-VCC)"
+			(property "Description" "Modulo Bluetooth HC-05 (6 pines, orden STATE-RXD-TXD-GND-VCC-EN)"
 				(at 0 0 0)
 				(effects
 					(font
@@ -58,7 +58,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "HC-06_1_1"
+			(symbol "HC-05_1_1"
 				(rectangle
 					(start 0 2.54)
 					(end 5.08 -7.62)
@@ -80,7 +80,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -98,7 +98,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -116,7 +116,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -134,11 +134,47 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "STATE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 -5.08 180)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
 						)
 					)
 				)
@@ -694,7 +730,7 @@
 		(uuid "8c87023e-cb0a-425b-97e8-ff4571e05c51")
 	)
 	(symbol
-		(lib_id "HC-06:HC-06")
+		(lib_id "HC-05:HC-05")
 		(at 111.76 60.96 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -703,7 +739,7 @@
 		(dnp no)
 		(uuid "3c84b136-3a8c-4d38-a4dc-747795bcb4e6")
 		(property "Reference" "U2"
-			(at 118.11 59.69 0)
+			(at 120.65 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -711,8 +747,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "HC-06"
-			(at 118.11 62.23 0)
+		(property "Value" "HC-05"
+			(at 120.65 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -720,7 +756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
 			(at 111.76 60.96 0)
 			(effects
 				(font
@@ -758,6 +794,12 @@
 		)
 		(pin "3"
 			(uuid "4ef468c9-f7bd-4e98-b1cd-311e5e360107")
+		)
+		(pin "5"
+			(uuid "20c69ee2-c167-4579-abff-6c54e1b8576f")
+		)
+		(pin "6"
+			(uuid "ab1443d4-d483-4b28-b151-06a0dc071dca")
 		)
 		(instances
 			(project ""
@@ -1052,7 +1094,15 @@
 		(color 0 0 0 0)
 		(uuid "edbd92c6-59f2-48af-9f93-2e85b78d8abe")
 	)
-	(text "ASSEMBLY - U2 (HC-06 socket)\n- Pin 1 = RXD (square pad). Before soldering the socket, put a marker dot\n  next to pin 1 on the component side; plug the module with its RXD on the dot.\n- Order on the board: RXD  TXD  GND  VCC. Reversed, the module gets 5 V on RXD."
+	(no_connect
+		(at 119.38 60.96)
+		(uuid "7ad90347-1a08-4751-aa98-134366fdba17")
+	)
+	(no_connect
+		(at 119.38 66.04)
+		(uuid "284961e3-00a3-4a36-98a2-ea3714601421")
+	)
+	(text "ASSEMBLY - U2 (HC-05 socket, 6 pins)\n- Pin 1 = STATE (square pad). Before soldering the socket, put a marker dot\n  next to pin 1 on the component side; plug the module with its STATE on the dot.\n- Order on the board: STATE  RXD  TXD  GND  VCC  EN (confirmed with the part 2026-11-19).\n  STATE and EN are not connected (EN floating = normal data mode).\n  Reversed, the module gets 5 V on its EN/STATE side and GND/VCC swap."
 		(exclude_from_sim no)
 		(at 88.9 96.52 0)
 		(effects

@@ -2,7 +2,7 @@
 	(version 20241209)
 	(generator "kicad_symbol_editor")
 	(generator_version "9.0")
-	(symbol "HC-06"
+	(symbol "HC-05"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -14,7 +14,7 @@
 				)
 			)
 		)
-		(property "Value" "HC-06"
+		(property "Value" "HC-05"
 			(at 0 0 0)
 			(effects
 				(font
@@ -40,7 +40,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Modulo Bluetooth HC-06 (4 pines, orden RXD-TXD-GND-VCC)"
+		(property "Description" "Modulo Bluetooth HC-05 (6 pines, orden STATE-RXD-TXD-GND-VCC-EN)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -49,7 +49,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "HC-06_1_1"
+		(symbol "HC-05_1_1"
 			(rectangle
 				(start 0 2.54)
 				(end 5.08 -7.62)
@@ -71,7 +71,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -89,7 +89,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -107,7 +107,7 @@
 						)
 					)
 				)
-				(number "4"
+				(number "5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -125,11 +125,47 @@
 						)
 					)
 				)
-				(number "3"
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
+					)
+				)
+			)
+		)
+		(pin output line
+			(at 7.62 0 180)
+			(length 2.54)
+			(name "STATE"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "1"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin input line
+			(at 7.62 -5.08 180)
+			(length 2.54)
+			(name "EN"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "6"
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
 				)
 			)

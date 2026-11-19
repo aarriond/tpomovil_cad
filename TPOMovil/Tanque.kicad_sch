@@ -1171,7 +1171,7 @@
 			)
 		)
 	)
-	(text "ASSEMBLY - U1 (HC-SR04 socket)\n- Pin 1 = VCC (square pad). Before soldering the socket, put a marker dot\n  next to pin 1 on the component side; plug the module with its VCC on the dot.\n- Order on the board: VCC  TRG  ECO  GND (see TPOMovil-armado.pdf)."
+	(text "ASSEMBLY - U1 (HC-SR04 socket)\n- Pin 1 = VCC (square pad). Before soldering the socket, put a marker dot\n  next to pin 1 on the component side; plug the module with its VCC on the dot.\n- Order on the board: VCC  TRG  ECO  GND (see TPOMovil-armado.pdf; confirmed with the part 2026-11-19)."
 		(exclude_from_sim no)
 		(at 101.6 104.14 0)
 		(effects

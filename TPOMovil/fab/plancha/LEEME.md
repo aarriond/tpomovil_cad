@@ -35,9 +35,8 @@ Los pads tienen un puntito blanco en el centro para guiar la mecha.
 |---|---|
 | 0.8 mm | Resistencias, capacitores, transistores, regulador, pote de contraste y puentes (la mayoría) |
 | 0.9 mm | LEDs RGB |
-| 1.0 mm | LPC845-BRK, conector del CNC Shield, HC-SR04, HC-06, JP1, conectores JST de pedales (0.95) |
+| 1.0 mm | LPC845-BRK, conector del CNC Shield, HC-SR04, HC-05, JP1, pines del LCD, conectores JST de pedales (0.95) |
 | 1.1 mm | Pulsadores |
-| 1.0 mm (el PDF marca 1.2) | Pines del LCD: son de 0,64 mm; con 1,0 mm queda más cobre alrededor (anillo 0,4 en vez de 0,3) |
 | 1.3 mm | Bornera J1 |
 | 2.5 mm | Fijaciones del LCD |
 | 3.2 mm | Agujeros de montaje (M3) en las esquinas |
@@ -63,9 +62,11 @@ Poner los puentes **antes** que los componentes, sobre todo los que pasan debajo
 - **Antes de enchufar nada**: con el téster en continuidad, comprobar que no haya corto entre +5V y GND ni entre +3V3 y GND.
 - Primera prueba con la fuente de 5 V sola (sin BRK, sin LCD ni módulos): medir 3.3 V en JP1.
 - **JP1 puesto** = la BRK se alimenta desde la placa. **Sacar JP1 antes de enchufar el USB de la BRK.**
-- **Anillo fino en la BRK (MD1), el LCD (DS1) y el pote de contraste (RV3)**: queda 0,3 mm de cobre alrededor del agujero. Marcar el centro con un punzón, usar mecha nueva, perforar desde el lado del cobre sin apretar y, en RV3, alcanza con 0,7 mm.
-- **Etiquetas de armado (19/11/2026)**: la serigrafía marca FRENO (RV1) y ACEL (RV2), "5V MAX" en J1, "JP1 SACAR CON USB", el pin 1 de la BRK, la K (cátodo, pata larga) de cada LED RGB, los tres BC557 (Q6, Q9, Q10; el resto son 2N5551) y el MCP1700 (U3). En el cobre también dice FRENO junto a RV1.
-- **Orientación de módulos**: `TPOMovil-armado.pdf` muestra el nombre de cada pin junto a los zócalos del HC-SR04 (U1: VCC TRG ECO GND), del HC-06 (U2: RXD TXD GND VCC) y junto a la bornera J1 (+5V / GND). Del lado del cobre están los mismos nombres, y el pad cuadrado es el pin 1. **Antes de soldar los zócalos de U1 y U2, marcar con marcador indeleble un punto junto al pin 1 (VCC en U1, RXD en U2) del lado de los componentes**, para no enchufar un módulo al revés (recibiría 5 V en un pin de señal).
+- **Pads de la BRK (MD1), el LCD (DS1) y el pote de contraste (RV3)**: agrandados el 19/11/2026, ahora quedan 0,5 mm de cobre alrededor del agujero (antes 0,3). Igual conviene marcar el centro con un punzón antes de perforar.
+- **Etiquetas de armado (19/11/2026)**: la serigrafía marca FRENO (RV1) y ACEL (RV2), "5V MAX" en J1, "JP1 SACAR CON USB", el pin 1 de la BRK y **USB** en el extremo donde va el conector USB de la BRK (pines 20/21), la K (cátodo, pin GND) de cada LED RGB junto al pad cuadrado, los tres BC557 (Q6, Q9, Q10; el resto son 2N5551) y el MCP1700 (U3). En el cobre también dice FRENO junto a RV1.
+- **Orientación de módulos**: `TPOMovil-armado.pdf` muestra el nombre de cada pin junto a los zócalos del HC-SR04 (U1: VCC TRG ECO GND), del HC-05 (U2, 6 pines: STATE RXD TXD GND VCC EN; STATE y EN quedan sin conectar) y junto a la bornera J1 (+5V / GND). Del lado del cobre están los mismos nombres, y el pad cuadrado es el pin 1. **Antes de soldar los zócalos de U1 y U2, marcar con marcador indeleble un punto junto al pin 1 (VCC en U1, STATE en U2) del lado de los componentes**, para no enchufar un módulo al revés (recibiría 5 V en un pin de señal).
+- **Pinouts confirmados con las piezas (19/11/2026)**: HC-SR04 VCC TRIG ECHO GND; HC-05 STATE RXD TXD GND VCC EN; LED RGB GND(K) R G B (pad cuadrado = K). El link al CNC Shield (SH1) se cablea afuera de la placa con el orden de la serigrafía (5V G YS YD EN XS XD), que es el que deja las pistas rectas desde la BRK.
+- **BRK en el zócalo**: el USB queda hacia la derecha (lado de los LEDs). La zona táctil del otro extremo sobresale unos 16 mm a la izquierda del pin 1, por encima de R32: como la BRK va en zócalo, pasa por arriba de las resistencias acostadas.
 - **CNC Shield, antes de conectar los motores** (para cada uno de los dos DRV8825):
   1. Micropasos 1/16: poner **solo el jumper M2** debajo del driver (en algunas placas está serigrafiado **MS3**; es el que va al pin M2 del DRV8825). Con los tres jumpers queda en 1/32.
   2. **Vref: ya ajustado (confirmado el 12/11/2026).** Solo hay que repetirlo si se cambia un driver o se lo pasa a otro zócalo. Procedimiento: alimentar solo la lógica (5 V por el link, **sin** 12 V y **sin** motores). Medir con el téster entre la parte de metal del potenciómetro del driver y GND, y girarlo con un destornillador plástico o aislado hasta leer **Vref ≈ 0.30 V** (corriente = 2 × Vref = 0.6 A, la del 17HS2408). Si después el motor calienta mucho, bajar a 0.25 V.

@@ -5,7 +5,7 @@
 - 10 puentes de alambre = pistas F.Cu rectas entre dos vías de 1,8/0,8 mm. **Aceptados: no proponer quitarlos.**
 - Reglas: separación 0,5; pista 0,6 señal / 1,0 alimentación; vía 1,8/0,8; texto ≥ 0,8 mm; cobre-borde 0,6.
 - Textos de B.Cu espejados (se leen bien desde el cobre). Pad cuadrado = pin 1.
-- La BRK (MD1) va en zócalo; los módulos U1 (HC-SR04), U2 (HC-06), DS1 (LCD 1602) y el link SH1 al CNC Shield se enchufan.
+- La BRK (MD1) va en zócalo; los módulos U1 (HC-SR04), U2 (HC-05, 6 pines), DS1 (LCD 1602) y el link SH1 al CNC Shield se enchufan.
 - Agujeros sin metalizar: cada pad se suelda solo del lado del cobre.
 
 ## Ya decidido o verificado (no reportar)
@@ -13,12 +13,12 @@
 - Vref de los DRV8825 ajustado; micropasos 1/16 (jumper M2). Los 12 V del motor van directo al shield, no pasan por la placa.
 - J1 sin protección contra inversión: decidido.
 - LCD a 5 V con lógica de 3,3 V y R/W a GND: aceptado.
-- Pinouts asumidos (pendientes de confirmar con las piezas, solo listar como pendiente): HC-06 RXD-TXD-GND-VCC, HC-SR04 VCC-TRG-ECO-GND, LED RGB R-K-G-B (cátodo común, pata larga = K = pad 2).
+- Pinouts confirmados con las piezas (19/11/2026): HC-05 STATE-RXD-TXD-GND-VCC-EN (STATE y EN sin conectar, a propósito), HC-SR04 VCC-TRG-ECO-GND, LED RGB K-R-G-B (cátodo común = pad 1, cuadrado). SH1 se cablea afuera con el orden de la placa (5V G YS YD EN XS XD).
 - JP1 alimenta VDD de la BRK desde U3 (MCP1700, máx. 6 V). Sacar JP1 antes de enchufar el USB de la BRK.
 - Consumo: +5 V ≈ 150 mA peor caso; +3V3 < 30 mA.
 - Asignaciones a propósito: TX de la UART en PIO0_24 (el depurador solo escucha ese pin, no compite); MARCHA_UP en PIO0_4 en paralelo con el botón USER; LED_R/G/B en PIO1_2/1/0 (el LED de la BRK acompaña el color); los pines 18 y 21 del header duplican 22 y 19 y quedan sin uso.
 - Puentes debajo de MD1: se sueldan antes del zócalo (ya está en LEEME.md). Mechas: JST 0,95–1,0 mm (ya está en LEEME.md).
-- Anillo de 0,3 mm en DS1, MD1 y RV3: conocido (informe 2026-11-19); no cambiar pads sin pedirlo.
+- Pads de DS1, MD1 y RV3 agrandados el 19/11/2026 (anillo 0,5 mm); copias en TPOMovil.pretty. USB de la BRK en el extremo de los pines 20/21 (derecha), marcado en la serigrafía.
 - C6 ya tiene "+" dibujado en su huella.
 
 ## LPC845-BRK (limitaciones que importan)

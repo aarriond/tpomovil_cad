@@ -22,10 +22,10 @@ ETIQUETAS = [
     ("5V MAX", "F.Silkscreen", "J1", None, 10),
     ("JP1 SACAR CON USB", "F.Silkscreen", "JP1", None, 0, (-5.6, -2.4, 90)),  # columna propia, no alineada con "U3"
     ("1", "F.Silkscreen", "MD1", "1", 2.6),
-    ("K", "F.Silkscreen", "D1", "2", 0, (0, 3.1)),  # afuera del cuerpo del LED
-    ("K", "F.Silkscreen", "D2", "2", 0, (0, 3.1)),  # afuera del cuerpo del LED
-    ("K", "F.Silkscreen", "D3", "2", 0, (0, 3.1)),  # afuera del cuerpo del LED
-    ("K", "F.Silkscreen", "D4", "2", 0, (0, 3.1)),  # afuera del cuerpo del LED
+    ("K", "F.Silkscreen", "D1", "1", 0, (-2.6, 0)),  # pin 1 = K (orden K-R-G-B), a la izquierda, afuera del cuerpo
+    ("K", "F.Silkscreen", "D2", "1", 0, (-2.6, 0)),  # pin 1 = K (orden K-R-G-B), a la izquierda, afuera del cuerpo
+    ("K", "F.Silkscreen", "D3", "1", 0, (-2.6, 0)),  # pin 1 = K (orden K-R-G-B), a la izquierda, afuera del cuerpo
+    ("K", "F.Silkscreen", "D4", "1", 0, (-2.6, 0)),  # pin 1 = K (orden K-R-G-B), a la izquierda, afuera del cuerpo
     ("BC557", "F.Silkscreen", "Q6", None, 6),
     ("BC557", "F.Silkscreen", "Q9", None, 6),
     ("BC557", "F.Silkscreen", "Q10", None, 6),
@@ -35,6 +35,9 @@ ETIQUETAS = [
     ("BAJAR", "F.Silkscreen", "SW3", None, 8),
     ("CONTRASTE", "F.Silkscreen", "RV3", None, 9),
     ("1", "F.Silkscreen", "DS1", "1", 2.6),
+    ("USB", "F.Silkscreen", "MD1", "20", 0, (3.6, -7.62, 90)),  # CN2 de la BRK: extremo de los pines 20/21 (UM11181 fig. 2 y 3)
+    ("STATE", "F.Silkscreen", "U2", "1", 0, (-3.4, 0)),  # HC-05: STATE RXD TXD GND VCC EN
+    ("EN", "F.Silkscreen", "U2", "6", 0, (-2.4, 0)),
 ]
 OCULTAR_REF = ["H1", "H2", "H3", "H4"]  # referencias sobre el borde, no aportan al armado
 

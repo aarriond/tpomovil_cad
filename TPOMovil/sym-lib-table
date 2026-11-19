@@ -4,5 +4,5 @@
   (lib (name "LPC845_Custom")(type "KiCad")(uri "${KIPRJMOD}/../LPC845_Custom.kicad_sym")(options "")(descr "LPC845-BRK (pinout per NXP UM11181 Fig. 3)"))
   (lib (name "2N5551")(type "KiCad")(uri "${KIPRJMOD}/../2N5551.kicad_sym")(options "")(descr "Restored from schematic cache"))
   (lib (name "HC-SR04")(type "KiCad")(uri "${KIPRJMOD}/../HC-SR04.kicad_sym")(options "")(descr "Restored from schematic cache"))
-  (lib (name "HC-06")(type "KiCad")(uri "${KIPRJMOD}/../HC-06.kicad_sym")(options "")(descr "HC-06 Bluetooth module, socket order RXD-TXD-GND-VCC"))
+  (lib (name "HC-05")(type "KiCad")(uri "${KIPRJMOD}/../HC-05.kicad_sym")(options "")(descr "HC-05 Bluetooth module, socket order STATE-RXD-TXD-GND-VCC-EN"))
 )

@@ -11,7 +11,7 @@ Leé **solo**: `analysis/evaluacion/contexto.md`, y de la carpeta que te pasan (
 Revisá con la tabla de la BRK de `contexto.md`:
 1. Cada net de `mcu.csv`: ¿el pin puede hacer esa función? (ADC en pin ADC; nada en pines de RESET/ISP/SWD/VCOM; conflictos con PIO0_30/31, el LED RGB y el botón USER de la BRK).
 2. Pines open-drain (PIO0_10/11) usados como entrada: ¿tienen pull-up externo en `netlist.csv`?
-3. Entradas del MCU que puedan recibir 5 V directo desde un módulo (ECHO del HC-SR04, TXD del HC-06, EN del shield): ¿hay divisor o resistencia serie?
+3. Entradas del MCU que puedan recibir 5 V directo desde un módulo (ECHO del HC-SR04, TXD del HC-05, EN del shield): ¿hay divisor o resistencia serie?
 4. Alimentación de cada módulo (U1, U2, DS1, SH1, U3, JP1) en el net correcto.
 
 `checks.md` ya compara esquemático y PCB pin a pin; no lo repitas. Respondé en el formato JSON de `contexto.md`, ids `PIN-n`.

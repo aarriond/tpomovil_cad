@@ -1431,7 +1431,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:LED_RKGB"
+		(symbol "Device:LED_KRGB"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -1447,7 +1447,7 @@
 					)
 				)
 			)
-			(property "Value" "LED_RKGB"
+			(property "Value" "LED_KRGB"
 				(at 0 -8.89 0)
 				(effects
 					(font
@@ -1473,7 +1473,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "RGB LED, red/cathode/green/blue"
+			(property "Description" "RGB LED, cathode/red/green/blue"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1500,7 +1500,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "LED_RKGB_0_0"
+			(symbol "LED_KRGB_0_0"
 				(text "R"
 					(at 1.905 3.81 0)
 					(effects
@@ -1526,7 +1526,7 @@
 					)
 				)
 			)
-			(symbol "LED_RKGB_0_1"
+			(symbol "LED_KRGB_0_1"
 				(circle
 					(center -2.032 0)
 					(radius 0.254)
@@ -1858,7 +1858,7 @@
 					)
 				)
 			)
-			(symbol "LED_RKGB_1_1"
+			(symbol "LED_KRGB_1_1"
 				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -1869,7 +1869,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1887,7 +1887,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3858,7 +3858,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED_RKGB")
+		(lib_id "Device:LED_KRGB")
 		(at 134.62 130.81 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3876,7 +3876,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED_RKGB"
+		(property "Value" "LED_KRGB"
 			(at 143.51 132.0799 90)
 			(effects
 				(font
@@ -3934,7 +3934,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED_RKGB")
+		(lib_id "Device:LED_KRGB")
 		(at 66.04 130.81 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3952,7 +3952,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED_RKGB"
+		(property "Value" "LED_KRGB"
 			(at 74.93 132.0799 90)
 			(effects
 				(font
@@ -4410,7 +4410,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED_RKGB")
+		(lib_id "Device:LED_KRGB")
 		(at 167.64 130.81 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4428,7 +4428,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED_RKGB"
+		(property "Value" "LED_KRGB"
 			(at 176.53 132.0799 90)
 			(effects
 				(font
@@ -5360,7 +5360,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED_RKGB")
+		(lib_id "Device:LED_KRGB")
 		(at 100.33 130.81 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5378,7 +5378,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED_RKGB"
+		(property "Value" "LED_KRGB"
 			(at 109.22 132.0799 90)
 			(effects
 				(font
