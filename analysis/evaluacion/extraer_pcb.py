@@ -258,10 +258,10 @@ def main():
         C("AVISO" if sin_ref else "OK", "Textos", f"huellas sin referencia visible en el armado: {sin_ref or 'ninguna'}")
 
         # 7. etiquetas de pines (cobre y serigrafía) contra el pad más cercano
-        def candidatos(ref, pad, net):
+        def candidatos(ref, pad, net, hop=True):
             fn = sch_pin.get((ref, pad), ("", ""))[1]
             c = {pad, fn, net, net.split("/")[-1]}
-            for n2 in salto.get(net, ()):
+            for n2 in (salto.get(net, ()) if hop else ()):
                 c |= {n2, n2.split("/")[-1]}
             return {re.sub(r"[^A-Z0-9+]", "", x.upper()) for x in c if x}
         def coincide(word, cands):
@@ -304,6 +304,9 @@ def main():
                 if dist > 4.5:
                     continue  # no es etiqueta de pin (título, nombre de net suelto)
                 wn = re.sub(r"[^A-Z0-9+]", "", wd.upper())
+                if not wn or not any(coincide(wn, candidatos(q["ref"], q["pad"], q["net"], hop=False))
+                                     for q in pads if q["ref"] == best["ref"]):
+                    continue  # etiqueta de función ("FRENO", "BC557"), no nombra un pin de esa pieza
                 ok = coincide(wn, candidatos(best["ref"], best["pad"], best["net"]))
                 lin = f"{ly} '{wd}' -> {best['ref']}.{best['pad']} ({best['net'] or 'sin net'}) {'OK' if ok else 'NO COINCIDE'}"
                 etiquetas.append(lin)
@@ -371,7 +374,9 @@ def main():
     h = {}
     for ag, files in AGENTES.items():
         s = hashlib.sha256()
-        for fn in files + ["../../evaluacion/contexto.md"]:
+        # solo las tablas propias y la definición del agente: checks.md y contexto.md
+        # cambian con cualquier cosa y harían relanzar a todos
+        for fn in [f for f in files if f != "checks.md"] + [os.path.join(ROOT, ".claude", "agents", f"pcb-{ag}.md")]:
             p = os.path.normpath(W(fn))
             if os.path.exists(p):
                 s.update(open(p, "rb").read())

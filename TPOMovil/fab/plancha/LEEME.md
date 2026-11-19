@@ -37,7 +37,7 @@ Los pads tienen un puntito blanco en el centro para guiar la mecha.
 | 0.9 mm | LEDs RGB |
 | 1.0 mm | LPC845-BRK, conector del CNC Shield, HC-SR04, HC-06, JP1, conectores JST de pedales (0.95) |
 | 1.1 mm | Pulsadores |
-| 1.2 mm | Pines del LCD |
+| 1.0 mm (el PDF marca 1.2) | Pines del LCD: son de 0,64 mm; con 1,0 mm queda más cobre alrededor (anillo 0,4 en vez de 0,3) |
 | 1.3 mm | Bornera J1 |
 | 2.5 mm | Fijaciones del LCD |
 | 3.2 mm | Agujeros de montaje (M3) en las esquinas |
@@ -63,6 +63,8 @@ Poner los puentes **antes** que los componentes, sobre todo los que pasan debajo
 - **Antes de enchufar nada**: con el téster en continuidad, comprobar que no haya corto entre +5V y GND ni entre +3V3 y GND.
 - Primera prueba con la fuente de 5 V sola (sin BRK, sin LCD ni módulos): medir 3.3 V en JP1.
 - **JP1 puesto** = la BRK se alimenta desde la placa. **Sacar JP1 antes de enchufar el USB de la BRK.**
+- **Anillo fino en la BRK (MD1), el LCD (DS1) y el pote de contraste (RV3)**: queda 0,3 mm de cobre alrededor del agujero. Marcar el centro con un punzón, usar mecha nueva, perforar desde el lado del cobre sin apretar y, en RV3, alcanza con 0,7 mm.
+- **Etiquetas de armado (19/11/2026)**: la serigrafía marca FRENO (RV1) y ACEL (RV2), "5V MAX" en J1, "JP1 SACAR CON USB", el pin 1 de la BRK, la K (cátodo, pata larga) de cada LED RGB, los tres BC557 (Q6, Q9, Q10; el resto son 2N5551) y el MCP1700 (U3). En el cobre también dice FRENO junto a RV1.
 - **Orientación de módulos**: `TPOMovil-armado.pdf` muestra el nombre de cada pin junto a los zócalos del HC-SR04 (U1: VCC TRG ECO GND), del HC-06 (U2: RXD TXD GND VCC) y junto a la bornera J1 (+5V / GND). Del lado del cobre están los mismos nombres, y el pad cuadrado es el pin 1. **Antes de soldar los zócalos de U1 y U2, marcar con marcador indeleble un punto junto al pin 1 (VCC en U1, RXD en U2) del lado de los componentes**, para no enchufar un módulo al revés (recibiría 5 V en un pin de señal).
 - **CNC Shield, antes de conectar los motores** (para cada uno de los dos DRV8825):
   1. Micropasos 1/16: poner **solo el jumper M2** debajo del driver (en algunas placas está serigrafiado **MS3**; es el que va al pin M2 del DRV8825). Con los tres jumpers queda en 1/32.

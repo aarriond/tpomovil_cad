@@ -76,6 +76,15 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 - **Regenerating outputs**: run `python analysis/helpers/regen_fab.py` after any PCB or schematic change (see `analysis/README.md`).
 - Power budget: +5 V ≈ 150 mA worst case (a 1 A supply is plenty); +3V3 far below the MCP1700's 250 mA.
 
+### PCB evaluation (2026-11-19)
+
+Run with the `/evaluar-pcb` skill (deterministic checks plus 4 subagents; see `analysis/README.md`). Full report: `analysis/informes/2026-11-19.md`.
+
+- No blockers: ERC/DRC clean, schematic and PCB identical pin by pin, GND fill and fabrication outputs match the board.
+- Silkscreen added: FRENO / ACEL on the pedal connectors (FRENO also in copper), "5V MAX" at J1, "JP1 SACAR CON USB", pin 1 of the BRK and the LCD, K (cathode) under each RGB LED, BC557 on Q6/Q9/Q10, MCP1700 on U3, FALLA / SUBIR / BAJAR on the buttons, CONTRASTE on RV3. H1–H4 references hidden.
+- Not changed (outside the agreed scope, copper only for blockers): 0.3 mm annular ring on DS1, MD1 and RV3. Drill the LCD pins at 1.0 mm instead of 1.2 and RV3 at 0.7 mm (see `LEEME.md`).
+- Still open: which end of the BRK has the USB connector (to add a "USB" mark).
+
 ### Part renumbering (2026-11-12)
 
 Gaps left by removed parts were closed. The sections above use the new references; the original review below keeps the old ones.

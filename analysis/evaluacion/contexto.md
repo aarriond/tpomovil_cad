@@ -16,6 +16,10 @@
 - Pinouts asumidos (pendientes de confirmar con las piezas, solo listar como pendiente): HC-06 RXD-TXD-GND-VCC, HC-SR04 VCC-TRG-ECO-GND, LED RGB R-K-G-B (cátodo común, pata larga = K = pad 2).
 - JP1 alimenta VDD de la BRK desde U3 (MCP1700, máx. 6 V). Sacar JP1 antes de enchufar el USB de la BRK.
 - Consumo: +5 V ≈ 150 mA peor caso; +3V3 < 30 mA.
+- Asignaciones a propósito: TX de la UART en PIO0_24 (el depurador solo escucha ese pin, no compite); MARCHA_UP en PIO0_4 en paralelo con el botón USER; LED_R/G/B en PIO1_2/1/0 (el LED de la BRK acompaña el color); los pines 18 y 21 del header duplican 22 y 19 y quedan sin uso.
+- Puentes debajo de MD1: se sueldan antes del zócalo (ya está en LEEME.md). Mechas: JST 0,95–1,0 mm (ya está en LEEME.md).
+- Anillo de 0,3 mm en DS1, MD1 y RV3: conocido (informe 2026-11-19); no cambiar pads sin pedirlo.
+- C6 ya tiene "+" dibujado en su huella.
 
 ## LPC845-BRK (limitaciones que importan)
 - PIO0_30 y PIO0_31 unidos por R19 (0 Ω) en la BRK. PIO0_24/25 = UART del depurador (VCOM).

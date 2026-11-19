@@ -15,7 +15,7 @@ Escribe `analysis/out/<actual|rev>/`. Leé solo `checks.md` (no los CSV). Los ER
 ## 2. Subagentes (en paralelo, solo los que hagan falta)
 Agentes: `pcb-fab-toner`, `pcb-paridad-pines`, `pcb-potencia-masa`, `pcb-armado-serigrafia`.
 
-Corrida incremental: para cada agente, tomá su hash de `hashes.json`. Si existe `analysis/out/cache/<agente>-<hash>.json`, usá ese resultado y **no lances el agente**. Si no, lanzalo con un pedido de una línea:
+Corrida incremental: el hash de cada agente cubre solo sus tablas y su definición (no `checks.md` ni `contexto.md`; si cambiás `contexto.md` a propósito, borrá `analysis/out/cache/`). Para cada agente, tomá su hash de `hashes.json`. Si existe `analysis/out/cache/<agente>-<hash>.json`, usá ese resultado y **no lances el agente**. Si no, lanzalo con un pedido de una línea:
 `Carpeta: analysis/out/<actual|rev>/. Respondé solo el JSON.`
 Guardá la respuesta tal cual en el archivo de cache.
 
