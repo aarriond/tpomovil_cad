@@ -1,0 +1,35 @@
+# Contexto fijo de TPOMovil (lo leen todos los agentes)
+
+## Placa
+- Simple faz, 180 × 130 mm, método de la plancha (tóner). Todo el cobre en B.Cu + plano de GND.
+- 10 puentes de alambre = pistas F.Cu rectas entre dos vías de 1,8/0,8 mm. **Aceptados: no proponer quitarlos.**
+- Reglas: separación 0,5; pista 0,6 señal / 1,0 alimentación; vía 1,8/0,8; texto ≥ 0,8 mm; cobre-borde 0,6.
+- Textos de B.Cu espejados (se leen bien desde el cobre). Pad cuadrado = pin 1.
+- La BRK (MD1) va en zócalo; los módulos U1 (HC-SR04), U2 (HC-06), DS1 (LCD 1602) y el link SH1 al CNC Shield se enchufan.
+- Agujeros sin metalizar: cada pad se suelda solo del lado del cobre.
+
+## Ya decidido o verificado (no reportar)
+- La BRK no tiene cristal: PIO0_8 / PIO0_9 libres (LCD_D7, EN_C4).
+- Vref de los DRV8825 ajustado; micropasos 1/16 (jumper M2). Los 12 V del motor van directo al shield, no pasan por la placa.
+- J1 sin protección contra inversión: decidido.
+- LCD a 5 V con lógica de 3,3 V y R/W a GND: aceptado.
+- Pinouts asumidos (pendientes de confirmar con las piezas, solo listar como pendiente): HC-06 RXD-TXD-GND-VCC, HC-SR04 VCC-TRG-ECO-GND, LED RGB R-K-G-B (cátodo común, pata larga = K = pad 2).
+- JP1 alimenta VDD de la BRK desde U3 (MCP1700, máx. 6 V). Sacar JP1 antes de enchufar el USB de la BRK.
+- Consumo: +5 V ≈ 150 mA peor caso; +3V3 < 30 mA.
+
+## LPC845-BRK (limitaciones que importan)
+- PIO0_30 y PIO0_31 unidos por R19 (0 Ω) en la BRK. PIO0_24/25 = UART del depurador (VCOM).
+- PIO1_0/1/2 = LED RGB propio de la BRK (activo bajo). PIO0_4 = botón USER (pull-up 10 k). PIO0_12 = ISP, PIO0_5 = RESET, PIO0_2/3 = SWD.
+- PIO0_10/11 = open-drain real (sin pull-up interno).
+- ADC: ADC_0 PIO0_7, 1 PIO0_6, 2 PIO0_14, 3 PIO0_23, 4 PIO0_22, 5 PIO0_21, 6 PIO0_20, 7 PIO0_19, 8 PIO0_18, 9 PIO0_17, 10 PIO0_13, 11 PIO0_4.
+- UART, CTimer y PINT van por la switch matrix: cualquier pin sirve.
+
+## Formato de salida (obligatorio para todos los agentes)
+Respondé **solo** un arreglo JSON, sin texto antes ni después, con un máximo de 8 hallazgos:
+```
+[{"id":"FAB-1","sev":"bloqueante|importante|menor","ref":"R23 / net / x,y","hallazgo":"una línea",
+  "evidencia":"archivo: dato concreto","accion":"una línea","conf":"alta|media|baja"}]
+```
+- Sin evidencia concreta de las tablas, no hay hallazgo. `[]` si no encontrás nada.
+- No repitas lo que `checks.md` ya marca como OK ni lo de "Ya decidido".
+- **bloqueante** = la placa no funciona o se daña algo; **importante** = funciona mal o es difícil de armar; **menor** = cosmético.
