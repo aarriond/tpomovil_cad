@@ -38,7 +38,31 @@ ETIQUETAS = [
     ("USB", "F.Silkscreen", "MD1", "20", 0, (3.6, -7.62, 90)),  # CN2 de la BRK: extremo de los pines 20/21 (UM11181 fig. 2 y 3)
     ("STATE", "F.Silkscreen", "U2", "1", 0, (-3.4, 0)),  # HC-05: STATE RXD TXD GND VCC EN
     ("EN", "F.Silkscreen", "U2", "6", 0, (-2.4, 0)),
+    # evaluación del 24/11/2026 (ARM-1..ARM-5)
+    ("16", "F.Silkscreen", "DS1", "16", 2.6),
+    ("1", "B.Cu", "DS1", "1", 3.5),
+    ("16", "B.Cu", "DS1", "16", 3.5),
+    ("GND", "F.Silkscreen", "U3", "1", 3.5),  # MCP1700: 1 GND, 2 VI, 3 VO
+    ("VI", "F.Silkscreen", "U3", "2", 3.5),
+    ("VO", "F.Silkscreen", "U3", "3", 3.5),
+    ("GND", "B.Cu", "U3", "1", 6),  # en B.Cu solo entra GND (marca el extremo del pin 1)
+    ("CONTRASTE", "B.Cu", "RV3", None, 9),
+    ("USB: SACAR JP1", "B.Cu", "MD1", "20", 12),  # junto al USB de la BRK; al lado de JP1 no entra en B.Cu
+    ("5V MAX", "B.Cu", "J1", None, 10),
+    ("1", "B.Cu", "MD1", "1", 3),
+    ("FALLA", "B.Cu", "SW1", None, 8),
+    ("SUBIR", "B.Cu", "SW2", None, 8),
+    ("BAJAR", "B.Cu", "SW3", "1", 0, (3.25, 2.25)),  # entre las pistas de SW3; afuera cortaba el relleno de GND
 ]
+# Pedales (JST): 1 = +3V3, 2 = cursor, 3 = GND. En B.Cu solo entran algunas (las pistas ocupan el resto)
+for _rv in ("RV1", "RV2"):
+    ETIQUETAS += [("3V3", "F.Silkscreen", _rv, "1", 3.5), ("S", "F.Silkscreen", _rv, "2", 3.5),
+                  ("G", "F.Silkscreen", _rv, "3", 3.5), ("G", "B.Cu", _rv, "3", 3.5)]
+ETIQUETAS += [("3V3", "B.Cu", "RV2", "1", 3.5)]
+# TO-92: 2N5551 E-B-C (pad 1 a GND), BC557 C-B-E. Solo los extremos: la "B" del medio cae sobre el cuerpo
+for _q, _orden in [(q, "EBC") for q in ("Q1", "Q2", "Q3", "Q4", "Q5", "Q7", "Q8")] + \
+                  [(q, "CBE") for q in ("Q6", "Q9", "Q10")]:
+    ETIQUETAS += [(_orden[0], "F.Silkscreen", _q, "1", 3), (_orden[2], "F.Silkscreen", _q, "3", 3)]
 OCULTAR_REF = ["H1", "H2", "H3", "H4"]  # referencias sobre el borde, no aportan al armado
 
 
