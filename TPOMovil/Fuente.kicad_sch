@@ -2118,7 +2118,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "TPOMovil:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 130.5052 91.44 0)
 			(effects
 				(font
@@ -2320,7 +2320,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
+		(property "Footprint" "TPOMovil:TO-92_Inline_Wide"
 			(at 143.51 73.025 0)
 			(effects
 				(font
@@ -2596,7 +2596,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "TPOMovil:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 164.7952 91.44 0)
 			(effects
 				(font
@@ -2691,7 +2691,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+		(property "Footprint" "TPOMovil:CP_Radial_D6.3mm_P2.50mm"
 			(at 120.345 91.44 0)
 			(effects
 				(font
@@ -2780,7 +2780,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "TPOMovil:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 125.425 91.44 0)
 			(effects
 				(font
@@ -3208,7 +3208,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:PinHeader_1x02_P2.54mm_Vertical"
 			(at 173.685 85.09 0)
 			(effects
 				(font

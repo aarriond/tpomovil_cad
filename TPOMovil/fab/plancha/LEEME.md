@@ -62,7 +62,11 @@ Poner los puentes **antes** que los componentes, sobre todo los que pasan debajo
 - **Antes de enchufar nada**: con el téster en continuidad, comprobar que no haya corto entre +5V y GND ni entre +3V3 y GND.
 - Primera prueba con la fuente de 5 V sola (sin BRK, sin LCD ni módulos): medir 3.3 V en JP1.
 - **JP1 puesto** = la BRK se alimenta desde la placa. **Sacar JP1 antes de enchufar el USB de la BRK.**
-- **Pads de la BRK (MD1), el LCD (DS1) y el pote de contraste (RV3)**: agrandados el 19/11/2026, ahora quedan 0,5 mm de cobre alrededor del agujero (antes 0,3). Igual conviene marcar el centro con un punzón antes de perforar.
+- **Anillo de cobre de 0,5 mm alrededor de cada agujero**: es para que un agujero un poco corrido no corte el pad.
+  - La BRK (MD1), el LCD (DS1) y el pote de contraste (RV3) se agrandaron el 19/11/2026.
+  - El resto de los pads se agrandó el 25/11/2026.
+  - Excepciones, para no acercarse a menos de 0,5 mm de las pistas vecinas: los LED RGB quedan en 0,375 mm, el zócalo del HC-05 en 0,425 mm y el link del CNC Shield en 0,475 mm.
+  - Igual conviene marcar el centro con un punzón antes de perforar, sobre todo en los LED.
 - **Etiquetas de armado (19/11/2026)**: la serigrafía marca FRENO (RV1) y ACEL (RV2), "5V MAX" en J1, "JP1 SACAR CON USB", el pin 1 de la BRK y **USB** en el extremo donde va el conector USB de la BRK (pines 20/21), la K (cátodo, pin GND) de cada LED RGB junto al pad cuadrado, los tres BC557 (Q6, Q9, Q10; el resto son 2N5551) y el MCP1700 (U3). En el cobre también dice FRENO junto a RV1.
 - **Etiquetas de armado (24/11/2026)**: en `TPOMovil-armado.pdf` se agregaron:
   - El pin 16 del LCD.

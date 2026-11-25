@@ -951,7 +951,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+		(property "Footprint" "TPOMovil:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 158.75 64.77 0)
 			(effects
 				(font
@@ -1154,7 +1154,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 109.22 67.82 90)
 			(effects
 				(font
@@ -1224,7 +1224,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "TPOMovil:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 178.7652 72.39 0)
 			(effects
 				(font
@@ -1294,7 +1294,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+		(property "Footprint" "TPOMovil:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 129.54 66.04 0)
 			(effects
 				(font
@@ -1365,7 +1365,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 172.72 66.55 90)
 			(effects
 				(font
@@ -1435,7 +1435,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "TPOMovil:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 100.0252 73.66 0)
 			(effects
 				(font
@@ -1505,7 +1505,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 160.782 72.39 90)
 			(effects
 				(font
@@ -1575,7 +1575,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 66.802 73.66 90)
 			(effects
 				(font

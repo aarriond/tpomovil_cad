@@ -756,7 +756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:PinSocket_1x06_P2.54mm_Vertical"
 			(at 111.76 60.96 0)
 			(effects
 				(font
@@ -970,7 +970,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 99.822 55.88 90)
 			(effects
 				(font

@@ -747,7 +747,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "TPOMovil:SW_PUSH_6mm"
 			(at 157.48 109.22 0)
 			(effects
 				(font
@@ -816,7 +816,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "TPOMovil:SW_PUSH_6mm"
 			(at 157.48 88.9 0)
 			(effects
 				(font
@@ -1016,7 +1016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 127 69.088 90)
 			(effects
 				(font
@@ -1086,7 +1086,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "TPOMovil:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 116.5352 77.47 0)
 			(effects
 				(font
@@ -1155,7 +1155,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "TPOMovil:SW_PUSH_6mm"
 			(at 157.48 67.31 0)
 			(effects
 				(font

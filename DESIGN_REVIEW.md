@@ -105,7 +105,12 @@ Run again with `/evaluar-pcb`. Full report: `analysis/informes/2026-11-24.md`.
   - CONTRASTE, "5V MAX", and FALLA / SUBIR / BAJAR.
   - "USB: SACAR JP1" next to the BRK's USB end. It does not fit next to JP1 in copper.
 - Not applied (minor): R/G/B letters on the LEDs, a few overlapping texts in the assembly guide, and the J1 reference close to the board edge.
-- Still open: whether to enlarge the 0.35 mm annular rings on the remaining pads (TO-92, LEDs, JST, headers) to 0.5 mm.
+- Follow-up on 2026-11-25: the annular ring was widened to 0.5 mm (pad = drill + 1.0 mm) on every remaining footprint. This covers the TO-92s, resistors, capacitors, push buttons, JSTs, JP1 and the U1 socket.
+  - Three footprints stop where they would come closer than 0.5 mm to the neighbouring copper:
+    - RGB LEDs: 1.65 mm pads, 0.375 mm ring. Pads 2 and 3 are 2.16 mm apart, and the R anode track runs between pads 1 and 3.
+    - U2 (HC-05 socket): 1.85 mm pads, 0.425 mm ring.
+    - SH1: 1.95 mm pads, 0.475 mm ring.
+  - Copies of the modified footprints are in `TPOMovil.pretty`, and the schematic Footprint fields point to `TPOMovil:`. The netlist is unchanged.
 
 ### Part renumbering (2026-11-12)
 
