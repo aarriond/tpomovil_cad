@@ -22,7 +22,7 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 |---|---|
 | 3.3 V regulator | LP2985 (SOT-23-5) → **MCP1700-3302E, TO-92** (1 GND, 2 VIN, 3 VOUT; **max 6 V input**). Feeds VDD through JP1 (net `3V3_REG` → `+3V3`). |
 | 12 V removed from the board | J1 is now 2-pin (1 = +5 V, 2 = GND). **Motor 12 V goes from the PSU straight to the CNC Shield's own terminal.** GND stays common via the link header. |
-| Bluetooth | MCU TX → module RX on PIO0_24 (pin 10, the debug probe only listens there). Module TX → MCU RX on **PIO0_11 (pin 24)**, open-drain input with a 10 kΩ pull-up (R32) to 3.3 V. HC-05 socket (6 pins) order is **STATE-RXD-TXD-GND-VCC-EN** (confirmed with the part 2026-11-19; STATE and EN not connected) (pin 1 = RXD), the most common 4-pin module layout; check yours. The symbol now lives in the project library `HC-06.kicad_sym`. |
+| Bluetooth | MCU TX → module RX on PIO0_24 (pin 10, the debug probe only listens there). Module TX → MCU RX on **PIO0_11 (pin 24)**, open-drain input with a 10 kΩ pull-up (R32) to 3.3 V. HC-05 socket (6 pins) order is **STATE-RXD-TXD-GND-VCC-EN** (confirmed with the part 2026-11-19; STATE and EN not connected). Pin 1 = STATE (square pad). The symbol lives in the project library `HC-05.kicad_sym`. |
 | Buttons | The old button pull-ups (the R32/R33 of that revision, not today's parts) were removed: MARCHA_UP (PIO0_4) uses the BRK's own 10 kΩ pull-up, MARCHA_DOWN (PIO0_1) and PINT (PIO0_0) use internal pull-ups. |
 | LED drivers | R20–R23 2.2 k → 1 k (solid saturation with white, 36 mA). |
 | Added | C6 100 µF + C7 100 nF on +5 V at J1; H1–H4 M3 mounting holes. |
@@ -87,6 +87,25 @@ Run with the `/evaluar-pcb` skill (deterministic checks plus 4 subagents; see `a
   - U2 is now an HC-05 on a 1×6 socket. Pins 2–5 sit where the HC-06's pins 1–4 were, so the RXD/TXD/GND/VCC routing is unchanged.
   - RGB LEDs are now K-R-G-B: the pad 1 and pad 2 nets were swapped, and the R anode track passes between pads 1 and 3. The silkscreen "K" sits next to the square pad.
   - The BRK's USB (CN2, NXP UM11181 fig. 2/3) is at the pin 20/21 end, which faces right toward the free area, and is marked "USB". Rotating the BRK would have meant rerouting all 40 pins for no gain. The touch pad at the other end overhangs about 16 mm past pin 1, but it clears the low parts because the BRK sits in a socket.
+
+### PCB evaluation (2026-11-24)
+
+Run again with `/evaluar-pcb`. Full report: `analysis/informes/2026-11-24.md`.
+
+- No blockers. The 5 important findings were all about assembly labels, and they are now fixed (commit 95f8462; the netlist is unchanged).
+- Assembly guide (front silkscreen):
+  - LCD pin 16.
+  - GND / VI / VO next to the MCP1700 (U3).
+  - E…C on the 2N5551s and C…E on the BC557s, at the two end pins of each transistor.
+  - 3V3 / S / G on the FRENO and ACEL pedal connectors.
+- Copper (solder side):
+  - LCD 1 and 16, and BRK pin 1.
+  - GND at U3's pin 1.
+  - G on both pedal connectors, and 3V3 on ACEL.
+  - CONTRASTE, "5V MAX", and FALLA / SUBIR / BAJAR.
+  - "USB: SACAR JP1" next to the BRK's USB end. It does not fit next to JP1 in copper.
+- Not applied (minor): R/G/B letters on the LEDs, a few overlapping texts in the assembly guide, and the J1 reference close to the board edge.
+- Still open: whether to enlarge the 0.35 mm annular rings on the remaining pads (TO-92, LEDs, JST, headers) to 0.5 mm.
 
 ### Part renumbering (2026-11-12)
 

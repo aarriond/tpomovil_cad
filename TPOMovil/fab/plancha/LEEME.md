@@ -64,6 +64,18 @@ Poner los puentes **antes** que los componentes, sobre todo los que pasan debajo
 - **JP1 puesto** = la BRK se alimenta desde la placa. **Sacar JP1 antes de enchufar el USB de la BRK.**
 - **Pads de la BRK (MD1), el LCD (DS1) y el pote de contraste (RV3)**: agrandados el 19/11/2026, ahora quedan 0,5 mm de cobre alrededor del agujero (antes 0,3). Igual conviene marcar el centro con un punzón antes de perforar.
 - **Etiquetas de armado (19/11/2026)**: la serigrafía marca FRENO (RV1) y ACEL (RV2), "5V MAX" en J1, "JP1 SACAR CON USB", el pin 1 de la BRK y **USB** en el extremo donde va el conector USB de la BRK (pines 20/21), la K (cátodo, pin GND) de cada LED RGB junto al pad cuadrado, los tres BC557 (Q6, Q9, Q10; el resto son 2N5551) y el MCP1700 (U3). En el cobre también dice FRENO junto a RV1.
+- **Etiquetas de armado (24/11/2026)**: en `TPOMovil-armado.pdf` se agregaron:
+  - El pin 16 del LCD.
+  - GND, VI y VO junto al MCP1700 (U3). El pin 1 es GND.
+  - Las patas de los extremos de cada transistor: E…C en los 2N5551 y C…E en los BC557. La B siempre es la del medio.
+  - 3V3, S y G en los conectores de los pedales FRENO y ACEL. Así el cable no queda invertido.
+
+  En el cobre se agregaron:
+  - 1 y 16 del LCD, y el pin 1 de la BRK.
+  - GND junto al pin 1 de U3.
+  - G en los dos pedales y 3V3 en ACEL.
+  - CONTRASTE, "5V MAX" y FALLA, SUBIR y BAJAR.
+  - **"USB: SACAR JP1"** junto al extremo USB de la BRK.
 - **Orientación de módulos**: `TPOMovil-armado.pdf` muestra el nombre de cada pin junto a los zócalos del HC-SR04 (U1: VCC TRG ECO GND), del HC-05 (U2, 6 pines: STATE RXD TXD GND VCC EN; STATE y EN quedan sin conectar) y junto a la bornera J1 (+5V / GND). Del lado del cobre están los mismos nombres, y el pad cuadrado es el pin 1. **Antes de soldar los zócalos de U1 y U2, marcar con marcador indeleble un punto junto al pin 1 (VCC en U1, STATE en U2) del lado de los componentes**, para no enchufar un módulo al revés (recibiría 5 V en un pin de señal).
 - **Pinouts confirmados con las piezas (19/11/2026)**: HC-SR04 VCC TRIG ECHO GND; HC-05 STATE RXD TXD GND VCC EN; LED RGB GND(K) R G B (pad cuadrado = K). El link al CNC Shield (SH1) se cablea afuera de la placa con el orden de la serigrafía (5V G YS YD EN XS XD), que es el que deja las pistas rectas desde la BRK.
 - **BRK en el zócalo**: el USB queda hacia la derecha (lado de los LEDs). La zona táctil del otro extremo sobresale unos 16 mm a la izquierda del pin 1, por encima de R32: como la BRK va en zócalo, pasa por arriba de las resistencias acostadas.
