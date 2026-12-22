@@ -1,0 +1,104 @@
+(footprint "Puente_P7.62mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Puente de alambre, 7.62 mm entre agujeros (mismos pads que una resistencia axial)")
+	(tags "puente jumper wire")
+	(property "Reference" "REF**"
+		(at 3.81 -2.37 0)
+		(layer "F.SilkS")
+		(uuid "c9f6b010-b0d1-4fdd-b9a6-ace00421c926")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PUENTE"
+		(at 3.81 2.37 0)
+		(layer "F.Fab")
+		(uuid "f00a75de-9fc8-4b06-b2e2-ea617be35ede")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7de6afef-fa22-4dfc-9095-7fb923cfe6cb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c22c55f2-fcc6-4517-891b-6d96fc127fd7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 1.2 0)
+		(end 6.42 0)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "995e7442-b767-4079-9c0b-588af15e874f")
+	)
+	(fp_line
+		(start 0 0)
+		(end 7.62 0)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9cfd7686-c74c-462a-a237-fd2243ea9c77")
+	)
+	(fp_rect
+		(start -1.15 -1.15)
+		(end 8.77 1.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4f109461-2c41-41be-94ae-b5b3705659cf")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8fc8e1f5-05ab-4ca3-b4b0-f4ad3c4015f4")
+	)
+	(pad "2" thru_hole circle
+		(at 7.62 0)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cab4f3e4-62e0-4a26-a896-9d3aeb4f0dff")
+	)
+	(embedded_fonts no)
+)

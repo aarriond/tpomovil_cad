@@ -17,25 +17,22 @@ Steps:
                                                   small drill dots (what gets ironed)
      TPOMovil/fab/plancha/TPOMovil-armado.pdf     F.Cu + F.Silkscreen + F.Fab + Edge.Cuts,
                                                   colour, no values (assembly guide)
-     The board reaches y = 230 mm, so it is plotted on an A3 copy and moved
-     onto an A4 page by SHIFT_MM (the offset the original PDFs used).
+     Both are plotted straight onto the board's own A4 page (the board sits
+     inside it since the move to KiCad 10).
   5. TPOMovil/fab/gerber/  F.Cu, B.Cu, F.Silkscreen, Edge.Cuts (Protel extensions).
      The drill file only changes with --drill (otherwise only its date would).
 
-Needs: KiCad 9 (set KICAD_BIN if it is not in the default folder) and PyMuPDF
-(pip install pymupdf) for the A3 -> A4 step.
+Needs: KiCad 10 (set KICAD_BIN if it is not in the default folder).
 """
 import argparse
+import json
 import os
 import re
-import shutil
 import subprocess
 import sys
 import tempfile
 
-import pymupdf
-
-KICAD_BIN = os.environ.get("KICAD_BIN", r"C:\Program Files\KiCad\9.0\bin")
+KICAD_BIN = os.environ.get("KICAD_BIN", r"C:\Program Files\KiCad\10.0\bin")
 CLI = os.path.join(KICAD_BIN, "kicad-cli.exe")
 KPY = os.path.join(KICAD_BIN, "python.exe")
 
@@ -46,8 +43,11 @@ SCH = os.path.join(PRJ, "TPOMovil.kicad_sch")
 PLANCHA = os.path.join(PRJ, "fab", "plancha")
 GERBER = os.path.join(PRJ, "fab", "gerber")
 
-SHIFT_MM = (-42.164, -59.944)  # A3 plot -> A4 page, same placement as the original PDFs
-A4_MM = (297.0, 210.0)
+PLANCHA_PLOTS = {
+    "TPOMovil-cobre-1a1.pdf": ["-l", "B.Cu,Edge.Cuts", "--black-and-white", "--drill-shape-opt", "1"],
+    "TPOMovil-armado.pdf": ["-l", "F.Cu,F.Silkscreen,F.Fab,Edge.Cuts", "--exclude-value",
+                            "--drill-shape-opt", "2"],
+}
 
 REFILL = (
     "import pcbnew,sys\n"
@@ -65,10 +65,16 @@ def run(cmd):
     return r.stdout
 
 
-def check_report(out, what):
-    bad = [l for l in out.splitlines() if l.startswith("Found ") and not l.startswith("Found 0 ")]
-    if bad:
-        sys.exit(f"{what} is not clean:\n  " + "\n  ".join(bad) + "\nFix it before regenerating the outputs.")
+def check_report(path, what):
+    """Read a kicad-cli JSON report: the console text is localized, the JSON is not."""
+    rep = json.load(open(path, encoding="utf8"))
+    items = [v for s in rep.get("sheets", []) for v in s.get("violations", [])]
+    for k in ("violations", "unconnected_items", "schematic_parity"):
+        items += rep.get(k, [])
+    if items:
+        bad = sorted({f"{v.get('type')}: {v.get('description')}" for v in items})
+        sys.exit(f"{what} is not clean ({len(items)} items):\n  " + "\n  ".join(bad)
+                 + "\nFix it before regenerating the outputs.")
     print(f"  {what}: clean")
 
 
@@ -88,15 +94,9 @@ def restore_if_only_dates(folder):
             print(f"  unchanged (only the date): {rel}")
 
 
-def a3_to_a4(src, dst):
-    mm = 72 / 25.4
-    dx, dy = SHIFT_MM[0] * mm, SHIFT_MM[1] * mm
-    a = pymupdf.open(src)
-    w, h = a[0].rect.width, a[0].rect.height
-    out = pymupdf.open()
-    page = out.new_page(width=A4_MM[0] * mm, height=A4_MM[1] * mm)
-    page.show_pdf_page(pymupdf.Rect(dx, dy, dx + w, dy + h), a, 0)
-    out.save(dst, garbage=3, deflate=True)
+def plot_plancha(name, dst, pcb=PCB):
+    """Plot one of PLANCHA_PLOTS at 1:1 on the board's A4 page."""
+    run([CLI, "pcb", "export", "pdf", *PLANCHA_PLOTS[name], "--mode-single", "-o", dst, pcb])
 
 
 def main():
@@ -118,27 +118,18 @@ def main():
             run([KPY, script, PCB])
 
         print("2. ERC / DRC")
-        check_report(run([CLI, "sch", "erc", "-o", os.path.join(tmp, "erc.rpt"), SCH]), "ERC")
-        check_report(run([CLI, "pcb", "drc", "--schematic-parity", "--severity-all",
-                          "-o", os.path.join(tmp, "drc.rpt"), PCB]), "DRC")
+        erc, drc = os.path.join(tmp, "erc.json"), os.path.join(tmp, "drc.json")
+        run([CLI, "sch", "erc", "--format", "json", "-o", erc, SCH])
+        check_report(erc, "ERC")
+        run([CLI, "pcb", "drc", "--format", "json", "--schematic-parity", "--severity-all", "-o", drc, PCB])
+        check_report(drc, "DRC")
 
         print("3. Schematic PDF")
         run([CLI, "sch", "export", "pdf", "-o", os.path.join(PRJ, "TPOMovil.pdf"), SCH])
 
         print("4. Plancha PDFs")
-        a3 = os.path.join(tmp, "board.kicad_pcb")
-        txt = open(PCB, encoding="utf8").read()
-        open(a3, "w", encoding="utf8").write(re.sub(r'\(paper "[^"]*"\)', '(paper "A3")', txt, count=1))
-        shutil.copy(os.path.join(PRJ, "TPOMovil.kicad_pro"), os.path.join(tmp, "board.kicad_pro"))
-        plots = {
-            "TPOMovil-cobre-1a1.pdf": ["-l", "B.Cu,Edge.Cuts", "--black-and-white", "--drill-shape-opt", "1"],
-            "TPOMovil-armado.pdf": ["-l", "F.Cu,F.Silkscreen,F.Fab,Edge.Cuts", "--exclude-value",
-                                    "--drill-shape-opt", "2"],
-        }
-        for name, opts in plots.items():
-            raw = os.path.join(tmp, "a3-" + name)
-            run([CLI, "pcb", "export", "pdf", *opts, "--mode-single", "-o", raw, a3])
-            a3_to_a4(raw, os.path.join(PLANCHA, name))
+        for name in PLANCHA_PLOTS:
+            plot_plancha(name, os.path.join(PLANCHA, name))
 
         print("5. Gerbers")
         run([CLI, "pcb", "export", "gerbers", "-l", "F.Cu,B.Cu,F.Silkscreen,Edge.Cuts",

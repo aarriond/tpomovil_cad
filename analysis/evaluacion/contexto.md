@@ -1,0 +1,39 @@
+# Contexto fijo de TPOMovil (lo leen todos los agentes)
+
+## Placa
+- Simple faz, 180 × 130 mm, método de la plancha (tóner). Todo el cobre en B.Cu + plano de GND.
+- 10 puentes de alambre = pistas F.Cu rectas entre dos vías de 1,8/0,8 mm. **Aceptados: no proponer quitarlos.**
+- Reglas: separación 0,5; pista 0,6 señal / 1,0 alimentación; vía 1,8/0,8; texto ≥ 0,8 mm; cobre-borde 0,6.
+- Textos de B.Cu espejados (se leen bien desde el cobre). Pad cuadrado = pin 1.
+- La BRK (MD1) va en zócalo; los módulos U1 (HC-SR04), U2 (HC-05, 6 pines), DS1 (LCD 1602) y el link SH1 al CNC Shield se enchufan.
+- Agujeros sin metalizar: cada pad se suelda solo del lado del cobre.
+
+## Ya decidido o verificado (no reportar)
+- La BRK no tiene cristal: PIO0_8 / PIO0_9 libres (LCD_D7, EN_C4).
+- Vref de los DRV8825 ajustado; micropasos 1/16 (jumper M2). Los 12 V del motor van directo al shield, no pasan por la placa.
+- J1 sin protección contra inversión: decidido.
+- LCD a 5 V con lógica de 3,3 V y R/W a GND: aceptado.
+- Pinouts confirmados con las piezas (19/11/2026): HC-05 STATE-RXD-TXD-GND-VCC-EN (STATE y EN sin conectar, a propósito), HC-SR04 VCC-TRG-ECO-GND, D1-D4 son módulos RGB de cátodo común con resistencias (pines GND B G R) en zócalo 1x04; pad 1 = GND (K), cuadrado (22/12/2026). JW1-JW12 (antes R5-R16) son puentes de alambre, símbolo TPOMovil:Puente y huellas Puente_P*; cruzan los buses de color; los módulos traen sus resistencias, a propósito. SH1 se cablea afuera con el orden de la placa (5V G YS YD EN XS XD).
+- JP1 alimenta VDD de la BRK desde U3 (MCP1700, máx. 6 V). Sacar JP1 antes de enchufar el USB de la BRK.
+- Consumo: +5 V ≈ 150 mA peor caso; +3V3 < 30 mA.
+- Asignaciones a propósito: TX de la UART en PIO0_24 (el depurador solo escucha ese pin, no compite); MARCHA_UP en PIO0_4 en paralelo con el botón USER; LED_R/G/B en PIO1_2/1/0 (el LED de la BRK acompaña el color); los pines 18 y 21 del header duplican 22 y 19 y quedan sin uso.
+- Puentes debajo de MD1: se sueldan antes del zócalo (ya está en LEEME.md). Mechas: JST 0,95–1,0 mm (ya está en LEEME.md).
+- Pads de DS1, MD1 y RV3 agrandados el 19/11/2026 (anillo 0,5 mm); copias en TPOMovil.pretty. USB de la BRK en el extremo de los pines 20/21 (derecha), marcado en la serigrafía.
+- C6 ya tiene "+" dibujado en su huella.
+
+## LPC845-BRK (limitaciones que importan)
+- PIO0_30 y PIO0_31 unidos por R19 (0 Ω) en la BRK. PIO0_24/25 = UART del depurador (VCOM).
+- PIO1_0/1/2 = LED RGB propio de la BRK (activo bajo). PIO0_4 = botón USER (pull-up 10 k). PIO0_12 = ISP, PIO0_5 = RESET, PIO0_2/3 = SWD.
+- PIO0_10/11 = open-drain real (sin pull-up interno).
+- ADC: ADC_0 PIO0_7, 1 PIO0_6, 2 PIO0_14, 3 PIO0_23, 4 PIO0_22, 5 PIO0_21, 6 PIO0_20, 7 PIO0_19, 8 PIO0_18, 9 PIO0_17, 10 PIO0_13, 11 PIO0_4.
+- UART, CTimer y PINT van por la switch matrix: cualquier pin sirve.
+
+## Formato de salida (obligatorio para todos los agentes)
+Respondé **solo** un arreglo JSON, sin texto antes ni después, con un máximo de 8 hallazgos:
+```
+[{"id":"FAB-1","sev":"bloqueante|importante|menor","ref":"R23 / net / x,y","hallazgo":"una línea",
+  "evidencia":"archivo: dato concreto","accion":"una línea","conf":"alta|media|baja"}]
+```
+- Sin evidencia concreta de las tablas, no hay hallazgo. `[]` si no encontrás nada.
+- No repitas lo que `checks.md` ya marca como OK ni lo de "Ya decidido".
+- **bloqueante** = la placa no funciona o se daña algo; **importante** = funciona mal o es difícil de armar; **menor** = cosmético.
