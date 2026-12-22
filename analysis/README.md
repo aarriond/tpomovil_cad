@@ -17,7 +17,7 @@ It refills the GND pour and runs ERC and DRC; it stops if either reports anythin
 - `TPOMovil/fab/plancha/TPOMovil-armado.pdf`: the assembly guide
 - `TPOMovil/fab/gerber/*`: F.Cu, B.Cu, F.Silkscreen, Edge.Cuts (add `--drill` for the drill file)
 
-Requirements: KiCad 9 in `C:\Program Files\KiCad\9.0` (or set `KICAD_BIN`) and `pip install pymupdf`.
+Requirements: KiCad 10 in `C:\Program Files\KiCad\10.0` (or set `KICAD_BIN`). The evaluation's PDF comparison (`evaluacion/comparar_pdf.py`) also needs `pip install pymupdf`.
 
 Why it exists: before 2026-11-12 the copper PDF had been plotted from an out-of-date pour fill and lost a GND area (RV3's ground floated). Regenerating everything from the board in one step prevents that.
 

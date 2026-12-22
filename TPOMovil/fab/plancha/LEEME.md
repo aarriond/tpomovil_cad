@@ -34,8 +34,7 @@ Los pads tienen un puntito blanco en el centro para guiar la mecha.
 | Mecha | Para |
 |---|---|
 | 0.8 mm | Resistencias, capacitores, transistores, regulador, pote de contraste y puentes (la mayoría) |
-| 0.9 mm | LEDs RGB |
-| 1.0 mm | LPC845-BRK, conector del CNC Shield, HC-SR04, HC-05, JP1, pines del LCD, conectores JST de pedales (0.95) |
+| 1.0 mm | LPC845-BRK, conector del CNC Shield, HC-SR04, HC-05, zócalos de los módulos RGB, JP1, pines del LCD, conectores JST de pedales (0.95) |
 | 1.1 mm | Pulsadores |
 | 1.3 mm | Bornera J1 |
 | 2.5 mm | Fijaciones del LCD |
@@ -44,6 +43,8 @@ Los pads tienen un puntito blanco en el centro para guiar la mecha.
 ## 4. Puentes (lado de los componentes)
 
 Alambre rígido (por ejemplo, de cable UTP) en línea recta entre los dos agujeros que marca `TPOMovil-armado.pdf`.
+
+**JW1 a JW12 también son puentes**: llevan los colores R, G y B hasta cada módulo cruzando los buses. Los módulos RGB ya traen sus resistencias, así que acá no va ninguna. La serigrafía marca cada uno con una línea entre sus dos agujeros.
 Los más largos conviene hacerlos con alambre aislado.
 
 | Señal | Largo aprox. |
@@ -65,8 +66,8 @@ Poner los puentes **antes** que los componentes, sobre todo los que pasan debajo
 - **Anillo de cobre de 0,5 mm alrededor de cada agujero**: es para que un agujero un poco corrido no corte el pad.
   - La BRK (MD1), el LCD (DS1) y el pote de contraste (RV3) se agrandaron el 19/11/2026.
   - El resto de los pads se agrandó el 25/11/2026.
-  - Excepciones, para no acercarse a menos de 0,5 mm de las pistas vecinas: los LED RGB quedan en 0,375 mm, el zócalo del HC-05 en 0,425 mm y el link del CNC Shield en 0,475 mm.
-  - Igual conviene marcar el centro con un punzón antes de perforar, sobre todo en los LED.
+  - Excepciones, para no acercarse a menos de 0,5 mm de las pistas vecinas: el zócalo del HC-05 en 0,425 mm y el link del CNC Shield en 0,475 mm.
+  - Igual conviene marcar el centro con un punzón antes de perforar.
 - **Etiquetas de armado (19/11/2026)**: la serigrafía marca FRENO (RV1) y ACEL (RV2), "5V MAX" en J1, "JP1 SACAR CON USB", el pin 1 de la BRK y **USB** en el extremo donde va el conector USB de la BRK (pines 20/21), la K (cátodo, pin GND) de cada LED RGB junto al pad cuadrado, los tres BC557 (Q6, Q9, Q10; el resto son 2N5551) y el MCP1700 (U3). En el cobre también dice FRENO junto a RV1.
 - **Etiquetas de armado (24/11/2026)**: en `TPOMovil-armado.pdf` se agregaron:
   - El pin 16 del LCD.
@@ -80,8 +81,21 @@ Poner los puentes **antes** que los componentes, sobre todo los que pasan debajo
   - G en los dos pedales y 3V3 en ACEL.
   - CONTRASTE, "5V MAX" y FALLA, SUBIR y BAJAR.
   - **"USB: SACAR JP1"** junto al extremo USB de la BRK.
+- **Etiquetas de armado (22/12/2026)**: en `TPOMovil-armado.pdf` se agregaron:
+  - "2N5551" junto a cada uno de los 7 NPN.
+  - El nombre de cada módulo: HC-SR04, HC-05, LCD 1602, CNC SHIELD y LPC845-BRK.
+  - Los rótulos del link al CNC Shield (5V G YS YD EN XS XD) ahora van uno sobre cada pin.
+  - Se movieron las referencias JP1 (pisaba el pad VO de U3) y J1 (estaba pegada al borde).
+
+  En el cobre se agregó 3V3 en el pedal FRENO.
+- **Módulos LED RGB (22/12/2026)**: D1 a D4 son módulos de cátodo común con las resistencias incluidas y pines **GND B G R**. Cada uno va en un zócalo hembra de 1×4. En la placa el zócalo dice R G B GND de izquierda a derecha (el pad cuadrado es GND): el módulo se enchufa con su pin GND en el pad cuadrado. Medida de referencia: KY-016 (plaqueta de 20 × 15 mm, pines en el lado de 15 mm; parado en el zócalo ocupa 15 mm a lo ancho). Como las columnas están cada 15 mm, los zócalos de D2 y D4 van 5 mm más abajo para que los módulos vecinos no se toquen.
+- **Bornera J1 (22/12/2026)**: se giró 180° para que los cables entren desde el borde de la placa. Ahora el pad de arriba (cuadrado) es **+5V** y el de abajo **GND**; la serigrafía y el cobre lo indican.
+- **Link al CNC Shield (SH1, 22/12/2026)**: en los 7 agujeros se suelda una **tira de pines macho 1×7 de 2,54 mm** (recta). Al shield se va con cables Dupont hembra-hembra, respetando el orden de la serigrafía: 5V G YS YD EN XS XD. El cobre no cambió; solo se agregó el modelo 3D de la tira.
+- **Ruteo a 45° (22/12/2026)**: todo el cobre se rehízo con tramos de 0°, 45° y 90°, y los codos con dos quiebres de 45° (sin esquinas a 90°). Las conexiones y los agujeros son los mismos; solo cambió el dibujo de las pistas. **Si ya imprimiste el PDF de cobre, volvé a imprimirlo.**
+- **DRC de PCBWay (22/12/2026)**: las reglas de `KiCAD_Custom_DRC_Rules_for_PCBWay/` pasan sin errores. Se subió a 0,15 mm el trazo de los textos de serigrafía chicos (módulos RGB, SH1, U1). La única marca es R31 debajo del LCD, que es a propósito. No hay que mezclar esas reglas con las del proyecto: bajan la separación a 0,127 mm y tapan los 0,5 mm que necesita la plancha.
+- **Agujeros de montaje del LCD (22/12/2026)**: los 4 pads pasaron de 3,0 a 3,5 mm (anillo de 0,5 mm con mecha de 2,5 mm), igual que el resto.
 - **Orientación de módulos**: `TPOMovil-armado.pdf` muestra el nombre de cada pin junto a los zócalos del HC-SR04 (U1: VCC TRG ECO GND), del HC-05 (U2, 6 pines: STATE RXD TXD GND VCC EN; STATE y EN quedan sin conectar) y junto a la bornera J1 (+5V / GND). Del lado del cobre están los mismos nombres, y el pad cuadrado es el pin 1. **Antes de soldar los zócalos de U1 y U2, marcar con marcador indeleble un punto junto al pin 1 (VCC en U1, STATE en U2) del lado de los componentes**, para no enchufar un módulo al revés (recibiría 5 V en un pin de señal).
-- **Pinouts confirmados con las piezas (19/11/2026)**: HC-SR04 VCC TRIG ECHO GND; HC-05 STATE RXD TXD GND VCC EN; LED RGB GND(K) R G B (pad cuadrado = K). El link al CNC Shield (SH1) se cablea afuera de la placa con el orden de la serigrafía (5V G YS YD EN XS XD), que es el que deja las pistas rectas desde la BRK.
+- **Pinouts confirmados con las piezas (19/11/2026)**: HC-SR04 VCC TRIG ECHO GND; HC-05 STATE RXD TXD GND VCC EN; LED RGB: ver módulos RGB abajo. El link al CNC Shield (SH1) se cablea afuera de la placa con el orden de la serigrafía (5V G YS YD EN XS XD), que es el que deja las pistas rectas desde la BRK.
 - **BRK en el zócalo**: el USB queda hacia la derecha (lado de los LEDs). La zona táctil del otro extremo sobresale unos 16 mm a la izquierda del pin 1, por encima de R32: como la BRK va en zócalo, pasa por arriba de las resistencias acostadas.
 - **CNC Shield, antes de conectar los motores** (para cada uno de los dos DRV8825):
   1. Micropasos 1/16: poner **solo el jumper M2** debajo del driver (en algunas placas está serigrafiado **MS3**; es el que va al pin M2 del DRV8825). Con los tres jumpers queda en 1/32.

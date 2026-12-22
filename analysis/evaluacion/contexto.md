@@ -13,7 +13,7 @@
 - Vref de los DRV8825 ajustado; micropasos 1/16 (jumper M2). Los 12 V del motor van directo al shield, no pasan por la placa.
 - J1 sin protección contra inversión: decidido.
 - LCD a 5 V con lógica de 3,3 V y R/W a GND: aceptado.
-- Pinouts confirmados con las piezas (19/11/2026): HC-05 STATE-RXD-TXD-GND-VCC-EN (STATE y EN sin conectar, a propósito), HC-SR04 VCC-TRG-ECO-GND, LED RGB K-R-G-B (cátodo común = pad 1, cuadrado). SH1 se cablea afuera con el orden de la placa (5V G YS YD EN XS XD).
+- Pinouts confirmados con las piezas (19/11/2026): HC-05 STATE-RXD-TXD-GND-VCC-EN (STATE y EN sin conectar, a propósito), HC-SR04 VCC-TRG-ECO-GND, D1-D4 son módulos RGB de cátodo común con resistencias (pines GND B G R) en zócalo 1x04; pad 1 = GND (K), cuadrado (22/12/2026). JW1-JW12 (antes R5-R16) son puentes de alambre, símbolo TPOMovil:Puente y huellas Puente_P*; cruzan los buses de color; los módulos traen sus resistencias, a propósito. SH1 se cablea afuera con el orden de la placa (5V G YS YD EN XS XD).
 - JP1 alimenta VDD de la BRK desde U3 (MCP1700, máx. 6 V). Sacar JP1 antes de enchufar el USB de la BRK.
 - Consumo: +5 V ≈ 150 mA peor caso; +3V3 < 30 mA.
 - Asignaciones a propósito: TX de la UART en PIO0_24 (el depurador solo escucha ese pin, no compite); MARCHA_UP en PIO0_4 en paralelo con el botón USER; LED_R/G/B en PIO1_2/1/0 (el LED de la BRK acompaña el color); los pines 18 y 21 del header duplican 22 y 19 y quedan sin uso.

@@ -1,10 +1,10 @@
 (footprint "CNC_Shield_Link_v2"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Cable link to an Arduino CNC Shield V3: 2-pos 5.08 mm screw terminal for motor supply (EXT_V, GND_EXT) + 1x7 2.54 mm header for 5V, GND, X/Y STEP, X/Y DIR, EN. Pad names match the CNC_Shield_V3 symbol pin numbers.")
-	(tags "CNC shield link screw terminal pin header")
+	(descr "Cable link to an Arduino CNC Shield V3: 1x7 2.54 mm male pin header (5V, GND, Y STEP, Y DIR, EN, X STEP, X DIR), Dupont female-female cables to the shield. Pad names match the CNC_Shield_V3 symbol pin numbers.")
+	(tags "CNC shield link pin header 1x07 2.54mm male")
 	(property "Reference" "REF**"
 		(at 7.62 4.5 0)
 		(layer "F.SilkS")
@@ -52,6 +52,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -1.33 -1.33)
 		(end 16.57 1.33)
@@ -85,14 +86,80 @@
 		(layer "F.Fab")
 		(uuid "1c0d8e5a-1cd3-454d-80dc-f3337629d042")
 	)
-	(fp_text user "5V G YS YD EN XS XD"
-		(at 7.62 -2.4 0)
+	(fp_text user "5V"
+		(at 0 -2.4 0)
 		(layer "F.SilkS")
-		(uuid "c9bde890-6a06-4721-bbc7-12c523c9e3ca")
+		(uuid "76ae1852-efe7-465c-b3bf-ee6ce1232479")
 		(effects
 			(font
 				(size 0.8 0.8)
-				(thickness 0.12)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "G"
+		(at 2.54 -2.4 0)
+		(layer "F.SilkS")
+		(uuid "81d0cb9e-8409-471e-9b64-ac00468445c3")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "YS"
+		(at 5.08 -2.4 0)
+		(layer "F.SilkS")
+		(uuid "be2476dc-a85d-4c27-b293-2e98a33443f9")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "YD"
+		(at 7.62 -2.4 0)
+		(layer "F.SilkS")
+		(uuid "b62b154d-5366-4f19-b844-906efe975369")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "EN"
+		(at 10.16 -2.4 0)
+		(layer "F.SilkS")
+		(uuid "ff3d61b0-7caa-4614-8fe8-df768fd53cb3")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "XS"
+		(at 12.7 -2.4 0)
+		(layer "F.SilkS")
+		(uuid "8a94d7f7-ac10-455a-9ac6-c1fc18693377")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "XD"
+		(at 15.24 -2.4 0)
+		(layer "F.SilkS")
+		(uuid "1fbe3278-af05-41f3-baee-e5433958a29e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -162,6 +229,17 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "4cc39d1d-f52a-4eae-985b-68ee3530b817")
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x07_P2.54mm_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
 	)
 	(embedded_fonts no)
 )

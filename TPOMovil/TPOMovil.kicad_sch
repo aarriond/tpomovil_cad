@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "d8edc48e-36dd-4432-89de-42b63a706fed")
 	(paper "A4")
 	(title_block
@@ -294,11 +294,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "008811f1-4566-4407-b9a9-886167ac023b")
 		(property "Sheetname" "CNC_Shield"
 			(at 100.8884 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -308,6 +310,8 @@
 		)
 		(property "Sheetfile" "CNC_Shield.kicad_sch"
 			(at 129.4896 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -386,11 +390,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "07e3b823-da39-4237-ae9d-dd2b92540b34")
 		(property "Sheetname" "LCD"
 			(at 78.74 128.8284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -400,6 +406,8 @@
 		)
 		(property "Sheetfile" "LCD.kicad_sch"
 			(at 78.74 147.9046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -488,11 +496,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "3fb74848-4eac-481f-9226-e404a7809b99")
 		(property "Sheetname" "CircuitoLED"
 			(at 185.42 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -502,6 +512,8 @@
 		)
 		(property "Sheetfile" "CircuitoLED.kicad_sch"
 			(at 185.42 152.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -600,11 +612,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "54cfa89d-15ed-4667-affa-fea69ed0c7f2")
 		(property "Sheetname" "BlueTooth"
 			(at 139.7 60.2484 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -614,6 +628,8 @@
 		)
 		(property "Sheetfile" "BlueTooth.kicad_sch"
 			(at 139.7 74.2446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -662,11 +678,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "69106fcb-06dd-4632-8059-6d389aee0a70")
 		(property "Sheetname" "Botonera"
 			(at 74.93 113.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -676,6 +694,8 @@
 		)
 		(property "Sheetfile" "Botonera.kicad_sch"
 			(at 74.93 125.0446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -734,11 +754,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "94db8f52-d76b-44e0-be8a-e44c9d4bc61a")
 		(property "Sheetname" "ADC"
 			(at 185.42 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -748,6 +770,8 @@
 		)
 		(property "Sheetfile" "ADC.kicad_sch"
 			(at 185.42 108.5346 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -796,11 +820,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "b49bd598-ebda-4918-95dd-fae8f6812fdb")
 		(property "Sheetname" "Tanque"
 			(at 185.42 111.0484 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -810,6 +836,8 @@
 		)
 		(property "Sheetfile" "Tanque.kicad_sch"
 			(at 185.42 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -858,11 +886,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "e15b60da-e015-441e-954c-2916847f266a")
 		(property "Sheetname" "LPC845"
 			(at 107.95 85.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -872,6 +902,8 @@
 		)
 		(property "Sheetfile" "LPC845.kicad_sch"
 			(at 107.95 147.9046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1170,11 +1202,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "f92a9af8-f1e3-4934-8558-47c349099b5d")
 		(property "Sheetname" "Fuente"
 			(at 115.57 27.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1184,6 +1218,8 @@
 		)
 		(property "Sheetfile" "Fuente.kicad_sch"
 			(at 115.57 32.3346 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)

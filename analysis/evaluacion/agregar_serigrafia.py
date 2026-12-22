@@ -1,6 +1,6 @@
 """Agrega etiquetas de armado al PCB buscando un lugar libre cerca de cada pieza.
 
-    "C:\\Program Files\\KiCad\\9.0\\bin\\python.exe" analysis/evaluacion/agregar_serigrafia.py
+    "C:\\Program Files\\KiCad\\10.0\\bin\\python.exe" analysis/evaluacion/agregar_serigrafia.py
 
 Las etiquetas están en ETIQUETAS. Una etiqueta que ya existe (mismo texto y capa
 a menos de 10 mm del destino) no se vuelve a agregar, así que se puede correr
@@ -19,13 +19,10 @@ ETIQUETAS = [
     ("FRENO", "F.Silkscreen", "RV1", None, 9),
     ("FRENO", "B.Cu", "RV1", None, 9),
     ("ACEL", "F.Silkscreen", "RV2", None, 9),
-    ("5V MAX", "F.Silkscreen", "J1", None, 10),
+    ("5V MAX", "F.Silkscreen", "J1", "1", 0, (0, -4.8)),  # arriba del pad de +5V, fuera del cuerpo (J1 girada 180° el 22/12/2026: los cables entran desde el borde)
     ("JP1 SACAR CON USB", "F.Silkscreen", "JP1", None, 0, (-5.6, -2.4, 90)),  # columna propia, no alineada con "U3"
     ("1", "F.Silkscreen", "MD1", "1", 2.6),
-    ("K", "F.Silkscreen", "D1", "1", 0, (-2.6, 0)),  # pin 1 = K (orden K-R-G-B), a la izquierda, afuera del cuerpo
-    ("K", "F.Silkscreen", "D2", "1", 0, (-2.6, 0)),  # pin 1 = K (orden K-R-G-B), a la izquierda, afuera del cuerpo
-    ("K", "F.Silkscreen", "D3", "1", 0, (-2.6, 0)),  # pin 1 = K (orden K-R-G-B), a la izquierda, afuera del cuerpo
-    ("K", "F.Silkscreen", "D4", "1", 0, (-2.6, 0)),  # pin 1 = K (orden K-R-G-B), a la izquierda, afuera del cuerpo
+    # D1-D4 (módulos RGB, desde el 22/12/2026): los rótulos R G B GND vienen en la huella RGB_Module_1x04_GND-B-G-R
     ("BC557", "F.Silkscreen", "Q6", None, 6),
     ("BC557", "F.Silkscreen", "Q9", None, 6),
     ("BC557", "F.Silkscreen", "Q10", None, 6),
@@ -63,7 +60,17 @@ ETIQUETAS += [("3V3", "B.Cu", "RV2", "1", 3.5)]
 for _q, _orden in [(q, "EBC") for q in ("Q1", "Q2", "Q3", "Q4", "Q5", "Q7", "Q8")] + \
                   [(q, "CBE") for q in ("Q6", "Q9", "Q10")]:
     ETIQUETAS += [(_orden[0], "F.Silkscreen", _q, "1", 3), (_orden[2], "F.Silkscreen", _q, "3", 3)]
+# evaluación del 22/12/2026
+# ARM-1: a la derecha del pad 1, como la "G" del pad 3. Fija: la búsqueda lo rechaza porque R28.2 queda casi
+# tan cerca como RV1.1; deja >= 0,54 mm a la pista diagonal de +3V3 y 0,8 mm a R28.2
+ETIQUETAS += [("3V3", "B.Cu", "RV1", "1", 0, (3.0, 0.4))]
+ETIQUETAS += [("2N5551", "F.Silkscreen", q, None, 6) for q in ("Q1", "Q2", "Q3", "Q4", "Q5", "Q7", "Q8")]  # ARM-2
+# ARM-6: nombre del módulo; pad "*" = desde el centro de sus pads, puede ir dentro de su propio cuerpo
+ETIQUETAS += [("HC-SR04", "F.Silkscreen", "U1", "*", 12), ("HC-05", "F.Silkscreen", "U2", "*", 12),
+              ("LCD 1602", "F.Silkscreen", "DS1", "*", 20), ("CNC SHIELD", "F.Silkscreen", "SH1", "*", 10),
+              ("LPC845-BRK", "F.Silkscreen", "MD1", "*", 12)]
 OCULTAR_REF = ["H1", "H2", "H3", "H4"]  # referencias sobre el borde, no aportan al armado
+MOVER_REF = [("JP1", 6), ("J1", 8)]  # ARM-4 (pisaba el pad VO de U3), ARM-7 (pegada al borde); solo si el lugar actual es inválido
 
 
 def rect(bb, m=0.0):
@@ -118,13 +125,73 @@ def main():
     cuerpos = {r: rect(f.GetCourtyard(pcbnew.F_CrtYd).BBox()) for r, f in fps.items()
                if f.GetCourtyard(pcbnew.F_CrtYd).OutlineCount()}
 
+    def libre(t, capa, ref, pad, ocupados):
+        """¿El texto t, donde está, cumple todas las reglas? pad: número, "*" (cualquiera de ref) o None."""
+        cu = capa == "B.Cu"
+        r_ = rect(t.GetBoundingBox())
+        if not (edge[0] <= r_[0] and r_[2] <= edge[2] and edge[1] <= r_[1] and r_[3] <= edge[3]):
+            return False
+        m = 0.65 if cu else 0.3
+        if any(cruza(r_, rect(p.GetBoundingBox(), m)) for p, _ in pads):
+            return False
+        # sin ambigüedad: el pad más cercano es de esta pieza (y es el pad pedido)
+        x, y = t.GetPosition().x / MM, t.GetPosition().y / MM
+        cerca = min(pads, key=lambda q: (q[0].GetPosition().x / MM - x) ** 2 + (q[0].GetPosition().y / MM - y) ** 2)
+        if cerca[1] != ref or (pad and pad != "*" and cerca[0].GetNumber() != pad):
+            return False
+        if any(cruza(r_, o) for o in ocupados):
+            return False
+        if any(cruza(r_, bb) for rf, bb in cuerpos.items() if rf != ref or not pad):
+            return False
+        if cu and any(seg_toca_rect(s.GetStart().x / MM, s.GetStart().y / MM, s.GetEnd().x / MM,
+                                    s.GetEnd().y / MM, (r_[0] - s.GetWidth() / MM / 2 - 0.6, r_[1] - s.GetWidth() / MM / 2 - 0.6,
+                                                        r_[2] + s.GetWidth() / MM / 2 + 0.6, r_[3] + s.GetWidth() / MM / 2 + 0.6))
+                      for s in pistas):
+            return False
+        return True
+
+    def buscar(t, capa, ref, pad, cx, cy, dmax, ocupados, angulos=(0, 90)):
+        paso = 0.25
+        for ang in angulos:
+            t.SetTextAngleDegrees(ang)
+            for ring in range(1, int(dmax / paso) + 1):
+                rr = ring * paso
+                n = max(8, int(2 * math.pi * rr / paso))
+                for k in range(n):
+                    a = 2 * math.pi * k / n
+                    x, y = cx + rr * math.cos(a), cy + rr * math.sin(a)
+                    t.SetPosition(pcbnew.VECTOR2I(int(x * MM), int(y * MM)))
+                    if libre(t, capa, ref, pad, ocupados):
+                        return x, y
+        return None
+
+    def centro(f, pad):
+        if pad == "*":
+            xs = [p.GetPosition().x / MM for p in f.Pads()]
+            ys = [p.GetPosition().y / MM for p in f.Pads()]
+            return (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+        c = [p for p in f.Pads() if p.GetNumber() == pad][0].GetPosition() if pad else f.GetPosition()
+        return c.x / MM, c.y / MM
+
+    for ref, dmax in MOVER_REF:
+        t = fps[ref].Reference()
+        capa = b.GetLayerName(t.GetLayer())
+        ocupados = [rect(x.GetBoundingBox(), 0.25) for x in textos(capa) if x is not t and x.GetText() != ref]
+        if libre(t, capa, ref, None, ocupados):
+            print(f"referencia bien ubicada: {ref}")
+            continue
+        ang0 = t.GetTextAngleDegrees()
+        cx, cy = centro(fps[ref], None)
+        best = buscar(t, capa, ref, None, cx, cy, dmax, ocupados, (ang0, (ang0 + 90) % 360))
+        if not best:
+            print(f"SIN LUGAR para la referencia {ref}")
+            continue
+        t.SetPosition(pcbnew.VECTOR2I(int(best[0] * MM), int(best[1] * MM)))
+        print(f"referencia {ref:4} -> {best[0]:.2f},{best[1]:.2f} ({t.GetTextAngleDegrees():g}°)")
+
     for texto, capa, ref, pad, dmax, *fijo in ETIQUETAS:
         f = fps[ref]
-        if pad:
-            c = [p for p in f.Pads() if p.GetNumber() == pad][0].GetPosition()
-        else:
-            c = f.GetPosition()
-        cx, cy = c.x / MM, c.y / MM
+        cx, cy = centro(f, pad)
         if any(t.GetText() == texto and math.hypot(t.GetPosition().x / MM - cx, t.GetPosition().y / MM - cy) < 10
                for t in textos(capa)):
             print(f"ya existe: {texto} {capa} {ref}")
@@ -145,42 +212,7 @@ def main():
             print(f"{texto:14} {capa:13} {ref:4} -> fijo {cx + fijo[0][0]:.2f},{cy + fijo[0][1]:.2f}")
             continue
         ocupados = [rect(x.GetBoundingBox(), 0.25) for x in textos(capa)]
-        best = None
-        paso = 0.25
-        for ang in (0, 90):
-          t.SetTextAngleDegrees(ang)
-          for ring in range(1, int(dmax / paso) + 1):
-              rr = ring * paso
-              n = max(8, int(2 * math.pi * rr / paso))
-              for k in range(n):
-                  a = 2 * math.pi * k / n
-                  x, y = cx + rr * math.cos(a), cy + rr * math.sin(a)
-                  t.SetPosition(pcbnew.VECTOR2I(int(x * MM), int(y * MM)))
-                  r_ = rect(t.GetBoundingBox())
-                  if not (edge[0] <= r_[0] and r_[2] <= edge[2] and edge[1] <= r_[1] and r_[3] <= edge[3]):
-                      continue
-                  m = 0.65 if cu else 0.3
-                  if any(cruza(r_, rect(p.GetBoundingBox(), m)) for p, _ in pads):
-                      continue
-                  # sin ambigüedad: el pad más cercano es de esta pieza (y es el pad pedido)
-                  cerca = min(pads, key=lambda q: (q[0].GetPosition().x / MM - x) ** 2 + (q[0].GetPosition().y / MM - y) ** 2)
-                  if cerca[1] != ref or (pad and cerca[0].GetNumber() != pad):
-                      continue
-                  if any(cruza(r_, o) for o in ocupados):
-                      continue
-                  if any(cruza(r_, bb) for rf, bb in cuerpos.items() if rf != ref or not pad):
-                      continue
-                  if cu and any(seg_toca_rect(s.GetStart().x / MM, s.GetStart().y / MM, s.GetEnd().x / MM,
-                                              s.GetEnd().y / MM, (r_[0] - s.GetWidth() / MM / 2 - 0.6, r_[1] - s.GetWidth() / MM / 2 - 0.6,
-                                                                  r_[2] + s.GetWidth() / MM / 2 + 0.6, r_[3] + s.GetWidth() / MM / 2 + 0.6))
-                                for s in pistas):
-                      continue
-                  best = (x, y)
-                  break
-              if best:
-                  break
-          if best:
-              break
+        best = buscar(t, capa, ref, pad, cx, cy, dmax, ocupados)
         if not best:
             print(f"SIN LUGAR: {texto} {capa} {ref}")
             continue

@@ -5,7 +5,7 @@
 Imprime el porcentaje de píxeles distintos (a 50 dpi). Lo usa extraer_pcb.py;
 necesita el Python normal con pymupdf (el de KiCad no lo trae).
 """
-import os, re, shutil, subprocess, sys, tempfile
+import contextlib, io, os, sys, tempfile
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "helpers"))
 import pymupdf
@@ -19,16 +19,9 @@ def raster(path):
 
 def main(pcb, pdf):
     with tempfile.TemporaryDirectory() as tmp:
-        a3 = os.path.join(tmp, "board.kicad_pcb")
-        txt = open(pcb, encoding="utf8").read()
-        open(a3, "w", encoding="utf8").write(re.sub(r'\(paper "[^"]*"\)', '(paper "A3")', txt, count=1))
-        pro = os.path.join(os.path.dirname(pcb), "TPOMovil.kicad_pro")
-        if os.path.exists(pro):
-            shutil.copy(pro, os.path.join(tmp, "board.kicad_pro"))
-        raw, nuevo = os.path.join(tmp, "a3.pdf"), os.path.join(tmp, "nuevo.pdf")
-        subprocess.run([rf.CLI, "pcb", "export", "pdf", "-l", "B.Cu,Edge.Cuts", "--black-and-white",
-                        "--drill-shape-opt", "1", "--mode-single", "-o", raw, a3], capture_output=True, check=True)
-        rf.a3_to_a4(raw, nuevo)
+        nuevo = os.path.join(tmp, "nuevo.pdf")
+        with contextlib.redirect_stdout(io.StringIO()):  # rf.run imprime el comando
+            rf.plot_plancha("TPOMovil-cobre-1a1.pdf", nuevo, pcb)
         x, y = raster(nuevo), raster(pdf)
         if len(x) != len(y):
             print("100.0")

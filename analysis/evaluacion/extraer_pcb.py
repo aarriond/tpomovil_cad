@@ -16,7 +16,7 @@ Salida en analysis/out/<actual|rev>/ :
 import argparse, csv, collections, hashlib, json, math, os, re, subprocess, sys, tempfile
 import xml.etree.ElementTree as ET
 
-KBIN = os.environ.get("KICAD_BIN", r"C:\Program Files\KiCad\9.0\bin")
+KBIN = os.environ.get("KICAD_BIN", r"C:\Program Files\KiCad\10.0\bin")
 CLI = os.path.join(KBIN, "kicad-cli.exe")
 KPY = os.path.join(KBIN, "python.exe")
 try:
@@ -316,7 +316,7 @@ def main():
           f"{len(etiquetas)} palabras revisadas; no coinciden: {errores or 'ninguna'}")
 
         # 8. pin 1 distinguible en componentes polarizados
-        pol = re.compile(r"^(U|SH|J|D|Q|MD|DS|C6|JP|RV)")
+        pol = re.compile(r"^(U|SH|J(?!W)|D|Q|MD|DS|C6|JP|RV)")  # JW = puentes de alambre, sin polaridad
         sinpin1 = []
         for r, fp in sorted(fps.items()):
             ps = list(fp.Pads())
