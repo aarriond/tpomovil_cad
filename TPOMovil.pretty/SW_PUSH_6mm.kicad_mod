@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 3.25 -2 0)
 		(layer "F.SilkS")
-		(uuid "9dca5392-313c-45cf-80d8-8da2997b2e6c")
+		(uuid "572c500f-bf60-49b5-82e7-b2a02ba406ec")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 			)
 		)
 	)
-	(property "Value" "SW_PUSH_6mm"
+	(property "Value" "SW_Push"
 		(at 3.75 6.7 0)
 		(layer "F.Fab")
-		(uuid "5180380e-e4f3-4f29-bf19-07b1ad3b9418")
+		(uuid "cc407b18-eac4-4b84-983d-3c2f7d2a0dcd")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "db1323bb-5022-47d1-b607-537dc7ef19f5")
+		(uuid "3a78bec8-6ba5-44a4-8b78-9ce3b142ca94")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,12 +40,12 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "Push button switch, generic, two pins"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "12336d5b-f4d6-4599-98dc-325fcdd60d3a")
+		(uuid "78c0cdb9-f45f-4f4d-8c30-3c9761f779f8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,6 +53,8 @@
 			)
 		)
 	)
+	(sheetname "/Botonera/")
+	(sheetfile "Botonera.kicad_sch")
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
@@ -63,7 +65,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ed7fe8f6-cd89-4d90-b542-191062fdd2d2")
+		(uuid "0924cbeb-50da-49e7-8213-bc87ab702702")
 	)
 	(fp_line
 		(start 1 5.5)
@@ -73,7 +75,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3ea457c2-5a3f-4f6b-9cf4-fd2a2481007a")
+		(uuid "7c95e8ed-894f-4ac6-b8a0-8593b72836f0")
 	)
 	(fp_line
 		(start 5.5 -1)
@@ -83,7 +85,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "fd2be85e-940b-471a-bbcc-6a5e39e1a4da")
+		(uuid "2ec5eb31-dc0f-49ec-9c4a-d1987cef6fbc")
 	)
 	(fp_line
 		(start 6.75 3)
@@ -93,7 +95,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "4512a1e0-a31a-46a5-b151-24a96ced2048")
+		(uuid "68038831-51d1-4f0f-9d36-eca1f9b1bf0e")
 	)
 	(fp_line
 		(start -1.5 -1.5)
@@ -103,7 +105,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "f3105f02-40ea-45ae-bdb8-f8faa89cba93")
+		(uuid "0e3391aa-6f20-4bb3-be5c-3bfb4738ad8d")
 	)
 	(fp_line
 		(start -1.5 -1.25)
@@ -113,7 +115,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "cc761339-376d-49d4-b6d4-31e4ef6fda3f")
+		(uuid "3a0a6a6b-1427-48f5-b4c4-e6ba58ad6e66")
 	)
 	(fp_line
 		(start -1.5 5.75)
@@ -123,7 +125,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "24006549-2c2a-477b-a37c-0770e11a1ae3")
+		(uuid "660c98a8-b031-42b9-962d-9f4c12af5221")
 	)
 	(fp_line
 		(start -1.5 5.75)
@@ -133,7 +135,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "c77401c1-5795-451c-99ba-cd1944e59e11")
+		(uuid "c81ba58a-b61b-4ebd-b5ab-244b2d8e3103")
 	)
 	(fp_line
 		(start -1.5 6)
@@ -143,7 +145,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "31a8d8a4-ea4d-4439-9d2d-68765544d801")
+		(uuid "4c7ca5ab-f8ea-446c-8965-0bfbeff363ab")
 	)
 	(fp_line
 		(start -1.25 -1.5)
@@ -153,7 +155,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "50cc3726-8d58-4c91-ab14-c3b792377939")
+		(uuid "cb7121f6-c0a5-46a8-b843-d304c27bc781")
 	)
 	(fp_line
 		(start 7.75 -1.5)
@@ -163,7 +165,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "d2f64290-afd2-483b-9dda-5e23fa163e92")
+		(uuid "a7ba1977-4fa9-426c-a0ed-fcb4213c0a99")
 	)
 	(fp_line
 		(start 7.75 6)
@@ -173,7 +175,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "6721dac0-7593-4589-b2ab-e74b271134f0")
+		(uuid "9412d1b6-576f-4043-bd2e-8b92af890563")
 	)
 	(fp_line
 		(start 7.75 6)
@@ -183,7 +185,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "9536bbe3-dd63-4cd7-a490-7beee53dce27")
+		(uuid "81288bc2-ea6e-4fa8-87de-630c91fad581")
 	)
 	(fp_line
 		(start 8 -1.5)
@@ -193,7 +195,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "b40ed488-c1d2-4d0c-9df6-cd744bd050b1")
+		(uuid "45fdfa33-645d-4a3e-9641-929ea6338d8c")
 	)
 	(fp_line
 		(start 8 -1.25)
@@ -203,7 +205,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "ebe94006-063d-420c-9dbc-e2fd10fc4a19")
+		(uuid "fb7e3f4a-7ec1-41b0-bc53-e2c932509dd0")
 	)
 	(fp_line
 		(start 8 6)
@@ -213,7 +215,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "ce7138bb-ec1e-49e6-82f7-9e5a2f9688a6")
+		(uuid "6f7dc389-4ab4-4c3a-8340-92d31fb214fe")
 	)
 	(fp_line
 		(start 0.25 -0.75)
@@ -223,7 +225,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "9311fe48-cf62-4519-b7f5-1ce7f503ef04")
+		(uuid "6194d4b3-755c-43c1-9754-88ec61288c94")
 	)
 	(fp_line
 		(start 0.25 5.25)
@@ -233,7 +235,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "043cce5c-7460-43cc-9257-c03f0e6bf82f")
+		(uuid "8a900304-1c8e-43e1-b7f2-1c6643159849")
 	)
 	(fp_line
 		(start 3.25 -0.75)
@@ -243,7 +245,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "ae480c37-16da-4394-8e2f-e3f664dda7fa")
+		(uuid "89b65c1f-8902-4ecd-a4e5-090256b8b300")
 	)
 	(fp_line
 		(start 6.25 -0.75)
@@ -253,7 +255,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "adbc9edc-0ab7-460b-ad24-559fee1373cc")
+		(uuid "25c870ca-044e-4b1f-b01d-fbfc77ef9c61")
 	)
 	(fp_line
 		(start 6.25 5.25)
@@ -263,7 +265,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "4231ee54-53c5-4b0b-96bf-92f4f1cad19f")
+		(uuid "1f3dabff-6a2b-48fc-a74e-62edf3214713")
 	)
 	(fp_circle
 		(center 3.25 2.25)
@@ -274,12 +276,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "eba149ee-ea83-44d7-bc8c-6e5ea8d69c00")
+		(uuid "8a21ef2f-09e5-4125-af4d-e212f7036fdc")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 3.25 2.25 0)
 		(layer "F.Fab")
-		(uuid "b2a3dc78-bc41-4aa9-a243-b99dc0fc44d1")
+		(uuid "2c39bcd6-ffc1-4e2e-82f3-a7ac61255ebf")
 		(effects
 			(font
 				(size 1 1)
@@ -293,7 +295,18 @@
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "2aad89ce-2778-4876-81c3-6528e9831341")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "94f59515-8a49-468f-958a-222dc5ded948")
 	)
 	(pad "1" thru_hole circle
 		(at 6.5 0 90)
@@ -301,7 +314,18 @@
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "9fc8e310-3889-4e53-a729-d51d659e218f")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "8805119c-e104-4330-aa3d-9aaf551f4c4c")
 	)
 	(pad "2" thru_hole circle
 		(at 0 4.5 90)
@@ -309,7 +333,18 @@
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "cdd5e8ca-4d45-44ac-bc62-ce3d02cdf809")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "e97b5d0b-6517-47f1-8da9-9dbbf43c5e73")
 	)
 	(pad "2" thru_hole circle
 		(at 6.5 4.5 90)
@@ -317,7 +352,18 @@
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "2d1f86fd-ce66-44f1-aa55-fa2444106d09")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "a1aeab5d-d7db-4065-99fe-e1e895c94c04")
 	)
 	(embedded_fonts no)
 	(model "${KICAD9_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm.step"

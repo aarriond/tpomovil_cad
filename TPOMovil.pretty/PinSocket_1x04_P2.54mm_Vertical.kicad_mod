@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -2.77 0)
 		(layer "F.SilkS")
-		(uuid "07fda6df-ce8f-4ca6-b205-9c34e5c05f80")
+		(uuid "df34af23-32f7-47a0-9e16-3b780acbb97f")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 			)
 		)
 	)
-	(property "Value" "PinSocket_1x04_P2.54mm_Vertical"
+	(property "Value" "HC-SR04"
 		(at 0 10.39 0)
 		(layer "F.Fab")
-		(uuid "fa4f4be3-fa85-4e78-a72f-dcb9c9299284")
+		(uuid "1ce3bcbd-fba9-4375-906e-3c0fc9caf976")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b3c6bf16-46a1-44e9-851e-23ed575b280b")
+		(uuid "22b792ac-3b2e-422d-9173-9c9985c5e63b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -43,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "66a66443-1028-443a-addd-5851b1752c58")
+		(uuid "61e6dfbf-31c4-4fe6-be8d-9043ef78b912")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -51,6 +51,116 @@
 			)
 		)
 	)
+	(property "MF" "OSEPP"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "115bf465-9fbe-4244-a04f-ad1248255a21")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description_1" "Ultrasonic Sensor Module,Rectangular,20-4000 mm,5 V,15 mA,Arduino Compatible | OSEPP HC-SR04"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6b2cdac-c984-4ab2-a158-1c67ad1708e5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "None"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "55f2e315-936e-4bac-b978-10581d226883")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "695e40af-2551-4a6d-b6b9-088654edc5d9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/HC-SR04/OSEPP/view-part/?ref=eda"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6dece980-d566-4d3e-bf01-64cf75beb460")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/HC-SR04/OSEPP/view-part/?ref=snap"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ff36dbc-52e7-48fd-a436-062e5e6bb5d2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MP" "HC-SR04"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf82c332-f94d-4b90-9640-0edd9889facb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Availability" "In Stock"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "93e74d35-87b6-429d-9983-709f23b20835")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "Osepp"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "47c3799f-c15f-4203-b80e-3447dbc97d15")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/Tanque/")
+	(sheetfile "Tanque.kicad_sch")
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
@@ -61,7 +171,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b508b7fc-b478-49f0-856d-6cfe8d8320c4")
+		(uuid "598794d4-c633-42bd-b8d0-ef8074a02709")
 	)
 	(fp_line
 		(start -1.33 1.27)
@@ -71,7 +181,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "283b686a-486d-47f9-a314-88d140ad05e7")
+		(uuid "a6c7ce62-2b09-4813-b86e-bae93a9d5103")
 	)
 	(fp_line
 		(start -1.33 8.95)
@@ -81,7 +191,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "e90a9363-6592-49be-9f5a-2a69a7dd6134")
+		(uuid "bb3e2188-3bd5-499e-b5a4-5d7a1cf1f0ae")
 	)
 	(fp_line
 		(start 0 -1.33)
@@ -91,7 +201,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "e2515d0a-cae7-42fd-abb0-f4c0b698224c")
+		(uuid "5b804acb-c805-4fd9-b816-1075b902cbd2")
 	)
 	(fp_line
 		(start 1.33 -1.33)
@@ -101,7 +211,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3938d7e6-6729-4f79-b439-e10d123f437f")
+		(uuid "7c1f220d-4cff-4583-8de3-ee4d26b7415c")
 	)
 	(fp_line
 		(start 1.33 1.27)
@@ -111,7 +221,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "42cfc782-b236-4a89-ae6e-15cea02e41cb")
+		(uuid "9409e312-bc77-4182-9732-0b48096e579b")
 	)
 	(fp_line
 		(start -1.8 -1.8)
@@ -121,7 +231,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "5aadca84-734b-40bd-b1cc-ff8c4518fc71")
+		(uuid "43f94b21-3443-4ce7-8177-343357099bff")
 	)
 	(fp_line
 		(start -1.8 9.4)
@@ -131,7 +241,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "df25e53b-87db-42f0-afa0-12cc59fad903")
+		(uuid "d17e944f-6eaa-4215-aaaf-388746b73eed")
 	)
 	(fp_line
 		(start 1.75 -1.8)
@@ -141,7 +251,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "564bdd58-ddf2-40e9-9b0b-335da357ecf2")
+		(uuid "7ed82160-775e-4e8e-a3f4-ce7dbacc1d7c")
 	)
 	(fp_line
 		(start 1.75 9.4)
@@ -151,7 +261,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "46703fc9-b15b-4688-8487-b5dfe5fd8b2e")
+		(uuid "d22ab647-66a4-47b6-951f-360b67c6e01c")
 	)
 	(fp_line
 		(start -1.27 -1.27)
@@ -161,7 +271,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "1f1afd85-0988-4a58-b632-dea3ba8b25da")
+		(uuid "f24f1dde-526e-49a6-a88e-96d91d07f9d8")
 	)
 	(fp_line
 		(start -1.27 8.89)
@@ -171,7 +281,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "dc535bed-ba2e-4359-991c-6fd090817e4b")
+		(uuid "e4bdbd15-609d-4396-bde1-c43736ffb17e")
 	)
 	(fp_line
 		(start 0.635 -1.27)
@@ -181,7 +291,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "be9ae8ba-a1bf-47a5-9b35-c80afe378cd0")
+		(uuid "483910fd-415f-4026-9b49-457122220a64")
 	)
 	(fp_line
 		(start 1.27 -0.635)
@@ -191,7 +301,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "248c8b1c-d28d-425c-be69-0245d14d2945")
+		(uuid "80b75fc5-1745-40c6-a740-3734cf268993")
 	)
 	(fp_line
 		(start 1.27 8.89)
@@ -201,12 +311,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "b30eabc0-8c47-4cc8-86fd-e445695c1795")
+		(uuid "80f3a100-147c-4f29-bbc0-24ad46a346c3")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 3.81 90)
 		(layer "F.Fab")
-		(uuid "39feec76-49c8-4570-b11e-26c4fc6fa5f3")
+		(uuid "00ea9766-8fe0-422b-9410-f56202d456ad")
 		(effects
 			(font
 				(size 1 1)
@@ -220,7 +330,18 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "1c93bdd7-4bed-4add-bcd7-df505cd74e0d")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "53d23333-bb89-4849-b823-67099a0e93b1")
 	)
 	(pad "2" thru_hole circle
 		(at 0 2.54)
@@ -228,7 +349,18 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "adf216d2-e534-4813-b7e5-40e37f41e81b")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "1cba56d4-934c-488b-9d65-38a710591fbe")
 	)
 	(pad "3" thru_hole circle
 		(at 0 5.08)
@@ -236,7 +368,18 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "ad5edb87-7c36-4411-9840-5da5c7d7e226")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "531b5061-5ff2-453d-b3c3-499497cffd29")
 	)
 	(pad "4" thru_hole circle
 		(at 0 7.62)
@@ -244,7 +387,18 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "65e34e1f-4282-4d68-8c82-462996019c1f")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "b7f306b4-44bf-4528-bfb6-8e91e64bffe3")
 	)
 	(embedded_fonts no)
 	(model "${KICAD9_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x04_P2.54mm_Vertical.step"

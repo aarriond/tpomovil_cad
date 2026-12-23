@@ -1,6 +1,6 @@
 # TPOMovil — placa de una cara por método de la plancha
 
-Placa de 180 × 130 mm, cobre solo del lado de abajo, con **10 puentes de alambre** del lado de los componentes.
+Placa de 180 × 130 mm, cobre solo del lado de abajo, con **15 puentes de alambre** del lado de los componentes.
 Entra en una placa virgen de 20 × 15 cm.
 
 ## Archivos
@@ -8,7 +8,8 @@ Entra en una placa virgen de 20 × 15 cm.
 | Archivo | Para qué |
 |---|---|
 | `TPOMovil-cobre-1a1.pdf` | Lo que se imprime y se plancha (negro = cobre que queda). |
-| `TPOMovil-armado.pdf` | Guía de armado: dónde va cada componente y cada puente (las barras rojas). |
+| `TPOMovil-armado.pdf` | Guía de armado: dónde va cada componente y cada puente (W1 a W15: una línea entre sus dos agujeros). |
+| `TPOMovil-BOM.csv` | Lista de materiales agrupada por valor: qué valor lleva cada referencia (la guía de armado no muestra valores). |
 | `../gerber/` | Gerber y taladrado, por si después se manda a fabricar o se usa la CNC. |
 
 ## 1. Imprimir
@@ -49,13 +50,13 @@ Los más largos conviene hacerlos con alambre aislado.
 
 | Señal | Largo aprox. |
 |---|---|
-| GND (×5) | 5–8 mm |
-| BT_TX | 5 mm |
-| ADC_ACEL | 5 mm y 22 mm |
-| ECHO | 16 mm |
-| LED_R | 26 mm |
+| GND (×10) | 4,4–7,1 mm |
+| DIR_MOTOR (×2) | 4 mm |
+| +5V | 6,1 mm |
+| +3V3 | 4,2 mm |
+| LCD_D7 | 3,6 mm |
 
-Poner los puentes **antes** que los componentes, sobre todo los que pasan debajo de la LPC845-BRK.
+Todos son cortos y rectos; ninguno pasa debajo de la LPC845-BRK. Tres de GND (W11, W13 y W14) y la resistencia R31 quedan debajo del LCD (DS1): soldarlos y medir continuidad antes de montarlo. Poner los puentes **antes** que los componentes.
 
 ## 5. Soldar y probar
 

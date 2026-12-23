@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.8"
     },
-    "CreationDate": "2026-12-22T12:14:52-03:00"
+    "CreationDate": "2026-12-23T12:09:48-03:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -33,11 +33,6 @@
     }
   ],
   "FilesAttributes": [
-    {
-      "Path": "TPOMovil-F_Cu.gtl",
-      "FileFunction": "Copper,L1,Top",
-      "FilePolarity": "Positive"
-    },
     {
       "Path": "TPOMovil-B_Cu.gbl",
       "FileFunction": "Copper,L2,Bot",

@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 7.62 4.5 0)
 		(layer "F.SilkS")
-		(uuid "2cd615e9-c445-45cf-8472-178f373ed47a")
+		(uuid "30efa68f-07f3-43d5-88ca-d3e6c889e2a2")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 			)
 		)
 	)
-	(property "Value" "CNC_Shield_Link_v2"
+	(property "Value" "CNC_Shield_V3"
 		(at 7.62 14.5 0)
 		(layer "F.Fab")
-		(uuid "02cd2cfa-a8ec-41e5-868b-3604bc1c9ece")
+		(uuid "aa6f14ce-1357-482e-ac14-e3a1fcf98a37")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ad6ff2c8-63d0-4739-9647-59ee31822b85")
+		(uuid "9a0ef033-3da1-4d54-a90c-e6b55e7e4dc8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39,11 +39,11 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "Arduino CNC Shield V3, cable-link variant: only motor power, 5V/GND and X/Y STEP/DIR + EN pins"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3076ac18-98fd-42c6-bdc9-afb911fe5197")
+		(uuid "9aad0553-85c8-4ec6-b20c-a627fbc08cad")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -51,6 +51,8 @@
 			)
 		)
 	)
+	(sheetname "/CNC_Shield/")
+	(sheetfile "CNC_Shield.kicad_sch")
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
@@ -62,7 +64,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "e6ed730b-ae57-459d-89c4-545b00f13042")
+		(uuid "1843e6ff-6a7c-43e4-b90f-81d80a564ef6")
 	)
 	(fp_rect
 		(start -2.79 -1.85)
@@ -73,7 +75,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "0750b438-6ffb-46de-98c3-40bb9979afe7")
+		(uuid "3280b33f-96e5-43fb-96a2-2fb007f8c168")
 	)
 	(fp_rect
 		(start -2.54 -1.6)
@@ -84,12 +86,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "1c0d8e5a-1cd3-454d-80dc-f3337629d042")
+		(uuid "f08ca1ad-0c29-4395-90ef-e8793fa94813")
 	)
 	(fp_text user "5V"
 		(at 0 -2.4 0)
 		(layer "F.SilkS")
-		(uuid "76ae1852-efe7-465c-b3bf-ee6ce1232479")
+		(uuid "15a113f7-2485-4646-9d72-660820f080e4")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -100,7 +102,7 @@
 	(fp_text user "G"
 		(at 2.54 -2.4 0)
 		(layer "F.SilkS")
-		(uuid "81d0cb9e-8409-471e-9b64-ac00468445c3")
+		(uuid "d94d56ce-642d-4d6e-b298-6619779cb2ad")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -111,7 +113,7 @@
 	(fp_text user "YS"
 		(at 5.08 -2.4 0)
 		(layer "F.SilkS")
-		(uuid "be2476dc-a85d-4c27-b293-2e98a33443f9")
+		(uuid "beb51dc6-d599-4027-ad26-e98c59fc8b12")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -122,7 +124,7 @@
 	(fp_text user "YD"
 		(at 7.62 -2.4 0)
 		(layer "F.SilkS")
-		(uuid "b62b154d-5366-4f19-b844-906efe975369")
+		(uuid "5c310aef-31c6-4029-b624-8b175ad1ef25")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -133,7 +135,7 @@
 	(fp_text user "EN"
 		(at 10.16 -2.4 0)
 		(layer "F.SilkS")
-		(uuid "ff3d61b0-7caa-4614-8fe8-df768fd53cb3")
+		(uuid "171cd1dc-1b35-4e5d-868e-e1be521b1ec3")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -144,7 +146,7 @@
 	(fp_text user "XS"
 		(at 12.7 -2.4 0)
 		(layer "F.SilkS")
-		(uuid "8a94d7f7-ac10-455a-9ac6-c1fc18693377")
+		(uuid "d47ad0e5-cbad-4abd-8e7f-eb8f9f68e245")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -155,7 +157,7 @@
 	(fp_text user "XD"
 		(at 15.24 -2.4 0)
 		(layer "F.SilkS")
-		(uuid "1fbe3278-af05-41f3-baee-e5433958a29e")
+		(uuid "0e51547a-c907-4102-9121-27880699673e")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -166,7 +168,7 @@
 	(fp_text user "${REFERENCE}"
 		(at 7.62 2.4 0)
 		(layer "F.Fab")
-		(uuid "1a4e22f0-dbfb-4b96-87b1-47ddcc4b7103")
+		(uuid "33ae5f90-ca04-4b97-a55d-f91cd6153fd7")
 		(effects
 			(font
 				(size 1 1)
@@ -176,60 +178,138 @@
 	)
 	(pad "5V" thru_hole rect
 		(at 0 0)
-		(size 1.95 1.95)
+		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "98f281da-5df2-45dc-bc42-e67cd587ce5d")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "366b118f-e55a-433c-97c1-79abaf49dd28")
 	)
 	(pad "D2" thru_hole oval
 		(at 12.7 0)
-		(size 1.95 1.95)
+		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "491b9417-d12b-46fc-aea8-047055ab00c4")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "ec2bcd26-6d2f-4800-b2cf-42f7769e6cfb")
 	)
 	(pad "D3" thru_hole oval
 		(at 5.08 0)
-		(size 1.95 1.95)
+		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "bb0f9749-e69a-46b8-b8fc-cc2934b7d31c")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "3ab2080a-597b-4350-b837-323381149f73")
 	)
 	(pad "D5" thru_hole oval
 		(at 15.24 0)
-		(size 1.95 1.95)
+		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "18681716-09f1-469b-85d9-749d6d0af421")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "51cee47e-f17a-4309-b396-ba6793422f92")
 	)
 	(pad "D6" thru_hole oval
 		(at 7.62 0)
-		(size 1.95 1.95)
+		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "6f1453f0-0135-46b3-a628-b668f3b5d9c3")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "3b0b754e-5d26-4959-a330-f518194de361")
 	)
 	(pad "D8" thru_hole oval
 		(at 10.16 0)
-		(size 1.95 1.95)
+		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "5909147f-17bc-4d82-aba0-0f04a974c99c")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "c6769700-af47-4545-b0ba-6505a2f4cd8c")
 	)
 	(pad "GND" thru_hole oval
 		(at 2.54 0)
-		(size 1.95 1.95)
+		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "4cc39d1d-f52a-4eae-985b-68ee3530b817")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "25bb6136-71d0-4e4a-964d-94b592ee15f4")
 	)
+	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x07_P2.54mm_Vertical.step"
 		(offset
 			(xyz 0 0 0)
@@ -241,5 +321,4 @@
 			(xyz 0 0 -90)
 		)
 	)
-	(embedded_fonts no)
 )
