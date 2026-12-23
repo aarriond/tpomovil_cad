@@ -1,6 +1,6 @@
 # TPOMovil — placa de una cara por método de la plancha
 
-Placa de 180 × 130 mm, cobre solo del lado de abajo, con **10 puentes de alambre** del lado de los componentes.
+Placa de 180 × 130 mm, cobre solo del lado de abajo, con **15 puentes de alambre** del lado de los componentes.
 Entra en una placa virgen de 20 × 15 cm.
 
 ## Archivos
@@ -49,13 +49,12 @@ Los más largos conviene hacerlos con alambre aislado.
 
 | Señal | Largo aprox. |
 |---|---|
-| GND (×5) | 5–8 mm |
-| BT_TX | 5 mm |
-| ADC_ACEL | 5 mm y 22 mm |
-| ECHO | 16 mm |
-| LED_R | 26 mm |
+| GND (×11) | 4,4–7 mm |
+| +5V (×2) | 6 mm |
+| +3V3 | 4,2 mm |
+| LCD_D7 | 3,6 mm |
 
-Poner los puentes **antes** que los componentes, sobre todo los que pasan debajo de la LPC845-BRK.
+Todos son cortos y rectos; ninguno pasa debajo de la LPC845-BRK. Dos de GND quedan debajo del LCD (DS1): soldarlos y medir continuidad antes de montarlo. Poner los puentes **antes** que los componentes.
 
 ## 5. Soldar y probar
 
