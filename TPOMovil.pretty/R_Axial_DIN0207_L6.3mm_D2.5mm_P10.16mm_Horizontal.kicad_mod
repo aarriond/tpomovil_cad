@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 5.08 -2.37 0)
 		(layer "F.SilkS")
-		(uuid "38f785fc-bf60-481f-aaad-bd7ef04d4c16")
+		(uuid "7b14be92-1d50-4b76-999a-f030837efd1b")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 			)
 		)
 	)
-	(property "Value" "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+	(property "Value" "1k"
 		(at 5.08 2.37 0)
 		(layer "F.Fab")
-		(uuid "3e1baa2d-6979-4465-96ca-ffa9ef2c6cdd")
+		(uuid "0ee85629-0278-42d1-a9ea-d62c1eae584c")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1f8179a7-835f-4668-a936-ce4c975ae66d")
+		(uuid "e314f6d2-23c5-4a71-a015-02bd0712cf59")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39,11 +39,11 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "Resistor"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1c823ec5-721d-4d93-bf98-fbd0c484bba3")
+		(uuid "727b2228-d7ff-4d0f-a80f-1e071d63869a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -51,6 +51,8 @@
 			)
 		)
 	)
+	(sheetname "/CircuitoLED/")
+	(sheetfile "CircuitoLED.kicad_sch")
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
@@ -61,7 +63,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "751781d3-675c-485f-86f3-a4f00efabcd7")
+		(uuid "ed0706b8-5334-470e-b0d7-69ddffffe9f6")
 	)
 	(fp_line
 		(start 9.12 0)
@@ -71,7 +73,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d22a0757-bbf2-4724-8871-766c7e4df727")
+		(uuid "4ae0d873-bc9a-40f8-a8d2-cf7edf936333")
 	)
 	(fp_rect
 		(start 1.81 -1.37)
@@ -82,7 +84,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "787747d9-83bf-4fe6-973c-31a2c644606d")
+		(uuid "d9c15976-f81a-4d2c-a7e2-56b7beed8f37")
 	)
 	(fp_rect
 		(start -1.05 -1.5)
@@ -93,7 +95,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "52ab9801-042e-4799-aea2-f369b6882b4f")
+		(uuid "d37024de-bb81-4b15-8da8-942aa9acc755")
 	)
 	(fp_line
 		(start 0 0)
@@ -103,7 +105,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "111732b2-a158-4ab5-9dad-9d7a5ac84ca6")
+		(uuid "7a7567e2-e35f-4932-af84-7c2df8ba956f")
 	)
 	(fp_line
 		(start 10.16 0)
@@ -113,7 +115,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "fa951c57-d540-4a25-8193-36bb4284350b")
+		(uuid "f91eebae-0d92-4f1c-be74-ae8108a44661")
 	)
 	(fp_rect
 		(start 1.93 -1.25)
@@ -124,12 +126,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "9fea8a89-f318-4b61-bfe6-2d0f204515e1")
+		(uuid "c6dd3e12-8b25-49fe-8449-7cda0c9735e4")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 5.08 0 0)
 		(layer "F.Fab")
-		(uuid "dff5a1fc-0f49-45b6-840d-61aaeb57e11a")
+		(uuid "63c65bab-c116-4c9d-ad56-0caccb725865")
 		(effects
 			(font
 				(size 1 1)
@@ -143,7 +145,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "b750c734-83c4-474b-877b-d1be6ae7dcb3")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "6b74864f-c130-4c55-a1df-a4aa10e10936")
 	)
 	(pad "2" thru_hole circle
 		(at 10.16 0)
@@ -151,7 +164,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "8b44e5ab-1a6f-45cc-96d3-1652932d7b16")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "d99bfa39-1f3a-4a31-863b-acc2f4301063")
 	)
 	(embedded_fonts no)
 	(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"

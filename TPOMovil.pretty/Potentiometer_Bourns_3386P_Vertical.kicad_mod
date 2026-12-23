@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at -0.015 -8.555 0)
 		(layer "F.SilkS")
-		(uuid "b7190aec-5344-44f6-bbcb-6c412079f9b0")
+		(uuid "6b748312-c815-4f67-a3c6-dd9be0c8d38d")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 			)
 		)
 	)
-	(property "Value" "Potentiometer_Bourns_3386P_Vertical"
+	(property "Value" "10k"
 		(at -0.015 3.475 0)
 		(layer "F.Fab")
-		(uuid "bd7e2c7d-1980-4efa-b6c2-d1ea003ec2a6")
+		(uuid "cada99e4-5c83-47ac-b2f3-35c36b0a85e8")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0c6024f2-6fc5-4923-aebe-7ec916b4c490")
+		(uuid "a5b88fa4-ca38-4b23-946d-0c4dedcd6690")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39,11 +39,11 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "Potentiometer"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8c4eece4-c799-4bc2-aa41-cfdc96090f01")
+		(uuid "a0ca0496-31ad-42f3-ac43-584a8b0eb452")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -51,6 +51,44 @@
 			)
 		)
 	)
+	(property "Sim.Device" "R"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9328ac59-e14b-4b61-a840-ba1e068cdebd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sim.Type" "POT"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef774702-0581-4510-91e8-d33ba170de82")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5dd09ff0-ac85-4a7d-ba25-0111c18e7435")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/LCD/")
+	(sheetfile "LCD.kicad_sch")
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
@@ -61,7 +99,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "9b66b9e1-02b9-4ebc-9b73-a2e15470b832")
+		(uuid "a279b54e-aa20-42c4-96f5-feac2310f839")
 	)
 	(fp_line
 		(start -4.89 2.335)
@@ -71,7 +109,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b51fd4c4-73f7-488b-8e8a-2e65abc20742")
+		(uuid "055e54ff-330d-4a6e-8e95-a6c219df8ec1")
 	)
 	(fp_line
 		(start 4.86 -7.415)
@@ -81,7 +119,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "f2d116cb-fb79-4728-9ffe-bdf52b4971e5")
+		(uuid "60b8bc7f-28f0-4d4e-a3d8-b5e8af7e1e32")
 	)
 	(fp_line
 		(start 4.86 2.335)
@@ -91,7 +129,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "839f85aa-72fb-4579-b5d1-f5fabd9b3abc")
+		(uuid "055ea86f-c128-430b-876d-f02846fc7cb2")
 	)
 	(fp_rect
 		(start -5.03 -7.56)
@@ -102,7 +140,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "20f22ef4-0402-436f-8bb8-610bbda6fefa")
+		(uuid "88f94e0a-116a-4cef-9f3d-0b6cb4bb8d2f")
 	)
 	(fp_line
 		(start 0.112 -3.734)
@@ -112,7 +150,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "35c8194e-9e56-4e8f-9bd0-d3094a94ca50")
+		(uuid "fe72330b-600b-4b99-8acb-2fdcdf800e3c")
 	)
 	(fp_line
 		(start 0.304 -3.542)
@@ -122,7 +160,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "5f24c331-e211-4a95-bbb4-2cc1db4cb312")
+		(uuid "854fd5d1-e4e0-4508-ba45-1863ba41c9e5")
 	)
 	(fp_rect
 		(start -4.78 -7.305)
@@ -133,7 +171,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "2139b666-38cc-45f8-86fb-02fbbc8b282f")
+		(uuid "6331bb4f-f7da-4e9f-9d14-1dcef17b8a7c")
 	)
 	(fp_circle
 		(center -0.89 -2.54)
@@ -144,12 +182,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "9f4d6fbe-73db-48d7-a4de-915c3d7c6855")
+		(uuid "b152e100-4be5-41c5-a6d1-e8f76c077277")
 	)
 	(fp_text user "${REFERENCE}"
 		(at -3.78 -2.54 90)
 		(layer "F.Fab")
-		(uuid "e246e4c8-e9fc-48c8-b511-d847f9270db2")
+		(uuid "b677ef57-c43c-4156-8696-09959f54c869")
 		(effects
 			(font
 				(size 1 1)
@@ -163,7 +201,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "b6685670-44a1-4970-943b-49a59f51d378")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "e63dd3e0-7b4c-4d18-a0b0-59d5e5669cfc")
 	)
 	(pad "2" thru_hole circle
 		(at 2.54 -2.54)
@@ -171,7 +220,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "9e16b6ae-55fd-4a8f-9ce0-5f8d50acfc1c")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "180a6b27-9bc8-4e8c-90e6-9774e7d3ab63")
 	)
 	(pad "3" thru_hole circle
 		(at 0 -5.08)
@@ -179,7 +239,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "86029e3a-8800-481b-8ce2-ad90d18c8d87")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "8b79d2e1-332e-4771-b618-474a80e817ab")
 	)
 	(embedded_fonts no)
 	(model "${KICAD9_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3386P_Vertical.step"

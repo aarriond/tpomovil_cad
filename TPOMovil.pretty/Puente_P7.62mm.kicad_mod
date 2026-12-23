@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 3.81 -2.37 0)
 		(layer "F.SilkS")
-		(uuid "c9f6b010-b0d1-4fdd-b9a6-ace00421c926")
+		(uuid "b19d0018-bf53-4cd1-a37c-143eef315a02")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "PUENTE"
 		(at 3.81 2.37 0)
 		(layer "F.Fab")
-		(uuid "f00a75de-9fc8-4b06-b2e2-ea617be35ede")
+		(uuid "f4153d48-4e7b-4ca5-becc-6aa1a6d799ce")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7de6afef-fa22-4dfc-9095-7fb923cfe6cb")
+		(uuid "d161c1e0-e274-42c4-8e15-71c10c2ba8e7")
 		(effects
 			(font
 				(size 1 1)
@@ -39,11 +39,11 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "Puente de alambre: el módulo RGB ya trae las resistencias"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c22c55f2-fcc6-4517-891b-6d96fc127fd7")
+		(uuid "81e633e8-06f4-41c1-a447-c0d80ff3fd17")
 		(effects
 			(font
 				(size 1 1)
@@ -51,6 +51,8 @@
 			)
 		)
 	)
+	(sheetname "/CircuitoLED/")
+	(sheetfile "CircuitoLED.kicad_sch")
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
@@ -61,17 +63,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "995e7442-b767-4079-9c0b-588af15e874f")
-	)
-	(fp_line
-		(start 0 0)
-		(end 7.62 0)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(layer "F.Fab")
-		(uuid "9cfd7686-c74c-462a-a237-fd2243ea9c77")
+		(uuid "33b138c3-a815-4f61-aecf-115156d6ab95")
 	)
 	(fp_rect
 		(start -1.15 -1.15)
@@ -82,7 +74,17 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "4f109461-2c41-41be-94ae-b5b3705659cf")
+		(uuid "7dd6300a-e2a5-406b-bfc5-1ce771c85c0f")
+	)
+	(fp_line
+		(start 0 0)
+		(end 7.62 0)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aa9372bc-d9ba-4f95-8407-1e86cd887688")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
@@ -90,7 +92,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "8fc8e1f5-05ab-4ca3-b4b0-f4ad3c4015f4")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "6c45e3c0-17a4-44a4-aa7e-8aad141abaca")
 	)
 	(pad "2" thru_hole circle
 		(at 7.62 0)
@@ -98,7 +111,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "cab4f3e4-62e0-4a26-a896-9d3aeb4f0dff")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "bc92eb22-965c-4946-879d-33b6163ced1c")
 	)
 	(embedded_fonts no)
 )

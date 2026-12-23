@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 2.54 -3.56 0)
 		(layer "F.SilkS")
-		(uuid "a1aab784-c1d6-49af-a1f7-64c9c0ff3a45")
+		(uuid "b6f8b9a9-9539-4383-9a58-26299fb23a1e")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 			)
 		)
 	)
-	(property "Value" "TO-92_Inline_Wide"
+	(property "Value" "2N5551"
 		(at 2.54 2.79 0)
 		(layer "F.Fab")
-		(uuid "2bd82a95-1bb1-4bf0-965d-d6c2de5d7dc6")
+		(uuid "0a6f1c30-8ca8-4450-acf6-1985e854e912")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2bf687d9-a48a-4cbc-b10c-3fc286d5608c")
+		(uuid "2fa805bc-ba66-4309-8c6e-077b67527503")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ba72838b-1266-4dee-b1fe-4a22e2fe5492")
+		(uuid "fff0020e-8009-4445-a8ce-5912cc5892b2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,6 +53,152 @@
 			)
 		)
 	)
+	(property "MF" "ON Semiconductor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8523c526-8e62-4cbf-af00-3e480c86262c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MAXIMUM_PACKAGE_HEIGHT" "7.87mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9cfe4ab8-f918-4188-9047-d36c2e822c1c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "E-PKG AXIAL-LEADED-2 ON Semiconductor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9853236d-c61f-44b4-82e8-a15abacb3573")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1721d0c-74c9-4020-9db3-f99220adb863")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=eda"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c8d45ffc-f118-4fa2-a89b-f577dd1c2404")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "IPC 7351B"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de0902d8-bfd5-4101-ae6f-34601bc268dc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "5"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d935bbac-d478-4f57-922a-c9cb5c3183ad")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/2N5551/Onsemi/view-part/?ref=snap"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eb14e4f3-cf8a-48b1-8faf-181bfe8f7648")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MP" "2N5551"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b07c7bc0-520e-402c-b44f-715c4e1b27b8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description_1" "Bipolar (BJT) Transistor NPN 160 V 600 mA 300MHz 625 mW Through Hole TO-92 (TO-226)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d680e535-06da-4bfa-9e58-7559629e252e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Availability" "In Stock"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b8ebfb28-18cb-46bb-a9eb-7a04f04b5312")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "ON SEMICONDUCTOR"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d86b0d29-1c48-4e3f-b842-61f6e8f6a220")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/CircuitoLED/")
+	(sheetfile "CircuitoLED.kicad_sch")
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
@@ -63,7 +209,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b6773552-b2a1-49c0-bedc-4e94c717297d")
+		(uuid "750dbb91-c64c-4d30-b61b-6879d2da34d5")
 	)
 	(fp_arc
 		(start 0.1836 -1.098807)
@@ -74,7 +220,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "98e56824-32f5-464c-803b-44e302773af1")
+		(uuid "8c9998a3-7c49-4ca1-ba42-718d67a8ef9b")
 	)
 	(fp_arc
 		(start 0.74 1.85)
@@ -85,7 +231,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "36634d7e-96a5-4607-ac0f-364cfbcb2f1b")
+		(uuid "7461e712-c452-4d27-b084-4e8b588ed7aa")
 	)
 	(fp_arc
 		(start 2.54 -2.6)
@@ -96,7 +242,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "1f43d726-ed38-4da7-9ee0-2ea338e878b9")
+		(uuid "6632d694-aea9-4f88-a6a3-080db34fce53")
 	)
 	(fp_arc
 		(start 4.864184 1.122795)
@@ -107,7 +253,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "399b49e8-579f-4172-bd7e-40624f790bdb")
+		(uuid "c17a3dd4-af77-4b27-8075-b110c7207f59")
 	)
 	(fp_line
 		(start -1.01 -2.73)
@@ -117,7 +263,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "f0993f2a-a09c-494d-9d79-e46e59066846")
+		(uuid "e94242b1-e6cc-4ece-86f0-5cabb043791a")
 	)
 	(fp_line
 		(start -1.01 -2.73)
@@ -127,7 +273,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "eba28968-b1ee-459a-a785-7993012a0d27")
+		(uuid "0c300380-284f-4800-9839-91bac0e1b830")
 	)
 	(fp_line
 		(start 6.09 2.01)
@@ -137,7 +283,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "b10b703a-91fc-4aee-ab76-2a324b0d490b")
+		(uuid "6a6f2410-0c30-40e1-938a-d6b5c870b4fd")
 	)
 	(fp_line
 		(start 6.09 2.01)
@@ -147,7 +293,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "483ffc9e-0819-4582-9780-08bc4eca464c")
+		(uuid "d82aea3d-97ff-433a-9410-7d14fb2ec470")
 	)
 	(fp_line
 		(start 0.8 1.75)
@@ -157,7 +303,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "d0a2fd0a-9a4c-404c-9f58-f391d5107106")
+		(uuid "a435d9a1-42ef-4e87-9df0-332d80987148")
 	)
 	(fp_arc
 		(start 0.786375 1.753625)
@@ -168,7 +314,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "0f65b122-bfe7-4169-942a-9fc65e799505")
+		(uuid "81500b23-2642-4772-b429-1a6e5c199030")
 	)
 	(fp_arc
 		(start 2.54 -2.48)
@@ -179,12 +325,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "ed1a748b-444c-4902-8013-bce99627de2b")
+		(uuid "8a48b61a-bac0-4ac6-8970-93d9d85aaf75")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 2.54 0 0)
 		(layer "F.Fab")
-		(uuid "07f9e69c-3601-4455-9ddf-cd30cd4b8cb6")
+		(uuid "f59b18be-6591-4d7e-a6a5-dd9611a9300c")
 		(effects
 			(font
 				(size 1 1)
@@ -198,7 +344,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "f4a9cf76-4262-4cf3-8a0e-85a338af0952")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "fd72aa91-4c70-416c-9665-d8c87cafc478")
 	)
 	(pad "2" thru_hole circle
 		(at 2.54 0)
@@ -206,7 +363,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "4ae3138b-8c16-497e-9925-2f68c171e4fa")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "e6083a57-2ed8-46f0-b8c1-cebe3c26f093")
 	)
 	(pad "3" thru_hole circle
 		(at 5.08 0)
@@ -214,7 +382,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "4d505ddc-87fc-4491-ac01-bfff4955ab57")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "3b740cfa-6be5-4844-a8de-352b5a20bcb1")
 	)
 	(embedded_fonts no)
 	(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-92_Inline_Wide.step"

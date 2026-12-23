@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 1.27 -2.37 0)
 		(layer "F.SilkS")
-		(uuid "7b782c37-4d10-4662-befe-00a5ca9c8478")
+		(uuid "40e8e3cd-bbc3-47e1-8949-8a1a5c1eccb5")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 			)
 		)
 	)
-	(property "Value" "R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(property "Value" "100k"
 		(at 1.27 2.37 0)
 		(layer "F.Fab")
-		(uuid "56f70da0-bca1-4f23-9b32-85fb4e5a49d8")
+		(uuid "47485d60-5e2a-4c46-aff9-3d0d97af54b6")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9d5aee9e-171e-4bc8-94ef-efa04ee0e011")
+		(uuid "5f9bfc95-c134-4f8c-bd96-0acf36f89469")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39,11 +39,11 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "Resistor"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9b27fb4a-6b35-44ca-893a-6d6c32cb25f6")
+		(uuid "2f0e0839-728e-4c75-9f38-3676a822c3a8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -51,6 +51,8 @@
 			)
 		)
 	)
+	(sheetname "/ADC/")
+	(sheetfile "ADC.kicad_sch")
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
@@ -61,7 +63,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "cc0e56f6-94c3-4418-8eb5-5d74c3673ec3")
+		(uuid "852e76ef-806b-435a-a716-1aaae4c65697")
 	)
 	(fp_circle
 		(center 0 0)
@@ -72,7 +74,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "86ca1068-e010-452f-aba0-32e608ceda6e")
+		(uuid "9010975d-abf4-4cf8-8102-23f84e01d840")
 	)
 	(fp_rect
 		(start -1.5 -1.5)
@@ -83,7 +85,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "a3ee0087-9d68-4ffa-9195-ba40d07fd472")
+		(uuid "37833530-e26a-4fc7-85c0-57ff5fdffdfe")
 	)
 	(fp_line
 		(start 0 0)
@@ -93,7 +95,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "96cded3f-ec17-48c9-8767-ac6068e738bc")
+		(uuid "d1773518-4b76-4194-b7f9-b9147fb05c3e")
 	)
 	(fp_circle
 		(center 0 0)
@@ -104,12 +106,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "c1c054e3-db42-40fa-a16b-f6b8d6a6eb40")
+		(uuid "86b16bc8-2c3a-43a2-b82f-7648e6b13e3b")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 1.27 -2.37 0)
 		(layer "F.Fab")
-		(uuid "2fc9e1e7-baaa-4845-96d6-a655542d52f1")
+		(uuid "d180e8dd-435f-412d-8dc1-c4497116b325")
 		(effects
 			(font
 				(size 1 1)
@@ -123,7 +125,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "f651042b-8172-47f8-a71f-c3165bdf1c9e")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "763545ac-f235-4217-9aac-3d0324a62679")
 	)
 	(pad "2" thru_hole circle
 		(at 2.54 0)
@@ -131,7 +144,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "8619c9bd-e0f3-45f7-9506-afa3fa0aa0e3")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "ec627551-ff47-41ee-8571-fb62a484e603")
 	)
 	(embedded_fonts no)
 	(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical.step"

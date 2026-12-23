@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 2.5 -2.5 0)
 		(layer "F.SilkS")
-		(uuid "25bd8014-1c77-41c3-a9a9-f412f75ac03e")
+		(uuid "46a63769-ba28-467f-8f23-406de590ef53")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 			)
 		)
 	)
-	(property "Value" "C_Disc_D5.0mm_W2.5mm_P5.00mm"
+	(property "Value" "100nF"
 		(at 2.5 2.5 0)
 		(layer "F.Fab")
-		(uuid "423b28ca-54ae-4d3f-8d52-67102414dca7")
+		(uuid "3034474b-c1c7-407d-90b6-ad7fd874036a")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1fa85963-3cb2-4e8d-8d19-f73eed4a5f88")
+		(uuid "105abf74-8415-44fb-81c3-7b352b58dc8a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39,11 +39,11 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "Unpolarized capacitor"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c6a63918-a50a-4eb7-9d7a-3801e1d9b400")
+		(uuid "69b6cf85-f5be-4e2b-a761-bfa1a91e3c2f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -51,6 +51,8 @@
 			)
 		)
 	)
+	(sheetname "/Botonera/")
+	(sheetfile "Botonera.kicad_sch")
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
@@ -61,7 +63,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "06a92a21-68bc-4188-9d01-5bb718bc06c6")
+		(uuid "92e1c976-cdab-4e8d-ba93-a7f49a1d6df6")
 	)
 	(fp_line
 		(start -0.12 -1.033)
@@ -71,7 +73,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "0d0ee1c4-ecdf-4684-8cfd-1d1d06941667")
+		(uuid "dbfb915b-c071-4ebe-b197-dddbe09c86cb")
 	)
 	(fp_line
 		(start -0.12 1.37)
@@ -81,7 +83,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ab80c500-b60f-42fe-ba7e-75222c053b34")
+		(uuid "3d5af846-4f34-4c72-9dd9-0b5ed09ea590")
 	)
 	(fp_line
 		(start 5.12 -1.37)
@@ -91,7 +93,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c6a10ec4-d0c5-4ddd-8255-6e7b7f34c3c4")
+		(uuid "e59ad3cc-8c55-4d0c-a518-20e8269d8ab9")
 	)
 	(fp_line
 		(start 5.12 1.033)
@@ -101,7 +103,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "35845374-8ca4-4527-bc2f-cc1f88b6086e")
+		(uuid "b49c85d5-fdf2-4b46-87fd-7dca67372999")
 	)
 	(fp_line
 		(start 5.12 1.37)
@@ -111,7 +113,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "f1b3fd22-e189-4ed4-ae22-a048e9ed7c38")
+		(uuid "488dde91-d016-4d87-b1d8-d456090cb2d7")
 	)
 	(fp_rect
 		(start -1.05 -1.5)
@@ -122,7 +124,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "4cc0a74c-f417-4f6d-a578-ae87478a2474")
+		(uuid "dca137e2-bf9e-40b8-ac8a-dc43ce92ff72")
 	)
 	(fp_rect
 		(start 0 -1.25)
@@ -133,12 +135,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "8b2577ef-5ace-47e4-a9cb-863d0cbe8e51")
+		(uuid "1e1978a4-2735-48ce-b42c-465802bcfa0a")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 2.5 0 0)
 		(layer "F.Fab")
-		(uuid "d1172ab5-f231-4259-bb25-6442a47f2c0b")
+		(uuid "68f5198f-e62f-4be9-bafe-1e54b17958bf")
 		(effects
 			(font
 				(size 1 1)
@@ -152,7 +154,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "0d955655-c0bf-476d-a7cc-8bb649683024")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "c8bb4ba3-9cb0-4b73-b18e-9d774eab0882")
 	)
 	(pad "2" thru_hole circle
 		(at 5 0)
@@ -160,7 +173,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "8187ef2b-2d83-4171-8af2-38c64a2deb23")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "ead036a6-3cb4-4ba1-92f0-df16b51b9de4")
 	)
 	(embedded_fonts no)
 	(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"

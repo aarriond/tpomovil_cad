@@ -69,3 +69,24 @@ Rama `feature/redistribucion-pcb`. El esquemático no se tocó y la paridad sigu
   - DRC de PCBWay solo: DS1/R31;
   - B.Cu solo a 0/90°, con todas las vueltas en arco.
 - **Pendiente:** volver a correr la skill `evaluar-pcb`, porque cambiaron las tablas.
+
+## Tercera vuelta: chaflanes, teardrops, simple faz sin metalizar y nombres de marcos
+- **Vueltas:** las 194 son chaflanes de 45°, de 0,2 a 2 mm; ya no quedan arcos. Así se puede fabricar en casa.
+- **Teardrops:** 219, rectos, en todas las uniones de pista con pad. KiCad los regenera al rellenar el plano.
+- **Pads sin metalizar:** quedó en revisión para una segunda versión. Se probó y se descartó por ahora:
+  - KiCad 10 guarda los pads con agujero en todas las capas de cobre;
+  - si se los marca NPTH (agujero sin metalizar) quedan fuera de la paridad.
+
+  Los pads siguen siendo PTH normales.
+  - `TPOMovil.pretty` se sincronizó con la placa (incluye los teardrops).
+  - J1 pasó a la copia `TPOMovil:TerminalBlock_Phoenix_MKDS-1,5-2-5.08…`. Para eso se cambió el campo Footprint en `Fuente.kicad_sch`; el netlist no cambió.
+- **Marcos:** los diez nombres quedaron sobre la línea de arriba de su marco.
+  - BLUETOOTH: el marco se ensanchó.
+  - LCD y ADC FRENO: el borde superior subió 3 y 1,5 mm.
+- **Extractor:**
+  - los textos de 1,2 mm o más (títulos de marco) no se toman como rótulos de pin.
+- **Verificación:**
+  - 0 ERROR y 0 AVISO;
+  - DRC 0 con paridad;
+  - DRC de PCBWay solo: DS1/R31;
+  - B.Cu solo a 0/45/90°.

@@ -5,10 +5,10 @@
 	(layer "F.Cu")
 	(descr "Puente de alambre de 4.20 mm entre dos agujeros (solo placa, sin símbolo)")
 	(tags "puente jumper wire")
-	(property "Reference" ""
+	(property "Reference" "REF**"
 		(at 2.1 -1.4 0)
 		(layer "F.SilkS")
-		(uuid "ba431729-ff43-4cc8-aea3-61fc3394c182")
+		(uuid "36edd0f3-8b20-4c90-bdb2-d78cb5c5da8e")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -20,7 +20,7 @@
 		(at 2.1 1.4 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9c8853c2-6cab-4fab-bdf8-b813aaea6bf2")
+		(uuid "a3cd2549-36e7-421a-9d6d-76c783e22221")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a2b358e0-26e1-464e-a5b2-dd069b2e9bd2")
+		(uuid "f99f59d5-abae-46a1-813e-c1fd24e89a2f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7c9bc149-862b-4768-a4a2-07f3c94cdcde")
+		(uuid "fdfb8def-c9de-4303-8138-47f647a1dcb6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,7 +59,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "f48cf76d-e9bc-4b74-9987-b128f7ae88e0")
+		(uuid "961316eb-6e8a-4d44-873c-5dfe98be3f99")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
@@ -68,7 +68,18 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(zone_connect 2)
-		(uuid "9df00449-a707-417c-8600-b0ae12460d2a")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "d073806c-61b7-474f-921f-40d850d694f4")
 	)
 	(pad "1" thru_hole circle
 		(at 4.2 0)
@@ -77,7 +88,18 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(zone_connect 2)
-		(uuid "ca337a17-1a07-4304-bf96-14c37976d7cb")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 1)
+			(best_width_ratio 1)
+			(max_width 2)
+			(curved_edges no)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "a973887c-17b9-4e30-8f69-1306d9faa35d")
 	)
 	(embedded_fonts no)
 )

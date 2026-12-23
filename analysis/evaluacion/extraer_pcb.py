@@ -293,6 +293,8 @@ def main():
             ly = L(d.GetLayer())
             if o != "placa" or ly not in ("B.Cu", "F.Silkscreen"):
                 continue
+            if d.GetTextHeight() / MM >= 1.2:
+                continue  # títulos de los marcos de cada módulo, no son rótulos de pin
             words = d.GetText().split()
             bb = d.GetBoundingBox()
             cx, cy = bb.GetCenter().x / MM, bb.GetCenter().y / MM
