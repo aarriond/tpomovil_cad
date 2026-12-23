@@ -26,7 +26,7 @@ except ImportError:  # relanzar con el Python de KiCad (pymupdf queda en el Pyth
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 MM = 1e6
-POWER = re.compile(r"^(\+|GND$|3V3|VBUS|VIN)")  # nets de alimentación
+POWER = re.compile(r"^(\+|GND$|3V3|VBUS|VIN)|/3V3_REG$")  # nets de alimentación (3V3_REG: salida de U3)
 ANCHO_POT, ANCHO_SEN = 1.0, 0.6      # mm, del diseño simple faz
 ANILLO_MIN = 0.35                    # mm, anillo mínimo práctico con plancha
 # Qué tablas lee cada agente (para el hash incremental)

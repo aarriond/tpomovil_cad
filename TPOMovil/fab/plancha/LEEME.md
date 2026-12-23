@@ -9,6 +9,7 @@ Entra en una placa virgen de 20 × 15 cm.
 |---|---|
 | `TPOMovil-cobre-1a1.pdf` | Lo que se imprime y se plancha (negro = cobre que queda). |
 | `TPOMovil-armado.pdf` | Guía de armado: dónde va cada componente y cada puente (W1 a W15: una línea entre sus dos agujeros). |
+| `TPOMovil-BOM.csv` | Lista de materiales agrupada por valor: qué valor lleva cada referencia (la guía de armado no muestra valores). |
 | `../gerber/` | Gerber y taladrado, por si después se manda a fabricar o se usa la CNC. |
 
 ## 1. Imprimir
@@ -55,7 +56,7 @@ Los más largos conviene hacerlos con alambre aislado.
 | +3V3 | 4,2 mm |
 | LCD_D7 | 3,6 mm |
 
-Todos son cortos y rectos; ninguno pasa debajo de la LPC845-BRK. Dos de GND quedan debajo del LCD (DS1): soldarlos y medir continuidad antes de montarlo. Poner los puentes **antes** que los componentes.
+Todos son cortos y rectos; ninguno pasa debajo de la LPC845-BRK. Tres de GND (W11, W13 y W14) y la resistencia R31 quedan debajo del LCD (DS1): soldarlos y medir continuidad antes de montarlo. Poner los puentes **antes** que los componentes.
 
 ## 5. Soldar y probar
 
