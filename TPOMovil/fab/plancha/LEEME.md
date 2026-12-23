@@ -1,62 +1,24 @@
-# TPOMovil — placa de una cara por método de la plancha
+# TPOMovil — placa doble faz de 100 × 100 mm (para mandar a fabricar)
 
-Placa de 180 × 130 mm, cobre solo del lado de abajo, con **15 puentes de alambre** del lado de los componentes.
-Entra en una placa virgen de 20 × 15 cm.
+Rama `feature/pcb-100-doble-faz`. Placa de **100 × 100 mm**, cobre de los dos lados con plano de GND en ambas caras, agujeros metalizados y **sin puentes**. Entra en el tamaño más barato de PCBWay/JLCPCB (≤ 100 × 100 mm).
 
 ## Archivos
 
 | Archivo | Para qué |
 |---|---|
-| `TPOMovil-cobre-1a1.pdf` | Lo que se imprime y se plancha (negro = cobre que queda). |
-| `TPOMovil-armado.pdf` | Guía de armado: dónde va cada componente y cada puente (W1 a W15: una línea entre sus dos agujeros). |
-| `TPOMovil-BOM.csv` | Lista de materiales agrupada por valor: qué valor lleva cada referencia (la guía de armado no muestra valores). |
-| `../gerber/` | Gerber y taladrado, por si después se manda a fabricar o se usa la CNC. |
+| `../gerber/` | Gerber (F.Cu, B.Cu, máscaras, serigrafía, borde) y taladrado. Se comprime la carpeta en un .zip y se sube al fabricante. |
+| `TPOMovil-armado.pdf` | Guía de armado: dónde va cada componente. |
+| `TPOMovil-BOM.csv` | Lista de materiales agrupada por valor. JW1 a JW12 figuran, pero son cobre en la placa (net ties): no se compra ni se suelda nada. |
 
-## 1. Imprimir
+Opciones de pedido: 2 capas, FR-4 1,6 mm, cobre 1 oz, terminación HASL, cualquier color. Las reglas de `KiCAD_Custom_DRC_Rules_for_PCBWay/` (corridas solas) solo marcan los componentes bajos que van debajo del LCD, que es a propósito.
 
-- Impresora **láser** (la de chorro de tinta no sirve), en papel ilustración/glossy o papel de revista.
-- Escala **100 % / tamaño real**. Desactivar "ajustar a la página".
-- **No espejar**: el PDF ya sale en el sentido correcto para el lado del cobre. Los textos ("5V", "GND", "TPOMovil") se ven al revés en el papel y quedan bien leídos en la placa.
-- Comprobar la escala con una regla: el rectángulo del borde mide 180 × 130 mm.
+## Qué cambió respecto de la placa de una cara
 
-## 2. Transferir y atacar
-
-1. Lijar el cobre con lana de acero o lija fina y limpiar con alcohol. No tocarlo con los dedos.
-2. Apoyar el papel con el tóner contra el cobre y planchar a temperatura máxima, sin vapor, 3–5 min, apretando y moviendo. Insistir en los bordes: la placa es grande.
-3. Dejar enfriar, remojar en agua tibia y sacar el papel frotando suave.
-4. Revisar con lupa. Retocar cortes de pista con marcador indeleble; separar pistas pegadas con un cúter.
-5. Atacar con percloruro férrico. Las zonas grandes en negro (el plano de GND) aceleran el ataque.
-6. Sacar el tóner con acetona o thinner.
-
-## 3. Agujerear
-
-Los pads tienen un puntito blanco en el centro para guiar la mecha.
-
-| Mecha | Para |
-|---|---|
-| 0.8 mm | Resistencias, capacitores, transistores, regulador, pote de contraste y puentes (la mayoría) |
-| 1.0 mm | LPC845-BRK, conector del CNC Shield, HC-SR04, HC-05, zócalos de los módulos RGB, JP1, pines del LCD, conectores JST de pedales (0.95) |
-| 1.1 mm | Pulsadores |
-| 1.3 mm | Bornera J1 |
-| 2.5 mm | Fijaciones del LCD |
-| 3.2 mm | Agujeros de montaje (M3) en las esquinas |
-
-## 4. Puentes (lado de los componentes)
-
-Alambre rígido (por ejemplo, de cable UTP) en línea recta entre los dos agujeros que marca `TPOMovil-armado.pdf`.
-
-**JW1 a JW12 también son puentes**: llevan los colores R, G y B hasta cada módulo cruzando los buses. Los módulos RGB ya traen sus resistencias, así que acá no va ninguna. La serigrafía marca cada uno con una línea entre sus dos agujeros.
-Los más largos conviene hacerlos con alambre aislado.
-
-| Señal | Largo aprox. |
-|---|---|
-| GND (×10) | 4,4–7,1 mm |
-| DIR_MOTOR (×2) | 4 mm |
-| +5V | 6,1 mm |
-| +3V3 | 4,2 mm |
-| LCD_D7 | 3,6 mm |
-
-Todos son cortos y rectos; ninguno pasa debajo de la LPC845-BRK. Tres de GND (W11, W13 y W14) y la resistencia R31 quedan debajo del LCD (DS1): soldarlos y medir continuidad antes de montarlo. Poner los puentes **antes** que los componentes.
+- **Componentes debajo del LCD**: el LCD (DS1) va a ~10 mm de la placa sobre su tira de pines, y debajo quedan componentes bajos: resistencias acostadas, transistores TO-92, capacitores cerámicos y el MCP1700 (U3). **Soldar todo lo de abajo y probarlo antes de montar el LCD.** Los transistores, a ras de la placa (que no pasen los ~8 mm de alto).
+- R1, R17, R19, R25, R26, R28, R29, R30, R32, R37 y R38 pasaron de verticales a **acostadas (7,62 mm entre agujeros)**: paradas no entran debajo del LCD ni de la BRK.
+- JW1 a JW12 ya no son puentes de alambre: son pistas (net ties).
+- Debajo de la zona táctil de la BRK (los 16 mm a la izquierda del pin 1) solo hay piezas bajas: R26, R37 y C1. RV3 (contraste) y el header SH1 quedaron fuera de esa zona.
+- Distancias de cobre de fábrica: 0,25 mm entre pistas; pistas de 0,4 mm (señal) y 0,8 mm (+5V, +3V3, GND); vías de 0,8/0,4 mm.
 
 ## 5. Soldar y probar
 

@@ -855,7 +855,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 191.008 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -1286,7 +1286,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 177.8 74.168 90)
 			(hide yes)
 			(show_name no)

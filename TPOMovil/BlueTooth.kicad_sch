@@ -961,7 +961,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 99.822 55.88 90)
 			(hide yes)
 			(show_name no)

@@ -3664,7 +3664,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P7.62mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 165.862 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -4664,7 +4664,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 88.392 41.91 90)
 			(hide yes)
 			(show_name no)
@@ -4922,7 +4922,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 145.542 55.88 90)
 			(hide yes)
 			(show_name no)
@@ -5479,7 +5479,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P2.54mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 103.632 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -5640,7 +5640,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P2.54mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 137.922 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -5986,7 +5986,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P10.16mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 59.182 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -6143,7 +6143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P10.16mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 160.782 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -6455,7 +6455,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "TPOMovil:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 38.862 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -6534,7 +6534,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P7.62mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 98.552 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -6701,7 +6701,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P7.62mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 64.262 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -7010,7 +7010,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P7.62mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 132.842 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -7870,7 +7870,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P2.54mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 170.942 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -7949,7 +7949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P10.16mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 93.472 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -8264,7 +8264,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P2.54mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 69.342 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -8422,7 +8422,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPOMovil:Puente_P10.16mm"
+		(property "Footprint" "TPOMovil:NetTie-2_SMD_Pad0.5mm"
 			(at 127.762 115.57 90)
 			(hide yes)
 			(show_name no)

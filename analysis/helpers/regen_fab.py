@@ -13,16 +13,14 @@ Steps:
      A stale fill once dropped a GND area from the print PDF (RV3 floated).
   2. ERC and DRC (with schematic parity). Stops if anything is reported.
   3. TPOMovil/TPOMovil.pdf                       schematic, all sheets
-  4. TPOMovil/fab/plancha/TPOMovil-cobre-1a1.pdf  B.Cu + Edge.Cuts, B&W, 1:1, not mirrored,
-                                                  small drill dots (what gets ironed)
-     TPOMovil/fab/plancha/TPOMovil-armado.pdf     F.Cu + F.Silkscreen + F.Fab + Edge.Cuts,
-                                                  colour, no values (assembly guide)
-     Both are plotted straight onto the board's own A4 page (the board sits
-     inside it since the move to KiCad 10).
+  4. TPOMovil/fab/plancha/TPOMovil-armado.pdf     F.Cu + F.Silkscreen + F.Fab + Edge.Cuts,
+                                                  colour, no values (assembly guide),
+                                                  plotted on the board's own A4 page
+     (double-sided board for fab: there is no toner/iron copper print)
      TPOMovil/fab/plancha/TPOMovil-BOM.csv        parts grouped by value and footprint
                                                   (the assembly PDF has no values)
-  5. TPOMovil/fab/gerber/  B.Cu, F.Silkscreen, Edge.Cuts (Protel extensions). Single-sided:
-     no F.Cu (wire jumpers are board-only footprints, not top copper).
+  5. TPOMovil/fab/gerber/  F.Cu, B.Cu, F/B.Mask, F.Silkscreen, Edge.Cuts (Protel
+     extensions), double-sided for PCBWay/JLCPCB. Zip this folder to order.
      The drill file only changes with --drill (otherwise only its date would).
 
 Needs: KiCad 10 (set KICAD_BIN if it is not in the default folder).
@@ -47,7 +45,6 @@ PLANCHA = os.path.join(PRJ, "fab", "plancha")
 GERBER = os.path.join(PRJ, "fab", "gerber")
 
 PLANCHA_PLOTS = {
-    "TPOMovil-cobre-1a1.pdf": ["-l", "B.Cu,Edge.Cuts", "--black-and-white", "--drill-shape-opt", "1"],
     "TPOMovil-armado.pdf": ["-l", "F.Cu,F.Silkscreen,F.Fab,Edge.Cuts", "--exclude-value",
                             "--drill-shape-opt", "2"],
 }
@@ -139,7 +136,7 @@ def main():
              "-o", os.path.join(PLANCHA, "TPOMovil-BOM.csv"), SCH])
 
         print("5. Gerbers")
-        run([CLI, "pcb", "export", "gerbers", "-l", "B.Cu,F.Silkscreen,Edge.Cuts",
+        run([CLI, "pcb", "export", "gerbers", "-l", "F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,Edge.Cuts",
              "-o", GERBER + os.sep, PCB])
         if args.drill:
             run([CLI, "pcb", "export", "drill", "--generate-map", "--map-format", "pdf",

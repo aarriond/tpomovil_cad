@@ -1,14 +1,10 @@
 (version 1)
-# Homemade single-sided board (CNC isolation milling), 0.5 mm clearance everywhere.
-# F.Cu holds ONLY the wire jumpers (straight segments between two 1.8/0.8 mm via holes).
-# The board must be single-sided copper-clad (or have its top copper fully removed).
-(rule "jumpers_only_on_top"
-	(layer F.Cu)
-	(condition "A.Type == 'Track'")
-	(constraint track_width (min 0.5mm)))
+# Double-sided board for fab (PCBWay / JLCPCB). Check fab limits separately with
+# KiCAD_Custom_DRC_Rules_for_PCBWay (run alone, never merged with these rules).
 
-# R31 (LCD backlight resistor) lies flat on the board UNDER the LCD module (module sits ~10 mm up on its header).
-(rule "R31_under_LCD"
+# The LCD module (DS1) sits ~10 mm above the board on its 16-pin header.
+# Only low parts may go under it: axial resistors lying flat, TO-92, disc caps.
+(rule "low_parts_under_LCD"
 	(severity ignore)
-	(condition "A.Reference == 'R31' && B.Reference == 'DS1'")
+	(condition "(A.Reference == 'DS1' || B.Reference == 'DS1') && (A.Reference == 'R*' || B.Reference == 'R*' || A.Reference == 'Q*' || B.Reference == 'Q*' || A.Reference == 'U3' || B.Reference == 'U3' || ((A.Reference == 'C?' || B.Reference == 'C?') && A.Reference != 'C6' && B.Reference != 'C6'))")
 	(constraint courtyard_clearance (min 0mm)))
