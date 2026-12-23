@@ -179,21 +179,28 @@ def main():
             k = (p["ref"], p["pad"])
             if k in sch_pin and sch_pin[k][0] != p["net"]:
                 malos.append(f"{p['ref']}.{p['pad']}: esquemático {sch_pin[k][0] or '(sin net)'} / PCB {p['net'] or '(sin net)'}")
-        faltan = sorted({r for r, _ in sch_pin} - set(fps)) + sorted(set(fps) - {r for r, _ in sch_pin} - {r for r in fps if r.startswith("H")})
+        faltan = sorted({r for r, _ in sch_pin} - set(fps)) + sorted(set(fps) - {r for r, _ in sch_pin} - {r for r, fp in fps.items() if r.startswith("H") or fp.IsBoardOnly()})
         for r in comps:
             if r in fps and fps[r].GetValue() != comps[r]:
                 malos.append(f"{r}: valor esquemático {comps[r]} / PCB {fps[r].GetValue()}")
         C("ERROR" if malos or faltan else "OK", "Paridad",
           f"{len(sch_pin)} pines comparados; diferencias: {malos[:8] or 'ninguna'}; componentes sin par: {faltan or 'ninguno'}")
 
-        # 2. una sola cara: cobre en F.Cu solo como puente recto entre dos vías
-        vpos = {(v[1], v[2]) for v in vias}
-        fcu = [s for s in segs if s[0] == "F.Cu"]
-        raros = [s for s in fcu if (s[3], s[4]) not in vpos or (s[5], s[6]) not in vpos]
-        otras = collections.Counter(s[0] for s in segs if s[0] not in ("F.Cu", "B.Cu"))
-        C("ERROR" if raros or otras else "OK", "Simple faz",
-          f"{len(fcu)} puentes en F.Cu ({', '.join(f'{s[1]} {s[7]} mm' for s in fcu)}); "
-          f"sin vía en algún extremo: {len(raros)}; pistas en otras capas: {dict(otras) or 0}")
+        # 2. una sola cara: nada de cobre en F.Cu; los puentes de alambre son huellas
+        #    "solo placa" con dos pads del mismo número unidos (duplicate_pad_numbers_are_jumpers)
+        fcu = [s for s in segs if s[0] != "B.Cu"]
+        puentes, malos_p = [], []
+        for r, fp in sorted(fps.items(), key=lambda kv: (kv[0].rstrip("0123456789"), int("0" + kv[0].lstrip("ABCDEFGHIJKLMNOPQRSTUVWXYZ")))):
+            if fp.IsBoardOnly() and fp.GetDuplicatePadNumbersAreJumpers():
+                ps = list(fp.Pads())
+                nets = {norm_net(q.GetNetname()) for q in ps}
+                largo = mm((ps[0].GetPosition() - ps[-1].GetPosition()).EuclideanNorm()) if len(ps) == 2 else 0
+                puentes.append(f"{r} {nets.pop() if len(nets) == 1 else '?'} {largo:.1f} mm")
+                if len(ps) != 2 or len({q.GetNumber() for q in ps}) != 1 or len({q.GetNetname() for q in ps}) != 1 or not ps[0].GetNetname():
+                    malos_p.append(r)
+        C("ERROR" if fcu or vias or malos_p else "OK", "Simple faz",
+          f"{len(puentes)} puentes de alambre (huellas solo placa: {', '.join(puentes)}); "
+          f"mal armados: {malos_p or 'ninguno'}; pistas fuera de B.Cu: {len(fcu)}; vías: {len(vias)}")
         smd = [f"{p['ref']}.{p['pad']}" for p in pads if p["drill"] == 0 and p["tipo"] == "PTH"]
         C("ERROR" if smd else "OK", "Simple faz", f"pads SMD (no se sueldan en simple faz con THT): {smd or 'ninguno'}")
 

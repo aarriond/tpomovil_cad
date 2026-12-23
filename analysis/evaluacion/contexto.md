@@ -2,7 +2,7 @@
 
 ## Placa
 - Simple faz, 180 × 130 mm, método de la plancha (tóner). Todo el cobre en B.Cu + plano de GND.
-- 15 puentes de alambre = pistas F.Cu rectas entre dos vías de 1,8/0,8 mm: 11 de GND (unen las islas del plano), 2 de +5V, 1 de +3V3 y 1 de LCD_D7. **Aceptados: no proponer quitarlos.**
+- 15 puentes de alambre W1–W15 = huellas "solo placa" (sin símbolo) con dos pads del mismo número unidos (1,8/0,8 mm, conexión sólida al plano); no hay cobre en F.Cu ni vías. 10 de GND (unen las islas del plano), 2 de DIR_MOTOR, 1 de +5V, 1 de +3V3 y 1 de LCD_D7. Bibliotecas Puente_alambre_*mm en TPOMovil.pretty. **Aceptados: no proponer quitarlos.**
 - Reglas: separación 0,5; pista 0,6 señal / 1,0 alimentación; vía 1,8/0,8; texto ≥ 0,8 mm; cobre-borde 0,6.
 - Textos de B.Cu espejados (se leen bien desde el cobre). Pad cuadrado = pin 1.
 - La BRK (MD1) va en zócalo; los módulos U1 (HC-SR04), U2 (HC-05, 6 pines), DS1 (LCD 1602) y el link SH1 al CNC Shield se enchufan.
@@ -17,7 +17,7 @@
 - JP1 alimenta VDD de la BRK desde U3 (MCP1700, máx. 6 V). Sacar JP1 antes de enchufar el USB de la BRK.
 - Consumo: +5 V ≈ 150 mA peor caso; +3V3 < 30 mA.
 - Asignaciones a propósito: TX de la UART en PIO0_24 (el depurador solo escucha ese pin, no compite); MARCHA_UP en PIO0_4 en paralelo con el botón USER; LED_R/G/B en PIO1_2/1/0 (el LED de la BRK acompaña el color); los pines 18 y 21 del header duplican 22 y 19 y quedan sin uso.
-- Distribución del 23/12/2026: cada módulo agrupado dentro de un marco con su nombre en F.Silk (≥ 5 mm entre bloques; DS1–SH1 4,97 mm aceptado); BRK contra el borde derecho; módulos RGB arriba con los JW encima; pistas de B.Cu a 0/90° con todas las vueltas en arco (radio 0,2–2 mm); ruteo con Freerouting. Ningún puente queda debajo de MD1. R31 debajo del LCD (regla R31_under_LCD). Mechas: JST 0,95–1,0 mm (ya está en LEEME.md).
+- Distribución del 23/12/2026: cada módulo agrupado dentro de un marco con su nombre en F.Silk (≥ 5 mm entre bloques; DS1–SH1 4,97 mm aceptado); BRK contra el borde derecho; módulos RGB arriba con los JW encima; pistas de B.Cu a 0/90° con todas las vueltas en arco (radio 0,2–2 mm); ruteo con Freerouting. Ningún puente queda debajo de MD1. SH1 (CNC) horizontal en el hueco central (x 135–150, y 110), a 4,5 mm de U2 (aceptado); su rótulo "G" va solo en la serigrafía, porque en el cobre ese hueco lo necesita el plano para llegar al pad GND. R31 debajo del LCD (regla R31_under_LCD). Mechas: JST 0,95–1,0 mm (ya está en LEEME.md).
 - Pads de DS1, MD1 y RV3 agrandados el 19/11/2026 (anillo 0,5 mm); copias en TPOMovil.pretty. USB de la BRK en el extremo de los pines 20/21 (derecha), marcado en la serigrafía.
 - C6 ya tiene "+" dibujado en su huella.
 

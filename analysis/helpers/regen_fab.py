@@ -19,7 +19,8 @@ Steps:
                                                   colour, no values (assembly guide)
      Both are plotted straight onto the board's own A4 page (the board sits
      inside it since the move to KiCad 10).
-  5. TPOMovil/fab/gerber/  F.Cu, B.Cu, F.Silkscreen, Edge.Cuts (Protel extensions).
+  5. TPOMovil/fab/gerber/  B.Cu, F.Silkscreen, Edge.Cuts (Protel extensions). Single-sided:
+     no F.Cu (wire jumpers are board-only footprints, not top copper).
      The drill file only changes with --drill (otherwise only its date would).
 
 Needs: KiCad 10 (set KICAD_BIN if it is not in the default folder).
@@ -132,7 +133,7 @@ def main():
             plot_plancha(name, os.path.join(PLANCHA, name))
 
         print("5. Gerbers")
-        run([CLI, "pcb", "export", "gerbers", "-l", "F.Cu,B.Cu,F.Silkscreen,Edge.Cuts",
+        run([CLI, "pcb", "export", "gerbers", "-l", "B.Cu,F.Silkscreen,Edge.Cuts",
              "-o", GERBER + os.sep, PCB])
         if args.drill:
             run([CLI, "pcb", "export", "drill", "--generate-map", "--map-format", "pdf",

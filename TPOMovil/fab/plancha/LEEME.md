@@ -8,7 +8,7 @@ Entra en una placa virgen de 20 × 15 cm.
 | Archivo | Para qué |
 |---|---|
 | `TPOMovil-cobre-1a1.pdf` | Lo que se imprime y se plancha (negro = cobre que queda). |
-| `TPOMovil-armado.pdf` | Guía de armado: dónde va cada componente y cada puente (las barras rojas). |
+| `TPOMovil-armado.pdf` | Guía de armado: dónde va cada componente y cada puente (W1 a W15: una línea entre sus dos agujeros). |
 | `../gerber/` | Gerber y taladrado, por si después se manda a fabricar o se usa la CNC. |
 
 ## 1. Imprimir
@@ -49,8 +49,9 @@ Los más largos conviene hacerlos con alambre aislado.
 
 | Señal | Largo aprox. |
 |---|---|
-| GND (×11) | 4,4–7 mm |
-| +5V (×2) | 6 mm |
+| GND (×10) | 4,4–7,1 mm |
+| DIR_MOTOR (×2) | 4 mm |
+| +5V | 6,1 mm |
 | +3V3 | 4,2 mm |
 | LCD_D7 | 3,6 mm |
 

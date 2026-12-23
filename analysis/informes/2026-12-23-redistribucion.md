@@ -51,3 +51,21 @@ Rama `feature/redistribucion-pcb`. El esquemático no se tocó y la paridad sigu
 
 ## Pendientes
 - El contorno de MD1 queda a 4,3 mm del borde derecho; la meta del plan era ≤ 1 mm. Para acercarlo hay que volver a rutear la zona de la BRK. Conviene confirmar con la placa real que el USB queda accesible.
+
+## Segunda vuelta (mismo día): CNC al centro y puentes como huellas
+- **SH1 (CNC)** pasó a horizontal en el hueco central (x 135–150, y 110), entre BLUETOOTH y ADC FRENO. Así sus cables ya no pasan por arriba de la BRK ni del LCD.
+  - Se volvieron a rutear solo el CNC, TRIG, ECHO y FRENO; el resto del cobre quedó como estaba.
+  - Queda a 4,5 mm de U2: aceptado, como DS1–SH1 en la versión anterior.
+  - El rótulo "G" de SH1 quedó solo en la serigrafía: en el cobre, el plano necesita ese hueco para llegar al pad GND.
+- **Puentes:** siguen siendo 15, pero ahora son huellas "solo placa" W1–W15. Cada una tiene dos pads del mismo número unidos (`duplicate_pad_numbers_are_jumpers`).
+  - **No queda cobre en F.Cu ni vías**, así que un fabricante no lo toma como doble faz.
+  - Los gerbers ya no incluyen F.Cu.
+  - Reparto: 10 de GND, 2 de DIR_MOTOR, 1 de +5V, 1 de +3V3 y 1 de LCD_D7.
+  - Las huellas están en `TPOMovil.pretty/Puente_alambre_*mm`.
+- **Extractor:** el check "Simple faz" ahora exige que no haya cobre fuera de B.Cu ni vías, y valida cada puente. La paridad ignora las huellas solo placa.
+- **Verificación:**
+  - `extraer_pcb.py`: 0 ERROR y 0 AVISO;
+  - DRC 0, con paridad 0;
+  - DRC de PCBWay solo: DS1/R31;
+  - B.Cu solo a 0/90°, con todas las vueltas en arco.
+- **Pendiente:** volver a correr la skill `evaluar-pcb`, porque cambiaron las tablas.
