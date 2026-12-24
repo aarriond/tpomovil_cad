@@ -20633,6 +20633,17 @@
 			)
 		)
 	)
+	(gr_text "SACAR CON USB"
+		(at 123.4 98.4 0)
+		(layer "F.SilkS")
+		(uuid "1dabda92-72bf-44dd-b357-166123338a55")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "G"
 		(at 124.5 63.7 0)
 		(layer "F.SilkS")
