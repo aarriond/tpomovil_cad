@@ -76,6 +76,7 @@ Los W son cortos y rectos; W8 conviene hacerlo con alambre aislado. W4 queda deb
   - Pedales: FRENO y ACEL, con 3V3, S y G en cada conector, para que el cable no quede invertido.
   - Bornera J1: "5V MAX", +5V (pad cuadrado, el de arriba) y GND (el de abajo). Los cables entran desde el borde de la placa.
   - Pulsadores: SUBIR, BAJAR y FALLA. Pote de contraste: CONTRASTE.
+  - Jumper JP1: SACAR CON USB.
   - LPC845-BRK: el nombre, la marca de pin 1 y, en el extremo donde va el conector USB, **USB: SACAR JP1**.
   - LCD 1602: el nombre y los pines 1 y 16.
   - Transistores: E y C en las patas de los extremos (la del medio es la B). Q6, Q9 y Q10 son **BC557** (lo dice al lado); Q1 a Q5, Q7 y Q8 son **2N5551**.
