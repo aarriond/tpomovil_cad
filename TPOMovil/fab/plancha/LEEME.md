@@ -1,15 +1,15 @@
 # TPOMovil — placa de una cara por método de la plancha
 
-Placa de 150 × 100 mm, cobre solo del lado de abajo, con **9 puentes de alambre** del lado de los componentes.
+Placa de 150 × 100 mm, cobre solo del lado de abajo, con **8 puentes de alambre** del lado de los componentes.
 Entra justa en una placa virgen estándar de 15 × 10 cm (conviene comprar la de 20 × 15 y cortar, para tener margen al planchar).
-Las partes bajas (R31 y el puente W4) van debajo del LCD.
+Debajo del LCD solo va R31 (acostada).
 
 ## Archivos
 
 | Archivo | Para qué |
 |---|---|
 | `TPOMovil-cobre-1a1.pdf` | Lo que se imprime y se plancha (negro = cobre que queda). |
-| `TPOMovil-armado.pdf` | Guía de armado: dónde va cada componente y cada puente (W1 a W9: una línea entre sus dos agujeros). |
+| `TPOMovil-armado.pdf` | Guía de armado: dónde va cada componente y cada puente (W1 a W8: una línea entre sus dos agujeros). |
 | `TPOMovil-BOM.csv` | Lista de materiales agrupada por valor: qué valor lleva cada referencia (la guía de armado no muestra valores). |
 | `../gerber/` | Gerber y taladrado, por si después se manda a fabricar o se usa la CNC. |
 
@@ -51,17 +51,16 @@ Los más largos conviene hacerlos con alambre aislado.
 
 | Puente | Señal | Largo aprox. | Dónde |
 |---|---|---|---|
-| W1 | ADC_FRENO | 9,1 mm | Entre la BRK y el HC-05, al borde del LCD |
-| W2 | +5V | 3,8 mm | Borde izquierdo, junto a la fuente |
-| W3 | LCD_RS | 4,6 mm | Entre la BRK y el HC-05, al borde del LCD |
-| W4 | LCD_RS | 3,4 mm | **Debajo del LCD** |
-| W5 | TRIGGER | 6,7 mm | Junto al HC-SR04 |
-| W6 | BT_RX | 8,2 mm | Junto al HC-05 |
-| W7 | BT_TX | 9,1 mm | Junto al HC-05 |
-| W8 | MARCHA_UP | 5,1 mm | Bajo la zona táctil de la BRK |
-| W9 | 3V3_REG | 9,2 mm | Entre la fuente y el HC-SR04 |
+| W1 | +5V | 3,4 mm | Junto a RV1 (FRENO) |
+| W2 | GND | 6,4 mm | Entre los pulsadores y la BRK |
+| W3 | GND | 4,6 mm | Junto al HC-SR04 |
+| W4 | LCD_RS | 3,9 mm | Junto al extremo USB de la BRK (queda debajo de la plaqueta) |
+| W5 | TRIGGER | 7,2 mm | Entre el HC-SR04 y la BRK |
+| W6 | MARCHA_UP | 6,2 mm | Junto a RV2 (ACEL) |
+| W7 | PINT_FALLA | 4,3 mm | Arriba del pin 40 de la BRK |
+| W8 | 3V3_REG | 10,2 mm | Fuente, borde izquierdo |
 
-Todos son cortos y rectos. W4 y R31 quedan debajo del LCD, y W8 debajo de la zona táctil de la BRK: soldarlos y medir continuidad antes de montar esos módulos. Poner los puentes **antes** que los componentes.
+Todos son cortos y rectos; W8 conviene hacerlo con alambre aislado. W4 queda debajo de la BRK: soldarlo y medir continuidad antes de montarla. Poner los puentes **antes** que los componentes.
 
 ## 5. Soldar y probar
 
@@ -94,7 +93,7 @@ Todos son cortos y rectos. W4 y R31 quedan debajo del LCD, y W8 debajo de la zon
   - Se movieron las referencias JP1 (pisaba el pad VO de U3) y J1 (estaba pegada al borde).
 
   En el cobre se agregó 3V3 en el pedal FRENO.
-- **Módulos LED RGB (22/12/2026)**: D1 a D4 son módulos de cátodo común con las resistencias incluidas y pines **GND B G R**. Cada uno va en un zócalo hembra de 1×4. En la placa el zócalo dice R G B GND de izquierda a derecha (el pad cuadrado es GND): el módulo se enchufa con su pin GND en el pad cuadrado. Medida de referencia: KY-016 (plaqueta de 20 × 15 mm, pines en el lado de 15 mm; parado en el zócalo ocupa 15 mm a lo ancho). Como las columnas están cada 15 mm, los zócalos de D2 y D4 van 5 mm más abajo para que los módulos vecinos no se toquen.
+- **Módulos LED RGB (22/12/2026)**: D1 a D4 son módulos de cátodo común con las resistencias incluidas y pines **GND B G R**. Cada uno va en un zócalo hembra de 1×4. **El LED mira hacia afuera (24/12/2026)**: el zócalo está espejado, así que en la placa, con la serigrafía al derecho, dice **GND B G R** de izquierda a derecha (el pad cuadrado es GND). Un KY-016 visto de frente dice R G B GND: se enchufa con el pin GND en el pad cuadrado y queda con el LED mirando hacia el borde de la placa, para que se vea desde afuera. Medida de referencia: KY-016 (plaqueta de 20 × 15 mm, pines en el lado de 15 mm; parado en el zócalo ocupa 15 mm a lo ancho). Como las columnas están cada 15 mm, los zócalos de D2 y D4 van 5 mm más abajo para que los módulos vecinos no se toquen.
 - **Bornera J1 (22/12/2026)**: se giró 180° para que los cables entren desde el borde de la placa. Ahora el pad de arriba (cuadrado) es **+5V** y el de abajo **GND**; la serigrafía y el cobre lo indican.
 - **Link al CNC Shield (SH1, 22/12/2026)**: en los 7 agujeros se suelda una **tira de pines macho 1×7 de 2,54 mm** (recta). Al shield se va con cables Dupont hembra-hembra, respetando el orden de la serigrafía: 5V G YS YD EN XS XD. El cobre no cambió; solo se agregó el modelo 3D de la tira.
 - **Ruteo a 45° (22/12/2026)**: todo el cobre se rehízo con tramos de 0°, 45° y 90°, y los codos con dos quiebres de 45° (sin esquinas a 90°). Las conexiones y los agujeros son los mismos; solo cambió el dibujo de las pistas. **Si ya imprimiste el PDF de cobre, volvé a imprimirlo.**
@@ -102,7 +101,7 @@ Todos son cortos y rectos. W4 y R31 quedan debajo del LCD, y W8 debajo de la zon
 - **Agujeros de montaje del LCD (22/12/2026)**: los 4 pads pasaron de 3,0 a 3,5 mm (anillo de 0,5 mm con mecha de 2,5 mm), igual que el resto.
 - **Orientación de módulos**: `TPOMovil-armado.pdf` muestra el nombre de cada pin junto a los zócalos del HC-SR04 (U1: VCC TRG ECO GND), del HC-05 (U2, 6 pines: STATE RXD TXD GND VCC EN; STATE y EN quedan sin conectar) y junto a la bornera J1 (+5V / GND). Del lado del cobre están los mismos nombres, y el pad cuadrado es el pin 1. **Antes de soldar los zócalos de U1 y U2, marcar con marcador indeleble un punto junto al pin 1 (VCC en U1, STATE en U2) del lado de los componentes**, para no enchufar un módulo al revés (recibiría 5 V en un pin de señal).
 - **Pinouts confirmados con las piezas (19/11/2026)**: HC-SR04 VCC TRIG ECHO GND; HC-05 STATE RXD TXD GND VCC EN; LED RGB: ver módulos RGB abajo. El link al CNC Shield (SH1) se cablea afuera de la placa con el orden de la serigrafía (5V G YS YD EN XS XD), que es el que deja las pistas rectas desde la BRK.
-- **BRK en el zócalo**: el USB queda hacia la derecha (lado de los LEDs). La zona táctil del otro extremo sobresale unos 16 mm a la izquierda del pin 1; debajo solo quedan pistas y el puente W8, así que no hay nada que la toque.
+- **BRK en el zócalo**: el USB queda hacia la derecha (lado de los LEDs). La zona táctil del otro extremo sobresale unos 16 mm a la izquierda del pin 1; debajo solo quedan pistas, así que no hay nada que la toque.
 - **CNC Shield, antes de conectar los motores** (para cada uno de los dos DRV8825):
   1. Micropasos 1/16: poner **solo el jumper M2** debajo del driver (en algunas placas está serigrafiado **MS3**; es el que va al pin M2 del DRV8825). Con los tres jumpers queda en 1/32.
   2. **Vref: ya ajustado (confirmado el 12/11/2026).** Solo hay que repetirlo si se cambia un driver o se lo pasa a otro zócalo. Procedimiento: alimentar solo la lógica (5 V por el link, **sin** 12 V y **sin** motores). Medir con el téster entre la parte de metal del potenciómetro del driver y GND, y girarlo con un destornillador plástico o aislado hasta leer **Vref ≈ 0.30 V** (corriente = 2 × Vref = 0.6 A, la del 17HS2408). Si después el motor calienta mucho, bajar a 0.25 V.

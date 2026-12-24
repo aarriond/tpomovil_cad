@@ -1,14 +1,14 @@
-(footprint "Puente_alambre_3.34mm"
+(footprint "Puente_alambre_3.40mm"
 	(version 20260206)
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Puente de alambre de 3.34 mm entre dos agujeros (solo placa, sin símbolo)")
+	(descr "Puente de alambre de 3.40 mm entre dos agujeros (solo placa, sin símbolo)")
 	(tags "puente jumper wire")
 	(property "Reference" "REF**"
-		(at 1.669 -1.400 0)
+		(at 1.700 -1.400 0)
 		(layer "F.SilkS")
-		(uuid "91986415-b14b-4d5a-994e-e0d06dbcc1e9")
+		(uuid "d1d6b5de-e438-469f-a680-d98b329c2d18")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -17,10 +17,10 @@
 		)
 	)
 	(property "Value" "PUENTE"
-		(at 1.669 1.400 0)
+		(at 1.700 1.400 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7e9e22e8-71bb-4359-b9a0-580c9a8df177")
+		(uuid "1aea199a-4727-45a6-938e-b416894f36cf")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "378e91e1-d777-417c-9f28-b6f015908238")
+		(uuid "6c8897a3-1ffe-4d12-8610-43a2dae57b80")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f9b34af5-5343-4d1d-96ec-a69f7857b827")
+		(uuid "542f4b36-6858-4c33-9533-1aad5fcf61ec")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -52,14 +52,14 @@
 	(attr through_hole board_only exclude_from_pos_files exclude_from_bom)
 	(duplicate_pad_numbers_are_jumpers yes)
 	(fp_line
-		(start 0.000 0.000)
-		(end 3.339 0.000)
+		(start 0.000 -0.000)
+		(end 3.399 -0.000)
 		(stroke
 			(width 0.3)
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "f7c3f6c7-e43c-4fac-ad74-15e3066433f7")
+		(uuid "fd1a396f-f4b6-4e4b-81ff-8a60f76a9648")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
@@ -79,10 +79,10 @@
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "d704b48e-105f-4304-89a0-41dae6ea1089")
+		(uuid "f118ae9f-ec9e-49e0-964b-c0e596ffd823")
 	)
 	(pad "1" thru_hole circle
-		(at 3.339 0.000)
+		(at 3.399 -0.000)
 		(size 1.8 1.8)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -99,7 +99,7 @@
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "aab0315c-ba9b-4800-a6a4-b0fd786e0d24")
+		(uuid "7cfe8e02-90b6-4bab-b1f6-3fa000aa9420")
 	)
 	(embedded_fonts no)
 )

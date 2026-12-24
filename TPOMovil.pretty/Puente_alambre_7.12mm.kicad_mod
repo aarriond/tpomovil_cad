@@ -1,14 +1,14 @@
-(footprint "Puente_alambre_4.57mm"
+(footprint "Puente_alambre_7.12mm"
 	(version 20260206)
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Puente de alambre de 4.57 mm entre dos agujeros (solo placa, sin símbolo)")
+	(descr "Puente de alambre de 7.12 mm entre dos agujeros (solo placa, sin símbolo)")
 	(tags "puente jumper wire")
 	(property "Reference" "REF**"
-		(at 2.285 -1.400 0)
+		(at 3.561 -1.400 0)
 		(layer "F.SilkS")
-		(uuid "306016d2-6b3b-47c4-96ae-754c80866f0c")
+		(uuid "c8a274c5-b43b-471a-94dd-7a5845c44069")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -17,10 +17,10 @@
 		)
 	)
 	(property "Value" "PUENTE"
-		(at 2.285 1.400 0)
+		(at 3.561 1.400 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "84ad92ff-e4fd-43e2-8296-05f27da4661c")
+		(uuid "14847ce7-3eb1-49c6-b105-3dcee4b45da5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4726fabc-eb1b-4a83-95b2-53f181fb6dd4")
+		(uuid "4b9dd5db-0495-482a-8e47-deec4f9efc68")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c43a09c6-3452-480d-8aa9-2300951476e2")
+		(uuid "6b0fe1be-c8bb-4c9c-864d-5b32e034b59c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,13 +53,13 @@
 	(duplicate_pad_numbers_are_jumpers yes)
 	(fp_line
 		(start 0.000 0.000)
-		(end 4.574 0.000)
+		(end 7.121 -0.000)
 		(stroke
 			(width 0.3)
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "2c4397e0-3b39-436e-bb40-94366a9d1996")
+		(uuid "35b43866-ad4c-4dfe-a465-f65f902505c2")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
@@ -79,10 +79,10 @@
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "8d77fe04-b388-4430-a605-c47418c7f185")
+		(uuid "1ddce13e-9cb2-492b-bdb2-2d709b2c9f6c")
 	)
 	(pad "1" thru_hole circle
-		(at 4.574 0.000)
+		(at 7.121 -0.000)
 		(size 1.8 1.8)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -99,7 +99,7 @@
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "cba62618-732b-40ec-95ed-98bb364ab464")
+		(uuid "dcad62fd-5197-4e36-9bf3-ca555adac9be")
 	)
 	(embedded_fonts no)
 )

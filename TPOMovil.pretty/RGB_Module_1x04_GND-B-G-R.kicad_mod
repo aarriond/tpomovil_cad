@@ -3,10 +3,10 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Zocalo hembra 1x04 2.54 mm para modulo LED RGB catodo comun con resistencias (pines del modulo: GND B G R). Numeracion del simbolo LED RGB: 1=K(GND) 2=R 3=G 4=B")
+	(descr "Zocalo hembra 1x04 2.54 mm para modulo LED RGB catodo comun con resistencias (pines del modulo: GND B G R). Visto desde arriba: GND B G R; el modulo enchufado con GND en el pad cuadrado queda con el LED mirando hacia el borde de la placa. Numeracion del simbolo LED RGB: 1=K(GND) 2=R 3=G 4=B")
 	(tags "RGB LED module socket 1x04 2.54mm")
 	(property "Reference" "REF**"
-		(at -3.81 4 0)
+		(at 3.81 4 0)
 		(layer "F.SilkS")
 		(uuid "10a283c7-6a42-457a-9963-6d2305416256")
 		(effects
@@ -17,7 +17,7 @@
 		)
 	)
 	(property "Value" "MOD_RGB"
-		(at -3.81 -2.6 0)
+		(at 3.81 -2.6 0)
 		(layer "F.Fab")
 		(uuid "ed5e1241-41a8-454d-889e-b2aabf1147d7")
 		(effects
@@ -56,8 +56,8 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
-		(start -8.95 -1.33)
-		(end 1.33 1.33)
+		(start 8.95 -1.33)
+		(end -1.33 1.33)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -67,8 +67,8 @@
 		(uuid "1ecc6372-b22b-4816-9e83-73b6c52b25ab")
 	)
 	(fp_rect
-		(start -9.4 -1.8)
-		(end 1.8 1.8)
+		(start 9.4 -1.8)
+		(end -1.8 1.8)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -78,8 +78,8 @@
 		(uuid "7516feae-dbc6-4657-9eea-30811e39f9db")
 	)
 	(fp_rect
-		(start -8.89 -1.27)
-		(end 1.27 1.27)
+		(start 8.89 -1.27)
+		(end -1.27 1.27)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -89,7 +89,7 @@
 		(uuid "1bfa1f1d-2443-44b7-a0d6-3acad62f9196")
 	)
 	(fp_text user "R"
-		(at -7.62 2.4 0)
+		(at 7.62 2.4 0)
 		(layer "F.SilkS")
 		(uuid "af42e8b9-e380-4f1f-94ab-81437367ee80")
 		(effects
@@ -100,7 +100,7 @@
 		)
 	)
 	(fp_text user "G"
-		(at -5.08 2.4 0)
+		(at 5.08 2.4 0)
 		(layer "F.SilkS")
 		(uuid "2583d335-b437-4b44-993f-c760b2ce314a")
 		(effects
@@ -111,7 +111,7 @@
 		)
 	)
 	(fp_text user "B"
-		(at -2.54 2.4 0)
+		(at 2.54 2.4 0)
 		(layer "F.SilkS")
 		(uuid "b4dfbf3f-ea84-42b3-b1b0-cefa2aed05aa")
 		(effects
@@ -133,7 +133,7 @@
 		)
 	)
 	(fp_text user "${REFERENCE}"
-		(at -3.81 0 0)
+		(at 3.81 0 0)
 		(layer "F.Fab")
 		(uuid "bcb36f91-7355-44cf-a8de-d39644672244")
 		(effects
@@ -163,7 +163,7 @@
 		(uuid "54b75380-931c-4c98-8565-8b7ff3eab17a")
 	)
 	(pad "2" thru_hole circle
-		(at -7.62 0)
+		(at 7.62 0)
 		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
@@ -182,7 +182,7 @@
 		(uuid "0ce56b4c-03ec-40b4-976c-73bd15027085")
 	)
 	(pad "3" thru_hole circle
-		(at -5.08 0)
+		(at 5.08 0)
 		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
@@ -201,7 +201,7 @@
 		(uuid "54232a94-2469-4bb2-a8e6-1ad55a2e1558")
 	)
 	(pad "4" thru_hole circle
-		(at -2.54 0)
+		(at 2.54 0)
 		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
