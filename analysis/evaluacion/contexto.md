@@ -16,7 +16,7 @@
 - Pinouts confirmados con las piezas (19/11/2026): HC-05 STATE-RXD-TXD-GND-VCC-EN (STATE y EN sin conectar, a propósito), HC-SR04 VCC-TRG-ECO-GND, D1-D4 son módulos RGB de cátodo común con resistencias (pines GND B G R) en zócalo 1x04; pad 1 = GND (K), cuadrado (22/12/2026). JW1-JW12 (antes R5-R16) son net ties en cobre; los módulos traen sus resistencias, a propósito. Los LED miran hacia afuera: el zócalo está espejado. SH1 se cablea afuera con el orden de la placa (5V G YS YD EN XS XD).
 - JP1 alimenta VDD de la BRK desde U3 (MCP1700, máx. 6 V). Sacar JP1 antes de enchufar el USB de la BRK.
 - Consumo: +5 V ≈ 150 mA peor caso; +3V3 < 30 mA.
-- Asignaciones a propósito: TX de la UART en PIO0_24 (el depurador solo escucha ese pin, no compite); MARCHA_UP en PIO0_4 en paralelo con el botón USER; LED_R/G/B en PIO1_2/1/0 (el LED de la BRK acompaña el color); los pines 18 y 21 del header duplican 22 y 19 y quedan sin uso.
+- Asignaciones a propósito: TX de la UART en PIO0_24 (el depurador solo escucha ese pin, no compite); MARCHA_UP en PIO0_4 en paralelo con el botón USER; LED_R/G/B en PIO1_2/0/1 (el LED de la BRK acompaña el color); los pines 18 y 21 del header duplican 22 y 19 y quedan sin uso.
 - Distribución del 24/12/2026: componentes bajos (resistencias acostadas, TO-92, cerámicos, U3) debajo del LCD, a propósito; las reglas de PCBWay marcan 25 superposiciones de courtyard con DS1, aceptadas. MCP1700, BC557 y los 2N5551 de Q4, Q5 y Q7 quedan rotulados debajo del LCD: solo hacen falta al soldar. Sin etiquetas en el cobre.
 - Todos los pads de componentes tienen anillo ≥ 0,5 mm; copias en TPOMovil.pretty.
 - Los valores de R y C salen en fab/plancha/TPOMovil-BOM.csv; la guía de armado muestra solo referencias, a propósito. El jumper de JP1 lo agrega regen_fab.py (EXTRA_BOM).
@@ -27,7 +27,7 @@
 
 ## LPC845-BRK (limitaciones que importan)
 - PIO0_30 y PIO0_31 unidos por R19 (0 Ω) en la BRK. PIO0_24/25 = UART del depurador (VCOM).
-- PIO1_0/1/2 = LED RGB propio de la BRK (activo bajo). PIO0_4 = botón USER (pull-up 10 k). PIO0_12 = ISP, PIO0_5 = RESET, PIO0_2/3 = SWD.
+- PIO1_0/1/2 = LED RGB propio de la BRK: verde, azul y rojo (activo bajo). PIO0_4 = botón USER (pull-up 10 k). PIO0_12 = ISP, PIO0_5 = RESET, PIO0_2/3 = SWD.
 - PIO0_10/11 = open-drain real (sin pull-up interno).
 - ADC: ADC_0 PIO0_7, 1 PIO0_6, 2 PIO0_14, 3 PIO0_23, 4 PIO0_22, 5 PIO0_21, 6 PIO0_20, 7 PIO0_19, 8 PIO0_18, 9 PIO0_17, 10 PIO0_13, 11 PIO0_4.
 - UART, CTimer y PINT van por la switch matrix: cualquier pin sirve.
