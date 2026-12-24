@@ -1,14 +1,15 @@
 # TPOMovil — placa de una cara por método de la plancha
 
-Placa de 180 × 130 mm, cobre solo del lado de abajo, con **15 puentes de alambre** del lado de los componentes.
-Entra en una placa virgen de 20 × 15 cm.
+Placa de 150 × 100 mm, cobre solo del lado de abajo, con **9 puentes de alambre** del lado de los componentes.
+Entra justa en una placa virgen estándar de 15 × 10 cm (conviene comprar la de 20 × 15 y cortar, para tener margen al planchar).
+Las partes bajas (R31 y el puente W4) van debajo del LCD.
 
 ## Archivos
 
 | Archivo | Para qué |
 |---|---|
 | `TPOMovil-cobre-1a1.pdf` | Lo que se imprime y se plancha (negro = cobre que queda). |
-| `TPOMovil-armado.pdf` | Guía de armado: dónde va cada componente y cada puente (W1 a W15: una línea entre sus dos agujeros). |
+| `TPOMovil-armado.pdf` | Guía de armado: dónde va cada componente y cada puente (W1 a W9: una línea entre sus dos agujeros). |
 | `TPOMovil-BOM.csv` | Lista de materiales agrupada por valor: qué valor lleva cada referencia (la guía de armado no muestra valores). |
 | `../gerber/` | Gerber y taladrado, por si después se manda a fabricar o se usa la CNC. |
 
@@ -17,12 +18,12 @@ Entra en una placa virgen de 20 × 15 cm.
 - Impresora **láser** (la de chorro de tinta no sirve), en papel ilustración/glossy o papel de revista.
 - Escala **100 % / tamaño real**. Desactivar "ajustar a la página".
 - **No espejar**: el PDF ya sale en el sentido correcto para el lado del cobre. Los textos ("5V", "GND", "TPOMovil") se ven al revés en el papel y quedan bien leídos en la placa.
-- Comprobar la escala con una regla: el rectángulo del borde mide 180 × 130 mm.
+- Comprobar la escala con una regla: el rectángulo del borde mide 150 × 100 mm.
 
 ## 2. Transferir y atacar
 
 1. Lijar el cobre con lana de acero o lija fina y limpiar con alcohol. No tocarlo con los dedos.
-2. Apoyar el papel con el tóner contra el cobre y planchar a temperatura máxima, sin vapor, 3–5 min, apretando y moviendo. Insistir en los bordes: la placa es grande.
+2. Apoyar el papel con el tóner contra el cobre y planchar a temperatura máxima, sin vapor, 3–5 min, apretando y moviendo. Insistir en los bordes.
 3. Dejar enfriar, remojar en agua tibia y sacar el papel frotando suave.
 4. Revisar con lupa. Retocar cortes de pista con marcador indeleble; separar pistas pegadas con un cúter.
 5. Atacar con percloruro férrico. Las zonas grandes en negro (el plano de GND) aceleran el ataque.
@@ -48,15 +49,19 @@ Alambre rígido (por ejemplo, de cable UTP) en línea recta entre los dos agujer
 **JW1 a JW12 también son puentes**: llevan los colores R, G y B hasta cada módulo cruzando los buses. Los módulos RGB ya traen sus resistencias, así que acá no va ninguna. La serigrafía marca cada uno con una línea entre sus dos agujeros.
 Los más largos conviene hacerlos con alambre aislado.
 
-| Señal | Largo aprox. |
-|---|---|
-| GND (×10) | 4,4–7,1 mm |
-| DIR_MOTOR (×2) | 4 mm |
-| +5V | 6,1 mm |
-| +3V3 | 4,2 mm |
-| LCD_D7 | 3,6 mm |
+| Puente | Señal | Largo aprox. | Dónde |
+|---|---|---|---|
+| W1 | ADC_FRENO | 9,1 mm | Entre la BRK y el HC-05, al borde del LCD |
+| W2 | +5V | 3,8 mm | Borde izquierdo, junto a la fuente |
+| W3 | LCD_RS | 4,6 mm | Entre la BRK y el HC-05, al borde del LCD |
+| W4 | LCD_RS | 3,4 mm | **Debajo del LCD** |
+| W5 | TRIGGER | 6,7 mm | Junto al HC-SR04 |
+| W6 | BT_RX | 8,2 mm | Junto al HC-05 |
+| W7 | BT_TX | 9,1 mm | Junto al HC-05 |
+| W8 | MARCHA_UP | 5,1 mm | Bajo la zona táctil de la BRK |
+| W9 | 3V3_REG | 9,2 mm | Entre la fuente y el HC-SR04 |
 
-Todos son cortos y rectos; ninguno pasa debajo de la LPC845-BRK. Tres de GND (W11, W13 y W14) y la resistencia R31 quedan debajo del LCD (DS1): soldarlos y medir continuidad antes de montarlo. Poner los puentes **antes** que los componentes.
+Todos son cortos y rectos. W4 y R31 quedan debajo del LCD, y W8 debajo de la zona táctil de la BRK: soldarlos y medir continuidad antes de montar esos módulos. Poner los puentes **antes** que los componentes.
 
 ## 5. Soldar y probar
 
@@ -97,7 +102,7 @@ Todos son cortos y rectos; ninguno pasa debajo de la LPC845-BRK. Tres de GND (W1
 - **Agujeros de montaje del LCD (22/12/2026)**: los 4 pads pasaron de 3,0 a 3,5 mm (anillo de 0,5 mm con mecha de 2,5 mm), igual que el resto.
 - **Orientación de módulos**: `TPOMovil-armado.pdf` muestra el nombre de cada pin junto a los zócalos del HC-SR04 (U1: VCC TRG ECO GND), del HC-05 (U2, 6 pines: STATE RXD TXD GND VCC EN; STATE y EN quedan sin conectar) y junto a la bornera J1 (+5V / GND). Del lado del cobre están los mismos nombres, y el pad cuadrado es el pin 1. **Antes de soldar los zócalos de U1 y U2, marcar con marcador indeleble un punto junto al pin 1 (VCC en U1, STATE en U2) del lado de los componentes**, para no enchufar un módulo al revés (recibiría 5 V en un pin de señal).
 - **Pinouts confirmados con las piezas (19/11/2026)**: HC-SR04 VCC TRIG ECHO GND; HC-05 STATE RXD TXD GND VCC EN; LED RGB: ver módulos RGB abajo. El link al CNC Shield (SH1) se cablea afuera de la placa con el orden de la serigrafía (5V G YS YD EN XS XD), que es el que deja las pistas rectas desde la BRK.
-- **BRK en el zócalo**: el USB queda hacia la derecha (lado de los LEDs). La zona táctil del otro extremo sobresale unos 16 mm a la izquierda del pin 1, por encima de R32: como la BRK va en zócalo, pasa por arriba de las resistencias acostadas.
+- **BRK en el zócalo**: el USB queda hacia la derecha (lado de los LEDs). La zona táctil del otro extremo sobresale unos 16 mm a la izquierda del pin 1; debajo solo quedan pistas y el puente W8, así que no hay nada que la toque.
 - **CNC Shield, antes de conectar los motores** (para cada uno de los dos DRV8825):
   1. Micropasos 1/16: poner **solo el jumper M2** debajo del driver (en algunas placas está serigrafiado **MS3**; es el que va al pin M2 del DRV8825). Con los tres jumpers queda en 1/32.
   2. **Vref: ya ajustado (confirmado el 12/11/2026).** Solo hay que repetirlo si se cambia un driver o se lo pasa a otro zócalo. Procedimiento: alimentar solo la lógica (5 V por el link, **sin** 12 V y **sin** motores). Medir con el téster entre la parte de metal del potenciómetro del driver y GND, y girarlo con un destornillador plástico o aislado hasta leer **Vref ≈ 0.30 V** (corriente = 2 × Vref = 0.6 A, la del 17HS2408). Si después el motor calienta mucho, bajar a 0.25 V.
