@@ -26,3 +26,4 @@
 "1","HC-SR04","U1","TPOMovil:PinSocket_1x04_P2.54mm_Vertical"
 "1","HC-05","U2","TPOMovil:PinSocket_1x06_P2.54mm_Vertical"
 "1","MCP1700x-330xxTO","U3","TPOMovil:TO-92_Inline_Wide"
+"1","Jumper (shunt) 2,54 mm","para JP1",""
