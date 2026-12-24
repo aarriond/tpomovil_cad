@@ -20,6 +20,9 @@
 - Distribución del 24/12/2026: componentes bajos (resistencias acostadas, TO-92, cerámicos, U3) debajo del LCD, a propósito; las reglas de PCBWay marcan 25 superposiciones de courtyard con DS1, aceptadas. MCP1700, BC557 y los 2N5551 de Q4, Q5 y Q7 quedan rotulados debajo del LCD: solo hacen falta al soldar. Sin etiquetas en el cobre.
 - Todos los pads de componentes tienen anillo ≥ 0,5 mm; copias en TPOMovil.pretty.
 - Los valores de R y C salen en fab/plancha/TPOMovil-BOM.csv; la guía de armado muestra solo referencias, a propósito. El jumper de JP1 lo agrega regen_fab.py (EXTRA_BOM).
+- RV1 y RV2 en la placa son **conectores JST XH de 3 pines** (huella JST_XH_B3B), no potenciómetros: los pedales van por cable. Mecha 0,95 mm: correcta, el pin de 0,64 tiene 0,905 de diagonal (a mano se usa 1,0, ver LEEME). No reportar. El único potenciómetro soldado es RV3 (3386P, 0,8 mm).
+- Los valores de F.Fab no salen en ningún entregable (el PDF de armado usa --exclude-value y F.Fab no va al gerber): no reportar superposiciones ni textos fuera del borde de F.Fab.
+- Capacitores para una v2: C7 lejos de J1 y C5 lejos de la salida de U3. Moverlos obliga a rerutear; medir 3V3_REG en la primera prueba.
 - C6 ya tiene "+" dibujado en su huella.
 
 ## LPC845-BRK (limitaciones que importan)

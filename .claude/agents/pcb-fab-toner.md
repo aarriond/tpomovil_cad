@@ -21,6 +21,6 @@ En las dos: perforaciones contra la pata real de cada huella (0,8 para resistenc
 **Doble faz, de fábrica** (agujeros metalizados, máscara): no apliques los criterios de plancha.
 1. Pistas ≥ 0,15 mm, vías con perforación ≥ 0,3 mm y anillo ≥ 0,15 mm (`vias.csv`, `pistas.csv`).
 2. Pads SMD: solo los net ties JW, que son cobre y no se sueldan.
-3. Tamaño contra el límite de 100 × 100 mm de la tarifa más barata (línea Borde de `checks.md`; incluye 0,1 mm del trazo).
+3. Tamaño contra el límite de 100 × 100 mm de la tarifa más barata (línea Borde de `checks.md`: ya incluye el trazo de 0,1 mm, así que 100,1 ahí es una placa de 100,0 y está bien).
 
 Respondé en el formato JSON de `contexto.md`, ids `FAB-n`.
