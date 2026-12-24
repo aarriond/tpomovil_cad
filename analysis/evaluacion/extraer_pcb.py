@@ -24,11 +24,12 @@ try:
 except ImportError:  # relanzar con el Python de KiCad (pymupdf queda en el Python normal)
     sys.exit(subprocess.call([KPY] + sys.argv, env=dict(os.environ, EVAL_PY=sys.executable)))
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import reglas
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 MM = 1e6
 POWER = re.compile(r"^(\+|GND$|3V3|VBUS|VIN)|/3V3_REG$")  # nets de alimentación (3V3_REG: salida de U3)
-ANCHO_POT, ANCHO_SEN = 1.0, 0.6      # mm, del diseño simple faz
-ANILLO_MIN = 0.35                    # mm, anillo mínimo práctico con plancha
 # Qué tablas lee cada agente (para el hash incremental)
 AGENTES = {
     "fab-toner": ["checks.md", "drc.txt", "pistas.csv", "vias.csv", "pads.csv"],
@@ -88,6 +89,8 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         prj = preparar(a.rev, tmp)
         pcb_path = os.path.join(prj, "TPOMovil.kicad_pcb")
+        doble = reglas.es_doble_faz(prj)
+        ancho_pot, ancho_sen = reglas.anchos_de_clase(prj)
         sch_path = os.path.join(prj, "TPOMovil.kicad_sch")
 
         # ---------- ERC / DRC / netlist (kicad-cli) ----------
@@ -186,7 +189,10 @@ def main():
         C("ERROR" if malos or faltan else "OK", "Paridad",
           f"{len(sch_pin)} pines comparados; diferencias: {malos[:8] or 'ninguna'}; componentes sin par: {faltan or 'ninguno'}")
 
-        # 2. una sola cara: nada de cobre en F.Cu; los puentes de alambre son huellas
+        C("INFO", "Tipo de placa", ("doble faz, de fábrica" if doble else "simple faz, plancha")
+          + f"; clases: alimentación {ancho_pot} mm, señal {ancho_sen} mm")
+
+        # 2. simple faz: nada de cobre en F.Cu ni vías; los puentes de alambre son huellas
         #    "solo placa" con dos pads del mismo número unidos (duplicate_pad_numbers_are_jumpers)
         fcu = [s for s in segs if s[0] != "B.Cu"]
         puentes, malos_p = [], []
@@ -198,20 +204,26 @@ def main():
                 puentes.append(f"{r} {nets.pop() if len(nets) == 1 else '?'} {largo:.1f} mm")
                 if len(ps) != 2 or len({q.GetNumber() for q in ps}) != 1 or len({q.GetNetname() for q in ps}) != 1 or not ps[0].GetNetname():
                     malos_p.append(r)
-        C("ERROR" if fcu or vias or malos_p else "OK", "Simple faz",
-          f"{len(puentes)} puentes de alambre (huellas solo placa: {', '.join(puentes)}); "
-          f"mal armados: {malos_p or 'ninguno'}; pistas fuera de B.Cu: {len(fcu)}; vías: {len(vias)}")
         smd = [f"{p['ref']}.{p['pad']}" for p in pads if p["drill"] == 0 and p["tipo"] == "PTH"]
-        C("ERROR" if smd else "OK", "Simple faz", f"pads SMD (no se sueldan en simple faz con THT): {smd or 'ninguno'}")
+        if doble:
+            otros = [x for x in smd if not x.startswith("JW")]
+            C("ERROR" if puentes or otros else "OK", "Doble faz",
+              f"puentes de alambre: {puentes or 'ninguno'}; pads SMD fuera de los net ties JW: {otros or 'ninguno'}; "
+              f"pistas en F.Cu: {len(fcu)}, en B.Cu: {len(segs) - len(fcu)}; "
+              f"vías: {len(vias)} (diámetro/perforación {sorted({(v[3], v[4]) for v in vias})})")
+        else:
+            C("ERROR" if fcu or vias or malos_p else "OK", "Simple faz",
+              f"{len(puentes)} puentes de alambre (huellas solo placa: {', '.join(puentes)}); "
+              f"mal armados: {malos_p or 'ninguno'}; pistas fuera de B.Cu: {len(fcu)}; vías: {len(vias)}")
+            C("ERROR" if smd else "OK", "Simple faz", f"pads SMD (no se sueldan en simple faz con THT): {smd or 'ninguno'}")
 
         # 3. anchos
         porn = collections.defaultdict(list)
         for s in segs:
-            if s[0] == "B.Cu":
-                porn[s[1]].append(s[2])
-        finos = {n: min(v) for n, v in porn.items() if POWER.match(n) and min(v) < ANCHO_POT}
+            porn[s[1]].append(s[2])
+        finos = {n: min(v) for n, v in porn.items() if POWER.match(n) and min(v) < ancho_pot}
         C("AVISO" if finos else "OK", "Anchos",
-          f"alimentación < {ANCHO_POT} mm: {finos or 'ninguna'}; mínimo general {min(min(v) for v in porn.values())} mm")
+          f"alimentación < {ancho_pot} mm: {finos or 'ninguna'}; mínimo general {min(min(v) for v in porn.values())} mm")
         largos = sorted(((sum(1 for _ in v), n) for n, v in porn.items() if POWER.match(n)), reverse=True)
         C("INFO", "Anchos", "segmentos por net de alimentación: " + ", ".join(f"{n} {c}" for c, n in largos))
 
@@ -220,12 +232,12 @@ def main():
         for p in pads:
             if p["drill"] and p["tipo"] == "PTH" and p["net"]:
                 ring = round((min(p["w"], p["h"]) - p["drill"]) / 2, 2)
-                if ring < ANILLO_MIN:
+                if ring < reglas.ANILLO_PLANCHA:
                     anillo[f"{fps[p['ref']].GetFPID().GetUniStringLibItemName()} ({p['w']}x{p['h']} perf {p['drill']})"].append((ring, p["ref"]))
         for v in vias:
-            if (v[3] - v[4]) / 2 < ANILLO_MIN:
+            if (v[3] - v[4]) / 2 < reglas.anillo_min_via(doble):
                 anillo["vía"].append((round((v[3] - v[4]) / 2, 2), v[0]))
-        C("AVISO" if anillo else "OK", "Perforaciones", f"anillo < {ANILLO_MIN} mm (pads con net): " + (
+        C("AVISO" if anillo else "OK", "Perforaciones", f"anillo < {reglas.ANILLO_PLANCHA} mm (pads con net; vías < {reglas.anillo_min_via(doble)}): " + (
             "; ".join(f"{k}: anillo {min(r for r, _ in v)}, {len(v)} pads en {sorted({x for _, x in v})}" for k, v in anillo.items())
             or "ninguno"))
         porfp = collections.defaultdict(set)
@@ -260,7 +272,7 @@ def main():
             if d.GetTextHeight() / MM < 0.8:
                 mal.append(f"'{t}' ({o}) alto {mm(d.GetTextHeight())} < 0.8")
         C("ERROR" if mal else "OK", "Textos", f"{mal or 'espejado y tamaños correctos'}")
-        sin_ref = sorted(r for r, fp in fps.items() if not r.startswith("H") and not (
+        sin_ref = sorted(r for r, fp in fps.items() if not r.startswith("H") and not (doble and r.startswith("JW")) and not (
             fp.Reference().IsVisible() and L(fp.Reference().GetLayer()) in ("F.Silkscreen", "F.Fab")))
         C("AVISO" if sin_ref else "OK", "Textos", f"huellas sin referencia visible en el armado: {sin_ref or 'ninguna'}")
 
@@ -336,18 +348,18 @@ def main():
                 sinpin1.append(r)
         C("AVISO" if sinpin1 else "OK", "Pin 1", f"polarizados sin pad 1 distinto: {sinpin1 or 'ninguno'}")
 
-        # 9. salidas de fabricación al día: el gerber de B.Cu y F.Silkscreen recién
+        # 9. salidas de fabricación al día: el gerber de cobre y F.Silkscreen recién
         #    exportado tiene que tener el mismo dibujo que el del repo (regen_fab.py
         #    genera los PDF de plancha en el mismo paso).
         if True:
             gdir = os.path.join(tmp, "g")
-            run([CLI, "pcb", "export", "gerbers", "-l", "B.Cu,F.Silkscreen", "-o", gdir + os.sep, pcb_path])
+            run([CLI, "pcb", "export", "gerbers", "-l", "F.Cu,B.Cu,F.Silkscreen" if doble else "B.Cu,F.Silkscreen", "-o", gdir + os.sep, pcb_path])
             def dibujo(path):
                 if not os.path.exists(path):
                     return None
                 return [l for l in open(path, encoding="utf8", errors="ignore").read().splitlines()
                         if not l.startswith(("G04", "%TF", "%TA", "%TO", "%TD"))]
-            viejas = [f for f in ("TPOMovil-B_Cu.gbl", "TPOMovil-F_Silkscreen.gto")
+            viejas = [f for f in (["TPOMovil-F_Cu.gtl"] if doble else []) + ["TPOMovil-B_Cu.gbl", "TPOMovil-F_Silkscreen.gto"]
                       if dibujo(os.path.join(gdir, f)) != dibujo(os.path.join(prj, "fab", "gerber", f))]
             pdf = os.path.join(prj, "fab", "plancha", "TPOMovil-cobre-1a1.pdf")
             if os.environ.get("EVAL_PY") and os.path.exists(pdf):
