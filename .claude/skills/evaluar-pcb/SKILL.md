@@ -10,7 +10,7 @@ Vos sos el orquestador. Los subagentes no se hablan entre sí ni lanzan otros ag
 ```
 python analysis/evaluacion/extraer_pcb.py            # o --rev <commit> para un commit viejo
 ```
-Escribe `analysis/out/<actual|rev>/`. Leé solo `checks.md` (no los CSV). Los ERROR de ahí ya son hallazgos verificados: no hace falta un agente para confirmarlos.
+Escribe `analysis/out/<actual|rev>/`. Leé solo `checks.md` (no los CSV). Los ERROR de ahí ya son hallazgos verificados: no hace falta un agente para confirmarlos. La línea **Tipo de placa** dice si es simple faz (plancha) o doble faz (fábrica); los límites salen de las clases del `.kicad_pro`.
 
 ## 2. Subagentes (en paralelo, solo los que hagan falta)
 Agentes: `pcb-fab-toner`, `pcb-paridad-pines`, `pcb-potencia-masa`, `pcb-armado-serigrafia`.
@@ -36,4 +36,4 @@ Alcance acordado: serigrafía libre; cobre solo para corregir bloqueantes, sin c
 Después de cualquier cambio: `python analysis/helpers/regen_fab.py` y de nuevo la etapa 0. El resumen de `checks.md` tiene que quedar sin ERROR y la paridad igual.
 
 ## Validación del sistema
-`--rev e443ac2^` (antes de las correcciones del 12/11/2026) tiene que dar ERROR en las etiquetas de U1, SH1 y U4 y AVISO de PDF de cobre desactualizado. Si algo de eso no aparece, el extractor se rompió.
+`--rev e443ac2^` (antes de las correcciones del 12/11/2026) tiene que dar ERROR en las etiquetas de U1, SH1 y U4 y AVISO de PDF de cobre desactualizado. Correrla en la rama simple faz: la doble no genera ese PDF y no lo puede comparar. Si algo de eso no aparece, el extractor se rompió.
