@@ -35,6 +35,10 @@ class Reglas(unittest.TestCase):
     def test_anillo_de_via(self):
         self.assertLess(reglas.anillo_min_via(True), reglas.anillo_min_via(False))
 
+    def test_medidas_en_placa(self):
+        for g, esperado in ((0, (2.2, 2.0)), (90, (2.0, 2.2)), (180, (2.2, 2.0)), (-90, (2.0, 2.2))):
+            self.assertEqual(reglas.medidas_en_placa(2.2, 2.0, g), esperado)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -21,3 +21,8 @@ def anchos_de_clase(prj):
 
 def anillo_min_via(doble):
     return ANILLO_FABRICA if doble else ANILLO_PLANCHA
+
+
+def medidas_en_placa(w, h, grados):
+    """Ancho (x) y alto (y) del pad en ejes de la placa: KiCad los da en los del pad."""
+    return (h, w) if round(grados / 90) % 2 else (w, h)

@@ -136,7 +136,8 @@ def main():
             for p in fp.Pads():
                 pads.append(dict(ref=ref, pad=p.GetNumber(), net=norm_net(p.GetNetname()),
                                  x=mm(p.GetPosition().x), y=mm(p.GetPosition().y),
-                                 w=mm(p.GetSize(pcbnew.B_Cu).x), h=mm(p.GetSize(pcbnew.B_Cu).y),
+                                 **dict(zip("wh", reglas.medidas_en_placa(mm(p.GetSize(pcbnew.B_Cu).x), mm(p.GetSize(pcbnew.B_Cu).y),
+                                                                          p.GetOrientationDegrees()))),
                                  drill=mm(p.GetDrillSize().x), forma=p.GetShape(),
                                  tipo="NPTH" if p.GetAttribute() == pcbnew.PAD_ATTRIB_NPTH else "PTH"))
         with open(W("pads.csv"), "w", newline="", encoding="utf8") as f:
