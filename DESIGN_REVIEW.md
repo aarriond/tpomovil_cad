@@ -7,7 +7,7 @@
 
 ## Update — schematic revision after the review (2026-11-09)
 
-The schematic was revised after this review (branch `feature/pcb-simple-faz`). ERC: 0 violations. The PCB was redone as a **single-sided 180 × 130 mm board for the toner-transfer (iron) method**: all copper on B.Cu plus a GND pour, 15 wire jumpers on the component side, modelled as board-only jumper footprints W1–W15 so there is no top copper (re-laid out on 2026-12-23: modules grouped in labelled silkscreen frames, BRK at the right edge, CNC link in the open centre, 0/90° tracks with arc corners), 0.6 mm signal / 1.0 mm power tracks, 0.5 mm clearance. DRC: 0 violations, 0 unconnected, schematic parity OK. Printing and assembly instructions: `TPOMovil/fab/plancha/LEEME.md`. The PCB findings further below refer to the old 145 × 91 mm two-layer layout.
+The schematic was revised after this review. ERC: 0 violations. The current PCB (branch `feature/pcb-100-simple-faz`) is a **single-sided 150 × 100 mm board for the toner-transfer (iron) method**: all copper on B.Cu plus a GND pour, 0.6 mm signal / 1.0 mm power tracks (0.5 mm in places), 0.5 mm clearance, and 20 wire jumpers on the component side (W1–W8, board-only footprints, plus the RGB colour bridges JW1–JW12). DRC with the project rules: 0 violations, 0 unconnected. Printing and assembly instructions: `TPOMovil/fab/plancha/LEEME.md`. The PCB findings further below refer to the old 145 × 91 mm two-layer layout.
 
 ### Corrections to this review
 
@@ -62,17 +62,17 @@ The schematic was revised after this review (branch `feature/pcb-simple-faz`). E
 - **PINT_FALLA** (PIO0_0): C3 is discharged at power-up, so the pin reads 0 for a few ms. Use a **falling-edge** interrupt (not low level), or enable it after ~20 ms, or every reset will raise a false fault.
 - **CNC Shield EN pull-up**: some CNC Shield V3 boards pull EN (D8) up to 5 V. If yours does, header pin 3 (PIO0_18) sees 5 V through that resistor: fine in digital mode with the MCU powered, but don't power the shield while the BRK is unpowered (with JP1 fitted both come up together). Never configure PIO0_18 as analog (ADC_8).
 - **PIO0_10** (header pin 23, unused) is true open-drain with no internal pull-up: configure it as an output driven low so it doesn't float.
-- **JP1** needs a 2.54 mm jumper shunt in the BOM.
+- **JP1** needs a 2.54 mm jumper shunt: it is in the BOM (`EXTRA_BOM` in `analysis/helpers/regen_fab.py`, since it is not a schematic part).
 - **R31 100 Ω**: actual backlight current depends on whether the LCD module has its own series resistor (often ~100 Ω). Anything up to ~20 mA is fine.
 - **Resistor footprints** are currently mixed (2.54 mm vertical, 7.62 / 10.16 mm horizontal), a leftover of the single-sided layout attempt. Unify them once the PCB approach is chosen (10.16 mm horizontal for single-sided, so resistors can bridge tracks; 7.62 mm or vertical for double-sided).
 - **DRV8825**: the 17HS2408 motors are 0.6 A → set **Vref ≈ 0.3 V** on each driver before connecting them. **Done (confirmed 2026-11-12).** Set it again only if a driver is replaced or moved to another socket.
 - **Microstepping: 1/16** (200 × 16 = **3200 steps/rev**). On the DRV8825 that is **only the M2 jumper** under each driver; all three jumpers give 1/32 (all three = 1/16 only on an A4988). Firmware: STEP frequency = rpm × 3200 / 60, so 15–150 rpm = 800 Hz – 8 kHz.
-- **Pinouts confirmed with the actual parts (2026-11-19):** RGB LEDs **K-R-G-B** (pad 1 = common cathode, square pad; symbol `Device:LED_KRGB`), **HC-05** STATE-RXD-TXD-GND-VCC-EN, HC-SR04 VCC-TRIG-ECHO-GND. The CNC Shield link (SH1) is wired off-board, so it keeps the order that gives straight tracks from the BRK: 5V G YS YD EN XS XD.
-- **Copper pin labels** next to U1 (HC-SR04), U2 (HC-05) and SH1 (CNC Shield link) name the module pin on each pad; the square pad is pin 1. Fixed 2026-11-12: the U1 and SH1 labels were in reverse order (VCC was printed next to the GND pad), and U2 now uses the module's own names (STATE RXD TXD GND VCC EN, one label per pad since 2026-11-19).
+- **Pinouts confirmed with the actual parts (2026-11-19; RGB modules 2026-12-22):** RGB LEDs are common-cathode **modules** with on-board resistors, pins **GND-B-G-R** (pad 1 = GND, square pad), each on a 1×4 socket, **HC-05** STATE-RXD-TXD-GND-VCC-EN, HC-SR04 VCC-TRIG-ECHO-GND. The CNC Shield link (SH1) is wired off-board, so it keeps the order that gives straight tracks from the BRK: 5V G YS YD EN XS XD.
+- **Copper labels** are only +5V and GND at J1, "1" at pin 1 of U1, U2, MD1 and DS1, and "USB: SACAR JP1". Module pin names are on the front silkscreen.
 - **J1 reverse-polarity / overvoltage protection**: decided against (2026-11-12). Check the PSU polarity and never connect the 12 V motor supply to J1.
 - **Before 2026-11-12, `TPOMovil-cobre-1a1.pdf` was plotted from an out-of-date ground-pour fill.** A 19 cm² GND area around the LCD was missing, which left RV3 pin 3 (contrast pot GND) unconnected. The current PDF matches the board and the gerbers; discard any older printout.
 - **PIO0_8 / PIO0_9 are the LPC845's XTALIN / XTALOUT**, and they carry LCD D7 and EN_C4. **Checked on the board (2026-11-12): the BRK has no crystal fitted**, so both pins are free. Firmware rule: **don't enable XTALIN / XTALOUT in SWM `PINENABLE0`** (they are disabled after reset), and use PIO0_8 / PIO0_9 as plain GPIO.
-- **Assembly guide pin names** (`TPOMovil-armado.pdf`, front silkscreen): U1 VCC TRG ECO GND, U2 STATE RXD TXD GND VCC EN, J1 +5V / GND. Mark pin 1 of U1 and U2 by hand before soldering the sockets.
+- **Assembly guide pin names** (`TPOMovil-armado.pdf`, front silkscreen): U1 V T E G (VCC TRIG ECHO GND), U2 ST RX TX GND VCC EN, J1 +5V / GND. Mark pin 1 of U1 and U2 by hand before soldering the sockets.
 - **Regenerating outputs**: run `python analysis/helpers/regen_fab.py` after any PCB or schematic change (see `analysis/README.md`).
 - Power budget: +5 V ≈ 150 mA worst case (a 1 A supply is plenty); +3V3 far below the MCP1700's 250 mA.
 

@@ -21,6 +21,8 @@ Steps:
      inside it since the move to KiCad 10).
      TPOMovil/fab/plancha/TPOMovil-BOM.csv        parts grouped by value and footprint
                                                   (the assembly PDF has no values)
+                                                  plus the EXTRA_BOM rows: parts to buy
+                                                  that are not in the schematic (JP1 shunt)
   5. TPOMovil/fab/gerber/  B.Cu, F.Silkscreen, Edge.Cuts (Protel extensions). Single-sided:
      no F.Cu (wire jumpers are board-only footprints, not top copper).
      The drill file only changes with --drill (otherwise only its date would).
@@ -28,6 +30,7 @@ Steps:
 Needs: KiCad 10 (set KICAD_BIN if it is not in the default folder).
 """
 import argparse
+import csv
 import json
 import os
 import re
@@ -45,6 +48,9 @@ PCB = os.path.join(PRJ, "TPOMovil.kicad_pcb")
 SCH = os.path.join(PRJ, "TPOMovil.kicad_sch")
 PLANCHA = os.path.join(PRJ, "fab", "plancha")
 GERBER = os.path.join(PRJ, "fab", "gerber")
+
+# Parts to buy that are not in the schematic: (Cant, Valor, Referencias, Huella).
+EXTRA_BOM = [("1", "Jumper (shunt) 2,54 mm", "para JP1", "")]
 
 PLANCHA_PLOTS = {
     "TPOMovil-cobre-1a1.pdf": ["-l", "B.Cu,Edge.Cuts", "--black-and-white", "--drill-shape-opt", "1"],
@@ -102,6 +108,16 @@ def plot_plancha(name, dst, pcb=PCB):
     run([CLI, "pcb", "export", "pdf", *PLANCHA_PLOTS[name], "--mode-single", "-o", dst, pcb])
 
 
+def append_extra_bom(path, rows=EXTRA_BOM):
+    """Append the rows the BOM lacks, quoted and line-ended like the rest of the file."""
+    with open(path, encoding="utf8", newline="") as f:
+        text = f.read()
+    present = list(csv.reader(text.splitlines()))
+    with open(path, "a", encoding="utf8", newline="") as f:
+        w = csv.writer(f, quoting=csv.QUOTE_ALL, lineterminator="\r\n" if "\r\n" in text else "\n")
+        w.writerows(r for r in rows if list(r) not in present)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--drill", action="store_true", help="also regenerate the drill file and map")
@@ -137,6 +153,7 @@ def main():
         run([CLI, "sch", "export", "bom", "--group-by", "Value,Footprint",
              "--fields", "QUANTITY,Value,Reference,Footprint", "--labels", "Cant,Valor,Referencias,Huella",
              "-o", os.path.join(PLANCHA, "TPOMovil-BOM.csv"), SCH])
+        append_extra_bom(os.path.join(PLANCHA, "TPOMovil-BOM.csv"))
 
         print("5. Gerbers")
         run([CLI, "pcb", "export", "gerbers", "-l", "B.Cu,F.Silkscreen,Edge.Cuts",
